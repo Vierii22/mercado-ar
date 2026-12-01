@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-01T09:00:04.611750",
-  "updated_str": "01/12/2026 09:00",
+  "updated_at": "2026-12-01T09:12:07.983046",
+  "updated_str": "01/12/2026 09:12",
   "cutoff_hours": 48,
-  "total_news": 208,
+  "total_news": 213,
   "news": {
     "GENERAL": [
+      {
+        "title": "Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta",
+        "summary": "El Gobierno espera inversiones en fertilizantes, líquidos del gas e infraestructura y apuesta a industrializar parte de la producción",
+        "link": "https://www.cronista.com/economia-politica/tras-el-megaproyecto-de-gnl-cuales-son-las-otras-inversiones-que-prepara-vaca-muerta/",
+        "source": "El Cronista",
+        "time": "01/12 06:00",
+        "iso_date": "2026-12-01T09:00:01+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron y subieron",
+        "summary": "El fortalecimiento del dólar dejó un balance cambiario adverso para América Latina, aunque los fundamentos internos permitieron a algunas monedas escapar de las pérdidas.",
+        "link": "https://www.bloomberglinea.com/mercados/dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron-y-subieron/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 06:00",
+        "iso_date": "2026-12-01T09:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Elecciones en España: qué puede cambiar en la relación con Argentina y Milei tras el triunfo de Feijóo",
         "summary": "La derecha logró mayoría absoluta en España y puso fin al Gobierno de Pedro Sánchez. Qué esperan los analistas consultados por Bloomberg Línea.",
@@ -298,31 +320,21 @@
         "iso_date": "2026-11-30T20:48:22+00:00",
         "tickers": [],
         "is_general": true
-      },
+      }
+    ],
+    "YPFD": [
       {
-        "title": "Milei avanza en los acuerdos con gobernadores para 2027 y aceita el vínculo con el PRO",
-        "summary": "Las negociaciones involucran cargos nacionales y provinciales. Avance en Mendoza y definición inminente en Neuquén. ¿Habrá foto Karina-Macri?",
-        "link": "https://www.iprofesional.com/politica/470525-milei-avanza-en-los-acuerdos-con-gobernadores-para-2027-y-aceita-el-vinculo-con-el-pro",
-        "source": "iProfesional",
-        "time": "30/11 17:37",
-        "iso_date": "2026-11-30T20:37:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Prevén inversiones en Vaca Muerta por u$s190.000 millones tras anuncio histórico de YPF",
-        "summary": "Esta cifra reúne desembolsos destinados a ampliar la frontera productiva de petróleo y gas, construir ductos y terminales de exportación",
-        "link": "https://www.iprofesional.com/energia/470521-la-tormenta-de-dolares-que-preve-vaca-muerta-tras-historico-anuncio-de-ypf",
-        "source": "iProfesional",
-        "time": "30/11 17:36",
-        "iso_date": "2026-11-30T20:36:00+00:00",
+        "title": "Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta",
+        "summary": "El Gobierno espera inversiones en fertilizantes, líquidos del gas e infraestructura y apuesta a industrializar parte de la producción",
+        "link": "https://www.cronista.com/economia-politica/tras-el-megaproyecto-de-gnl-cuales-son-las-otras-inversiones-que-prepara-vaca-muerta/",
+        "source": "El Cronista",
+        "time": "01/12 06:00",
+        "iso_date": "2026-12-01T09:00:01+00:00",
         "tickers": [
           "YPFD"
         ],
         "is_general": false
-      }
-    ],
-    "YPFD": [
+      },
       {
         "title": "La vida de Horacio Marín, del sueño de ganar Wimbledon a la transformación de YPF",
         "summary": "La familia, el tenis y las decisiones que llevaron al ingeniero nacido en La Plata a transformar la petrolera. Así fue todo su recorrido profesional",
