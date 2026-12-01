@@ -1,19 +1,261 @@
 {
-  "updated_at": "2026-12-01T10:18:34.228800",
-  "updated_str": "01/12/2026 10:18",
+  "updated_at": "2026-12-01T14:17:57.945267",
+  "updated_str": "01/12/2026 14:17",
   "cutoff_hours": 48,
-  "total_news": 210,
+  "total_news": 237,
   "news": {
     "GENERAL": [
+      {
+        "title": "El riesgo país volvió a superar los 1.000 puntos en las primeras operaciones de este martes",
+        "summary": "El indicador avanzaba a 1.022 unidades en las primeras operaciones, 37 puntos por encima del cierre de ayer, tras una jornada de caídas para los bonos soberanos argentinos",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/",
+        "source": "Infobae Economía",
+        "time": "01/12 11:09",
+        "iso_date": "2026-12-01T14:09:32+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
       {
         "title": "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así fue la presentación de Argentina LNG",
         "summary": "La petrolera estatal y sus socios italiano y emiratí sellaron en el Palacio Libertad la mayor inversión privada de la historia argentina para exportar el gas de Vaca Muerta a los mercados de Europa y Asia desde 2030",
         "link": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
         "source": "Infobae Economía",
-        "time": "01/12 07:11",
-        "iso_date": "2026-12-01T10:11:54+00:00",
+        "time": "01/12 11:03",
+        "iso_date": "2026-12-01T14:03:16+00:00",
         "tickers": [
           "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Jensen Huang, CEO de Nvidia, comparece ante el Congreso: qué está en juego para sus acciones",
+        "summary": "Las comparecencias de Jensen Huang ante el Congreso pondrán a prueba la confianza de Wall Street en Nvidia y las perspectivas de crecimiento del sector tecnológico hacia 2027.",
+        "link": "https://www.bloomberglinea.com/mercados/jensen-huang-ceo-de-nvidia-comparece-ante-el-congreso-que-esta-en-juego-para-sus-acciones/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 11:01",
+        "iso_date": "2026-12-01T14:01:56+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Cuánto cuesta hacer una sucesión en Argentina: tasas, honorarios y gastos clave al heredar una casa",
+        "summary": "Heredar una propiedad puede traer gastos importantes para una familia. Los montos cambian según el lugar donde se haga el trámite y el valor del inmueble.",
+        "link": "https://www.ambito.com/economia/cuanto-cuesta-hacer-una-sucesion-argentina-tasas-honorarios-y-gastos-clave-al-heredar-una-casa-n6350785",
+        "source": "Ámbito Mercados",
+        "time": "01/12 11:00",
+        "iso_date": "2026-12-01T14:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este martes 1 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-martes-1-diciembre-n6351073",
+        "source": "Ámbito",
+        "time": "01/12 10:58",
+        "iso_date": "2026-12-01T13:58:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El dólar comienza diciembre bajo presión: alcanza un nuevo récord tras cerrar noviembre con un avance del 5%",
+        "summary": "En la previa a la apertura de este martes, los inversores siguen de cerca la evolución de la brecha cambiaria, la demanda de cobertura y las reservas del BCRA. El dólar mayorista viene de acumular una suba de casi 5% mensual.",
+        "link": "https://www.ambito.com/finanzas/el-dolar-comienza-diciembre-presion-cerrar-noviembre-su-maximo-nominal-historico-n6351082",
+        "source": "Ámbito",
+        "time": "01/12 10:54",
+        "iso_date": "2026-12-01T13:54:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Dólar blue hoy: a cuánto opera este martes 1 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-1-diciembre-n6351050",
+        "source": "Ámbito",
+        "time": "01/12 10:51",
+        "iso_date": "2026-12-01T13:51:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Dólar hoy: a cuánto cotiza este martes 1 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-1-diciembre-n6351049",
+        "source": "Ámbito",
+        "time": "01/12 10:50",
+        "iso_date": "2026-12-01T13:50:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El Gobierno autorizó la compra de Telefónica por parte de Telecom y las empresas inician el proceso de fusión",
+        "summary": "Telecom informó este martes a la Comisión Nacional de Valores (CNV) que recibió los avales regulatorios definitivos, luego de que debió desprenderse de 6 millones de usuarios de telefonía móvil para cumplir con las exigencias en materia de defensa de la competencia",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-gobierno-autorizo-la-compra-de-telefonica-por-parte-de-telecom-y-las-empresas-inician-el-proceso-de-fusion/",
+        "source": "Infobae Economía",
+        "time": "01/12 10:47",
+        "iso_date": "2026-12-01T13:47:44+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "En qué invertir en diciembre: los bonos, acciones y Cedears que eligen los expertos",
+        "summary": "Para inversores conservadores, recomiendan bonos y ONs, mientras que la renta variable queda limitada a Cedears defensivos. Las mejores alternativas para perfiles más agresivos.",
+        "link": "https://www.ambito.com/finanzas/en-que-invertir-diciembre-los-bonos-acciones-y-cedears-que-eligen-los-expertos-n6351135",
+        "source": "Ámbito",
+        "time": "01/12 10:46",
+        "iso_date": "2026-12-01T13:46:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país vuelve a superar los 1.000 puntos básicos ante una nueva caída de los bonos Globales",
+        "summary": "Los títulos soberanos argentinos muestran una tendencia mixta este martes, con mejor desempeño entre los bonos bajo legislación local. En tanto, los Globales registran bajas generalizadas.",
+        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162",
+        "source": "Ámbito",
+        "time": "01/12 10:41",
+        "iso_date": "2026-12-01T13:41:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Nuevo alivio judicial para Milei en $LIBRA: las tres decisiones del juez en contra de volver a investigar",
+        "summary": "El magistrado Martínez de Giorgi rechazó los recursos de damnificados y de la Procuraduría de Investigaciones Administrativas en contra del sobreseimiento del Presidente y los otros imputados. También desestimó el planteo de dos organizaciones civiles. Los argumentos",
+        "link": "https://www.cronista.com/economia-politica/nuevo-alivio-judicial-para-milei-en-la-causa-libra-las-tres-decisiones-del-juez-en-contra-de-volver-a-investigar/",
+        "source": "El Cronista",
+        "time": "01/12 10:06",
+        "iso_date": "2026-12-01T13:06:14+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Donald Trump evalúa que el Gobierno de EEUU compre una participación en Nvidia: se disparan las acciones",
+        "summary": "La Casa Blanca analiza ingresar al capital del gigante tecnológico, poco más de un año después de concretar una operación similar con Intel. Por el momento, no hubo conversaciones formales con la compañía.",
+        "link": "https://www.ambito.com/finanzas/donald-trump-evalua-comprar-una-participacion-nvidia-y-las-acciones-la-compania-suben-mas-3-n6351129",
+        "source": "Ámbito",
+        "time": "01/12 09:40",
+        "iso_date": "2026-12-01T12:40:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Bitcoin sorprende y trepa hasta los u$s61.000, pese a la expectativa de suba de tasas de la Fed y los ETFs",
+        "summary": "La principal criptomoneda se incrementa casi 2,8%, en un marco dónde la mayoría de las altcoin cotizan al alza. Sin embargo, retiros récord de ETFs de Bitcoin en noviembre impactan el mercado, mientras el banco central estadounidense se prepara para subir las tasas.",
+        "link": "https://www.ambito.com/finanzas/bitcoin-sorprende-y-trepa-los-us61000-pese-la-expectativa-suba-tasas-la-fed-y-los-etfs-n6351092",
+        "source": "Ámbito",
+        "time": "01/12 09:37",
+        "iso_date": "2026-12-01T12:37:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El agro liquidó USD 1.970 millones en noviembre y acumula más de USD 27.000 millones en lo que va del año",
+        "summary": "El ingreso de dólares del principal complejo exportador presentó un avance interanual pronunciado, aunque registró una caída frente a octubre",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-agro-liquido-usd-1970-millones-en-noviembre-y-acumula-mas-de-usd-27000-millones-en-lo-que-va-del-ano/",
+        "source": "Infobae Economía",
+        "time": "01/12 09:22",
+        "iso_date": "2026-12-01T12:22:23+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "IPC de noviembre 2026: qué inflación esperan las consultoras en Argentina",
+        "summary": "En octubre, el Índice de Precios al Consumidor (IPC) había escalado a 2,2%. Cuáles son las proyecciones de noviembre y qué pasó con el rubro de alimentos.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/ipc-de-noviembre-2026-que-inflacion-esperan-las-consultoras-en-argentina/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 09:19",
+        "iso_date": "2026-12-01T12:19:45+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Rodríguez Larreta y Cristina Kirchner, ¿aliados para 2027?: el exPRO dice que “no tendría problemas” en reunirse con ella",
+        "summary": "El ex jefe de Gobierno porteño abrió la puerta a un posible acuerdo electoral con el kirchnerismo en busca de armar un frente amplio contra Milei.",
+        "link": "https://www.cronista.com/economia-politica/rodriguez-larreta-y-cristina-kirchner-aliados-para-2027-el-expro-dice-que-no-tendria-problemas-en-reunirse-con-ella/",
+        "source": "El Cronista",
+        "time": "01/12 08:59",
+        "iso_date": "2026-12-01T11:59:32+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja",
+        "summary": "Los precios de la energía fueron el principal factor de la aceleración inflacionaria entre los países miembro de la OCDE.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 08:56",
+        "iso_date": "2026-12-01T11:56:53+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Lula da Silva analiza un nuevo paquete de ajuste fiscal para contener el crecimiento de la deuda pública",
+        "summary": "Con los inversores dudando de si el gobierno brasileño estabilice la deuda pública, el presidente reelecto evalúa más medidas de impacto fiscal. La llegada de Trabuco, entre la confianza del mandatario y la esperanza de los inversores.",
+        "link": "https://www.ambito.com/economia/lula-da-silva-analiza-un-nuevo-paquete-ajuste-fiscal-contener-el-crecimiento-la-deuda-publica-n6351083",
+        "source": "Ámbito Mercados",
+        "time": "01/12 08:51",
+        "iso_date": "2026-12-01T11:51:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Argentina LNG: “Este proyecto va a aumentar aproximadamente el 50% toda la producción de gas del país”",
+        "summary": "El megaproyecto impulsado por YPF, Eni y XRG prevé una inversión de USD 51.000 millones para transformar el gas de Vaca Muerta en GNL y exportarlo a los mercados internacionales",
+        "link": "https://www.infobae.com/economia/2026/12/01/argentina-lng-este-proyecto-va-a-aumentar-aproximadamente-el-50-toda-la-produccion-de-gas-del-pais/",
+        "source": "Infobae Economía",
+        "time": "01/12 08:48",
+        "iso_date": "2026-12-01T11:48:54+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Wall Street adelanta una nueva jornada al alza, en medio de rumores sobre una participación de EEUU en Nvidia",
+        "summary": "Los futuros de las acciones estadounidenses prolongaron su repunte por tercer día consecutivo, mientras que las acciones de Nvidia se dispararon después de que, según se informó, Trump planteara la idea de que el gobierno de EEUU adquiriera una participación en la empresa fabr...",
+        "link": "https://www.ambito.com/finanzas/wall-street-adelanta-una-nueva-jornada-al-alza-medio-rumores-una-participacion-eeuu-nvidia-n6351087",
+        "source": "Ámbito",
+        "time": "01/12 08:48",
+        "iso_date": "2026-12-01T11:48:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Cómo se financiará el proyecto que busca convertir a Argentina en potencia de GNL",
+        "summary": "YPF, ENI y XRG combinarán capital propio, deuda y préstamos de organismos internacionales para financiar la primera etapa del proyecto",
+        "link": "https://www.cronista.com/economia-politica/como-se-financiara-el-proyecto-que-traera-una-lluvia-de-dolares-al-pais/",
+        "source": "El Cronista",
+        "time": "01/12 08:26",
+        "iso_date": "2026-12-01T11:26:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Oficializaron el aumento de las jubilaciones y asignaciones de diciembre: de cuánto será el haber mínimo y el bono",
+        "summary": "El ajuste sigue a la inflación de octubre y alcanza también a la PUAM, la PBU y las asignaciones familiares. El haber máximo queda en $3.053.622,04.",
+        "link": "https://www.ambito.com/economia/oficializaron-el-aumento-las-jubilaciones-y-asignaciones-diciembre-cuanto-sera-el-haber-minimo-y-el-bono-n6351066",
+        "source": "Ámbito Mercados",
+        "time": "01/12 08:05",
+        "iso_date": "2026-12-01T11:05:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Personal de frigoríficos cerró paritaria hasta febrero: cómo quedó la escala salarial",
+        "summary": "La suba ronda el 8%. El gremio y las cámaras volverán a reunirse en febrero. Reclaman que se active la producción y el pago del bono de fin de año",
+        "link": "https://www.iprofesional.com/economia/470574-personal-de-frigorificos-cerro-paritaria-hasta-febrero-como-quedo-la-escala-salarial",
+        "source": "iProfesional",
+        "time": "01/12 07:16",
+        "iso_date": "2026-12-01T10:16:00+00:00",
+        "tickers": [
+          "TECO2"
         ],
         "is_general": false
       },
@@ -41,7 +283,7 @@
         "title": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
         "summary": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
         "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "01/12 07:00",
         "iso_date": "2026-12-01T10:00:00+00:00",
         "tickers": [
@@ -53,17 +295,17 @@
         "title": "Dólar, tasas o inflación: ¿cuál ganará la carrera en un diciembre marcado por aguinaldos y la cobertura de cara a 2027?",
         "summary": "La mayor demanda de pesos por el pago de aguinaldos y los gastos de las fiestas podría moderar la presión sobre los dólares financieros. Sin embargo, la búsqueda de cobertura cambiaria, los abultados vencimientos de deuda en moneda local y la incertidumbre sobre el financiamie...",
         "link": "https://www.ambito.com/economia/dolar-tasas-o-inflacion-cual-ganara-la-carrera-un-diciembre-marcado-aguinaldos-y-la-cobertura-cara-2027-n6350826",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "01/12 07:00",
         "iso_date": "2026-12-01T10:00:00+00:00",
         "tickers": [],
         "is_general": true
       },
       {
-        "title": "La mirada de los inversores externos: aplauden las políticas de Milei pero temen el avance de la oposición para 2027",
+        "title": "La mirada de los inversores externos: aplauden las políticas de Javier Milei pero temen el avance de la oposición para 2027",
         "summary": "A pesar del fuerte respaldo empresario al rumbo fiscal y las extraordinarias proyecciones de superávit comercial, los analistas internacionales imponen cautela bajo la consigna de \"Wait and see\". Preocupación por la fragilidad institucional y el temor al regreso del péndulo po...",
         "link": "https://www.ambito.com/economia/la-mirada-los-inversores-externos-aplauden-las-politicas-milei-pero-temen-el-avance-la-oposicion-2027-n6351019",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "01/12 07:00",
         "iso_date": "2026-12-01T10:00:00+00:00",
         "tickers": [],
@@ -73,249 +315,9 @@
         "title": "Alarma en EEUU: la quiebra de un banco con activos por u$s5.900 millones expone los riesgos de la deuda inmobiliaria",
         "summary": "El viernes clausuraron un banco de Indiana con activos por casi 6.000 millones de dólares. Los analistas advierten que los bancos regionales en EEUU están empezando a quebrar de nuevo. ¿La culpa?, los bienes inmuebles comerciales. También la suba de las tasas.",
         "link": "https://www.ambito.com/economia/eeuu-otra-vez-bancos-regionales-la-picota-n6351023",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "01/12 07:00",
         "iso_date": "2026-12-01T10:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Fondos para despidos FAL sumarán u$s5.000 millones en la bolsa y gran parte irá a bonos",
-        "summary": "Los fondos FAL, de la reforma laboral, profundizarán al mercado de capitales. Gran parte del flujo irá a bonos que emite el Tesoro Nacional",
-        "link": "https://www.iprofesional.com/finanzas/470571-el-boom-en-la-bolsa-que-preve-la-city-por-los-millones-de-dolares-del-fal",
-        "source": "iProfesional",
-        "time": "01/12 06:59",
-        "iso_date": "2026-12-01T09:59:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Nuevo amparo de los farmacéuticos contra Milei: por qué ponen foco en la desregulación de insumos médicos",
-        "summary": "El sindicato SAFYB presentó una demanda contra la decisión de Salud de eliminar la exclusividad en la dirección técnica de establecimientos de productos biomédicos. Advierte sobre riesgos sanitarios y laborales. El antecedente judicial que puso límites al DNU 70/2023",
-        "link": "https://www.cronista.com/economia-politica/nuevo-amparo-de-los-farmaceuticos-contra-milei-por-que-ponen-foco-en-la-desregulacion-de-insumos-medicos/",
-        "source": "El Cronista",
-        "time": "01/12 06:53",
-        "iso_date": "2026-12-01T09:53:31+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "De cuánto es la Asignación Universal por Hijo de ANSES en diciembre 2026",
-        "summary": "El organismo previsional aplicará una actualización mensual basada en la inflación y modificará los valores de sus principales prestaciones sociales",
-        "link": "https://www.infobae.com/economia/2026/12/01/de-cuanto-es-la-asignacion-universal-por-hijo-de-anses-en-diciembre-2026/",
-        "source": "Infobae Economía",
-        "time": "01/12 06:15",
-        "iso_date": "2026-12-01T09:15:36+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "ANSES oficializa aumento de las jubilaciones y asignaciones para diciembre",
-        "summary": "La actualización alcanza a las prestaciones del SIPA y toma como referencia la variación del Índice de Precios al Consumidor (IPC)",
-        "link": "https://www.iprofesional.com/impuestos/470586-anses-oficializa-aumento-de-las-jubilaciones-y-asignaciones-para-diciembre",
-        "source": "iProfesional",
-        "time": "01/12 06:04",
-        "iso_date": "2026-12-01T09:04:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta",
-        "summary": "El Gobierno espera inversiones en fertilizantes, líquidos del gas e infraestructura y apuesta a industrializar parte de la producción",
-        "link": "https://www.cronista.com/economia-politica/tras-el-megaproyecto-de-gnl-cuales-son-las-otras-inversiones-que-prepara-vaca-muerta/",
-        "source": "El Cronista",
-        "time": "01/12 06:00",
-        "iso_date": "2026-12-01T09:00:01+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron y subieron",
-        "summary": "El fortalecimiento del dólar dejó un balance cambiario adverso para América Latina, aunque los fundamentos internos permitieron a algunas monedas escapar de las pérdidas.",
-        "link": "https://www.bloomberglinea.com/mercados/dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron-y-subieron/",
-        "source": "Bloomberg Línea AR",
-        "time": "01/12 06:00",
-        "iso_date": "2026-12-01T09:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Elecciones en España: qué puede cambiar en la relación con Argentina y Milei tras el triunfo de Feijóo",
-        "summary": "La derecha logró mayoría absoluta en España y puso fin al Gobierno de Pedro Sánchez. Qué esperan los analistas consultados por Bloomberg Línea.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/elecciones-en-espana-que-puede-cambiar-en-la-relacion-con-argentina-y-milei-tras-el-triunfo-de-feijoo/",
-        "source": "Bloomberg Línea AR",
-        "time": "01/12 04:43",
-        "iso_date": "2026-12-01T07:43:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Las acciones argentinas rebotan más de 20% tras tocar un mínimo, pero persisten las dudas por el riesgo país",
-        "summary": "Muchos inversores consideraron que el castigo de las últimas semanas había sido exagerado. Pese al repunte de las últimas jornadas, todavía están más de 40% abajo en el año",
-        "link": "https://www.infobae.com/economia/2026/12/01/las-acciones-argentinas-rebotan-mas-de-20-tras-tocar-un-minimo-pero-persisten-las-dudas-por-el-riesgo-pais/",
-        "source": "Infobae Economía",
-        "time": "01/12 00:41",
-        "iso_date": "2026-12-01T03:41:26+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Riesgo país al alza: la Argentina arranca diciembre con la deuda bajo presión y la incertidumbre electoral latente",
-        "summary": "El encarecimiento del crédito externo, la caída de los títulos soberanos y la cercanía de las presidenciales limitan el alivio que aportaron la Bolsa, la compra de divisas del Banco Central y la renovación de vencimientos del Tesoro",
-        "link": "https://www.infobae.com/economia/2026/12/01/riesgo-pais-al-alza-la-argentina-arranca-diciembre-con-la-deuda-bajo-presion-y-la-incertidumbre-electoral-latente/",
-        "source": "Infobae Economía",
-        "time": "01/12 00:40",
-        "iso_date": "2026-12-01T03:40:50+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Si hay superávit fiscal, ¿por qué sube la deuda pública?",
-        "summary": "El stock de obligaciones de la Administración Central creció más de USD 54.861 millones desde diciembre de 2023, una señal de que el ahorro que exhibe el Gobierno no refleja lo que efectivamente se acumula",
-        "link": "https://www.infobae.com/opinion/2026/12/01/si-hay-superavit-fiscal-por-que-sube-la-deuda-publica/",
-        "source": "Infobae Economía",
-        "time": "01/12 00:40",
-        "iso_date": "2026-12-01T03:40:37+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Milei presentó su nuevo libro, habló de reelección y defendió su gestión: “Vamos a mantener a rajatabla el equilibrio fiscal”",
-        "summary": "El Presidente presentó su nuevo libro en el Palacio Libertad y defendió la continuidad del rumbo económico. También cuestionó al periodismo, apuntó contra dos exfuncionarios y anticipó que, si gana los próximos comicios, impulsará nuevas reformas.",
-        "link": "https://www.cronista.com/economia-politica/milei-presento-su-nuevo-libro-y-defendio-su-gestion-que-dijo-sobre-el-equilibrio-fiscal-y-la-economia/",
-        "source": "El Cronista",
-        "time": "30/11 21:32",
-        "iso_date": "2026-12-01T00:32:59+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Javier Milei prometió más reformas si logra la reelección: \"Prepárense\"",
-        "summary": "En el Palacio Libertad, el Presidente presentó su nuevo libro, agradeció a su hermana y apuntó contra el periodismo. \"Generamos consensos\", dijo",
-        "link": "https://www.iprofesional.com/politica/470566-javier-milei-prometio-mas-reformas-si-logra-reeleccion-2027-preparense",
-        "source": "iProfesional",
-        "time": "30/11 21:03",
-        "iso_date": "2026-12-01T00:03:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Cómo invertir $1 millón siguiendo la cartera de One618, el grupo financiero de Costantini",
-        "summary": "En medio de las fuertes caídas del Merval, One618 muestra dónde tiene puesta la plata y cómo distribuye sus inversiones en acciones argentinas",
-        "link": "https://www.iprofesional.com/finanzas/470102-como-invertir-1-millon-de-pesos-siguiendo-la-cartera-del-grupo-financiero-de-costantini",
-        "source": "iProfesional",
-        "time": "30/11 21:00",
-        "iso_date": "2026-12-01T00:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Malvinas vuelve a la agenda de Milei en medio de una interna por la Ley de Soberanía",
-        "summary": "Santiago Caputo presiona para que se trate esta semana el proyecto y pone en la mira a Martín Menem. Expectativa por la próxima sesión",
-        "link": "https://www.iprofesional.com/politica/470553-malvinas-vuelve-a-la-agenda-de-milei-en-medio-de-una-interna-por-la-ley-de-soberania",
-        "source": "iProfesional",
-        "time": "30/11 20:35",
-        "iso_date": "2026-11-30T23:35:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El “Big Bang bursátil”, la “cláusula Dubái” y otras claves de la estrategia desreguladora del Gobierno, según Federico Sturzenegger",
-        "summary": "El ministro de Desregulación expuso ante inversores europeos las reformas ya ejecutadas y las que vienen en capital, trabajo, legislación societaria e infraestructura, en el marco del Foro de la Unión Europea en Argentina",
-        "link": "https://www.infobae.com/economia/2026/11/30/el-big-bang-bursatil-la-clausula-dubai-y-otras-claves-de-la-estrategia-desreguladora-del-gobierno-segun-federico-sturzenegger/",
-        "source": "Infobae Economía",
-        "time": "30/11 20:30",
-        "iso_date": "2026-11-30T23:30:22+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Sturzenegger adelantó su plan de desregulaciones 2027 ante inversores europeos",
-        "summary": "El ministro presentó los avances del plan oficial y adelantó cambios en el mercado de capitales, la legislación societaria y la logística",
-        "link": "https://www.iprofesional.com/politica/470559-federico-sturzenegger-adelanto-plan-de-desregulaciones-2027-ante-inversores-europeos",
-        "source": "iProfesional",
-        "time": "30/11 20:29",
-        "iso_date": "2026-11-30T23:29:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Crédito fuera del banco: 12,8 millones de personas deben a prestamistas no bancarios y la mora sube",
-        "summary": "El informe del Banco Central muestra que más de la mitad de lo que prestan esas empresas está atrasado más de tres meses, y la entidad endurece los requisitos para registrarse.",
-        "link": "https://www.cronista.com/economia-politica/credito-fuera-del-banco-128-millones-de-personas-deben-a-prestamistas-no-bancarios-y-la-mora-sube/",
-        "source": "El Cronista",
-        "time": "30/11 20:12",
-        "iso_date": "2026-11-30T23:12:10+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Billeteras virtuales vs. plazo fijo en noviembre 2026: cuánto rinde cada opción y dónde conviene dejar los pesos",
-        "summary": "Las tasas de interés muestran diferencias entre las distintas alternativas para ahorrar. Algunas permiten obtener ganancias sin dejar de utilizar el dinero.",
-        "link": "https://www.ambito.com/economia/billeteras-virtuales-vs-plazo-fijo-noviembre-2026-cuanto-rinde-cada-opcion-y-donde-conviene-dejar-los-pesos-n6350766",
-        "source": "Ámbito",
-        "time": "30/11 19:00",
-        "iso_date": "2026-11-30T22:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Dólar entre COP$3.000 y COP$3.600: la proyección para Colombia en 2027, según Greyhound, y lo que ve UBS",
-        "summary": "UBS prevé que el peso colombiano tendrá dinámicas favorables para conservar su estabilidad.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/colombia/dolar-entre-cop3000-y-cop3600-la-proyeccion-para-colombia-en-2027-segun-greyhound-y-lo-que-ve-ubs/",
-        "source": "Bloomberg Línea AR",
-        "time": "30/11 18:46",
-        "iso_date": "2026-11-30T21:46:57+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país revirtió una baja inicial para terminar la rueda en alza",
-        "summary": "El indicador subió a 993 puntos básicos, 33 unidades por encima del cierre previo. Durante la rueda había caído hasta 904 puntos. Los Globales operaron mayormente en baja a las 16, con pérdidas de hasta 2,10%",
-        "link": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-cae-y-se-acerca-a-los-900-puntos-en-las-primeras-operaciones-del-dia/",
-        "source": "Infobae Economía",
-        "time": "30/11 18:41",
-        "iso_date": "2026-11-30T21:41:25+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Milei celebra como propio el voto español, pero sus aliados de Vox ya amagan una ruptura",
-        "summary": "El presidente reivindicó su influencia en la derrota de Pedro Sánchez. Pero su aliado Abascal puso en duda la alianza con el ganador Núñez Feijóo",
-        "link": "https://www.iprofesional.com/politica/470523-milei-festeja-por-espana-pero-su-aliado-vox-puede-quedar-fuera",
-        "source": "iProfesional",
-        "time": "30/11 18:40",
-        "iso_date": "2026-11-30T21:40:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país volvió a acercarse a los 1.000 puntos y subieron las acciones argentinas en Wall Street",
-        "summary": "El indicador de JP Morgan avanzó 33 puntos hasta 993 unidades, en una rueda de baja para los bonos soberanos. El dólar oficial alcanzó un máximo nominal y las acciones argentinas repuntaron en Buenos Aires y Nueva York",
-        "link": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-subieron-las-acciones-argentinas-en-wall-street/",
-        "source": "Infobae Economía",
-        "time": "30/11 18:39",
-        "iso_date": "2026-11-30T21:39:47+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El embajador de EEUU ratificó el apoyo a Milei: “Scott Bessent me dijo que harán todo lo posible para que Argentina salga adelante”",
-        "summary": "Peter Lamelas señaló que la Casa Blanca respalda el rumbo de la gestión libertaria y no descartó gestiones para favorecer la estabilidad económica del país",
-        "link": "https://www.infobae.com/economia/2026/11/30/el-embajador-de-eeuu-ratifico-el-apoyo-a-milei-scott-bessent-me-dijo-que-haran-todo-lo-posible-para-que-argentina-salga-adelante/",
-        "source": "Infobae Economía",
-        "time": "30/11 18:26",
-        "iso_date": "2026-11-30T21:26:14+00:00",
         "tickers": [],
         "is_general": true
       }
@@ -326,12 +328,36 @@
         "summary": "La petrolera estatal y sus socios italiano y emiratí sellaron en el Palacio Libertad la mayor inversión privada de la historia argentina para exportar el gas de Vaca Muerta a los mercados de Europa y Asia desde 2030",
         "link": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
         "source": "Infobae Economía",
-        "time": "01/12 07:11",
-        "iso_date": "2026-12-01T10:11:54+00:00",
+        "time": "01/12 11:03",
+        "iso_date": "2026-12-01T14:03:16+00:00",
         "tickers": [
           "YPFD"
         ],
         "is_general": false
+      },
+      {
+        "title": "Argentina LNG: “Este proyecto va a aumentar aproximadamente el 50% toda la producción de gas del país”",
+        "summary": "El megaproyecto impulsado por YPF, Eni y XRG prevé una inversión de USD 51.000 millones para transformar el gas de Vaca Muerta en GNL y exportarlo a los mercados internacionales",
+        "link": "https://www.infobae.com/economia/2026/12/01/argentina-lng-este-proyecto-va-a-aumentar-aproximadamente-el-50-toda-la-produccion-de-gas-del-pais/",
+        "source": "Infobae Economía",
+        "time": "01/12 08:48",
+        "iso_date": "2026-12-01T11:48:54+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Cómo se financiará el proyecto que busca convertir a Argentina en potencia de GNL",
+        "summary": "YPF, ENI y XRG combinarán capital propio, deuda y préstamos de organismos internacionales para financiar la primera etapa del proyecto",
+        "link": "https://www.cronista.com/economia-politica/como-se-financiara-el-proyecto-que-traera-una-lluvia-de-dolares-al-pais/",
+        "source": "El Cronista",
+        "time": "01/12 08:26",
+        "iso_date": "2026-12-01T11:26:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": true
       },
       {
         "title": "Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta",
@@ -497,6 +523,30 @@
     "ALUA": [],
     "TECO2": [
       {
+        "title": "El Gobierno autorizó la compra de Telefónica por parte de Telecom y las empresas inician el proceso de fusión",
+        "summary": "Telecom informó este martes a la Comisión Nacional de Valores (CNV) que recibió los avales regulatorios definitivos, luego de que debió desprenderse de 6 millones de usuarios de telefonía móvil para cumplir con las exigencias en materia de defensa de la competencia",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-gobierno-autorizo-la-compra-de-telefonica-por-parte-de-telecom-y-las-empresas-inician-el-proceso-de-fusion/",
+        "source": "Infobae Economía",
+        "time": "01/12 10:47",
+        "iso_date": "2026-12-01T13:47:44+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Personal de frigoríficos cerró paritaria hasta febrero: cómo quedó la escala salarial",
+        "summary": "La suba ronda el 8%. El gremio y las cámaras volverán a reunirse en febrero. Reclaman que se active la producción y el pago del bono de fin de año",
+        "link": "https://www.iprofesional.com/economia/470574-personal-de-frigorificos-cerro-paritaria-hasta-febrero-como-quedo-la-escala-salarial",
+        "source": "iProfesional",
+        "time": "01/12 07:16",
+        "iso_date": "2026-12-01T10:16:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
         "title": "Las 7 medidas que propone Domingo Cavallo para evitar que el temor a una devaluación desaliente la reactivación",
         "summary": "En su habitual columna mensual en su blog personal, el exministro de Economía dijo que es difícil de entender que con un superávit comercial de USD 30.000 millones, tanto el gobierno como el sector privado teman que en el horizonte haya un salto devaluatorio capaz de desestabi...",
         "link": "https://www.infobae.com/economia/2026/11/30/las-7-medidas-que-propone-domingo-cavallo-para-evitar-que-el-temor-a-una-devaluacion-desaliente-la-reactivacion/",
@@ -536,12 +586,24 @@
     "CEPU": [],
     "AL30": [
       {
-        "title": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
-        "summary": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
-        "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
+        "title": "El riesgo país volvió a superar los 1.000 puntos en las primeras operaciones de este martes",
+        "summary": "El indicador avanzaba a 1.022 unidades en las primeras operaciones, 37 puntos por encima del cierre de ayer, tras una jornada de caídas para los bonos soberanos argentinos",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/",
+        "source": "Infobae Economía",
+        "time": "01/12 11:09",
+        "iso_date": "2026-12-01T14:09:32+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país vuelve a superar los 1.000 puntos básicos ante una nueva caída de los bonos Globales",
+        "summary": "Los títulos soberanos argentinos muestran una tendencia mixta este martes, con mejor desempeño entre los bonos bajo legislación local. En tanto, los Globales registran bajas generalizadas.",
+        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162",
         "source": "Ámbito",
-        "time": "01/12 07:00",
-        "iso_date": "2026-12-01T10:00:00+00:00",
+        "time": "01/12 10:41",
+        "iso_date": "2026-12-01T13:41:00+00:00",
         "tickers": [
           "AL30"
         ],
@@ -614,6 +676,18 @@
         "source": "El Cronista",
         "time": "30/11 18:13",
         "iso_date": "2026-11-30T21:13:01+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país trepó 22% y el MSCI Merval se hundió 13% en noviembre entre dudas locales y volatilidad global",
+        "summary": "El deterioro de la actividad económica, las dificultades para acumular reservas y las perspectivas de tasas elevadas en Estados Unidos condicionaron el desempeño de los mercados, pese al rebote de las últimas ruedas. De cara a diciembre, los analistas ponen el foco en los próx...",
+        "link": "https://www.ambito.com/finanzas/los-bonos-argentinos-rebotan-2-y-llevarian-alivio-al-riesgo-pais-n6350721",
+        "source": "Ámbito",
+        "time": "30/11 18:06",
+        "iso_date": "2026-11-30T21:06:00+00:00",
         "tickers": [
           "AL30"
         ],
