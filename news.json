@@ -1,18 +1,40 @@
 {
-  "updated_at": "2026-12-02T15:12:45.970595",
-  "updated_str": "02/12/2026 15:12",
+  "updated_at": "2026-12-02T15:31:19.871251",
+  "updated_str": "02/12/2026 15:31",
   "cutoff_hours": 48,
-  "total_news": 275,
+  "total_news": 315,
   "news": {
     "GENERAL": [
       {
-        "title": "El dólar mayorista tras tocar los $1.620, descomprime y baja mientras la city analiza la presencia oficial",
+        "title": "Así se comportan las acciones de Berkshire Hathaway tras la muerte de Warren Buffett",
+        "summary": "El conglomerado afronta la muerte de su histórico inversionista con US$357.000 millones en liquidez, una sucesión planificada y una aceleración de las recompras de acciones.",
+        "link": "https://www.bloomberglinea.com/mercados/asi-se-comportan-las-acciones-de-berkshire-hathaway-tras-la-muerte-de-warren-buffett/",
+        "source": "Bloomberg Línea AR",
+        "time": "02/12 12:15",
+        "iso_date": "2026-12-02T15:15:49+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El dólar mayorista descomprime y baja luego de marcar un nuevo récord mientras la city analiza la presencia oficial",
         "summary": "El tipo de cambio mayorista llegó hasta los $1.621, tras acumular una suba de casi 5% en noviembre. Los inversores monitorean la demanda de cobertura cambiaria y la capacidad del Banco Central para sostener la compra de reservas.",
         "link": "https://www.ambito.com/economia/el-dolar-inicia-diciembre-presion-pero-la-brecha-cambiaria-cayo-al-83-n6351537",
         "source": "Ámbito",
         "time": "02/12 12:09",
         "iso_date": "2026-12-02T15:09:00+00:00",
         "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Los bonos argentinos rebotan hasta 1,66% y el riesgo país opera en 980 puntos",
+        "summary": "Los títulos en dólares avanzan tras el anuncio de un programa del BID por u$s6.000 millones para financiar a la Argentina durante 2027",
+        "link": "https://www.iprofesional.com/finanzas/470788-bonos-argentinos-rebotan-166-y-el-riesgo-pais-se-ubica-en-980-puntos",
+        "source": "iProfesional",
+        "time": "02/12 12:00",
+        "iso_date": "2026-12-02T15:00:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
         "is_general": true
       },
       {
@@ -293,28 +315,6 @@
         "time": "02/12 06:00",
         "iso_date": "2026-12-02T09:00:01+00:00",
         "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "XP ve acciones de MercadoLibre subiendo hasta 30% en Wall Street",
-        "summary": "El broker brasileño mantuvo su recomendación de compra y fijó un precio objetivo de US$2.000, pese a recortar sus proyecciones de márgenes por mayores costos de envío. El papel acumula una baja de 25% en 12 meses.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/xp-ve-acciones-de-mercadolibre-subiendo-hasta-30-en-wall-street/",
-        "source": "Bloomberg Línea AR",
-        "time": "02/12 03:43",
-        "iso_date": "2026-12-02T06:43:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El Gobierno despeja el horizonte de vencimientos de deuda y todas las dudas se concentran a partir del 2028",
-        "summary": "Las garantías que aportará el BID permitirán colocar deuda a tasas bajas, que se suma a otros organismos que otorgarán financiamiento y el swap chino. Los bonos en dólares volvieron a caer, más allá de la leve baja del riesgo país",
-        "link": "https://www.infobae.com/economia/2026/12/02/el-gobierno-despeja-el-horizonte-de-vencimientos-de-deuda-y-todas-las-dudas-se-concentran-a-partir-del-2028/",
-        "source": "Infobae Economía",
-        "time": "02/12 02:44",
-        "iso_date": "2026-12-02T05:44:14+00:00",
-        "tickers": [
-          "AL30"
-        ],
         "is_general": true
       }
     ],
@@ -631,6 +631,18 @@
     "CEPU": [],
     "AL30": [
       {
+        "title": "Los bonos argentinos rebotan hasta 1,66% y el riesgo país opera en 980 puntos",
+        "summary": "Los títulos en dólares avanzan tras el anuncio de un programa del BID por u$s6.000 millones para financiar a la Argentina durante 2027",
+        "link": "https://www.iprofesional.com/finanzas/470788-bonos-argentinos-rebotan-166-y-el-riesgo-pais-se-ubica-en-980-puntos",
+        "source": "iProfesional",
+        "time": "02/12 12:00",
+        "iso_date": "2026-12-02T15:00:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
         "title": "¿Por qué bonos argentinos sufren tanto castigo?: el veredicto de 3 cumbres con inversores",
         "summary": "Grit Capital, Comafi y Bank of America relevaron las expectativas de inversores y analistas. Qué ven en la deuda argentina y qué puede pasar en 2027",
         "link": "https://www.iprofesional.com/finanzas/470735-bonos-argentinos-avanzan-nadie-compra-motivo-desalienta-inversores",
@@ -709,6 +721,30 @@
         "source": "Infobae Economía",
         "time": "01/12 18:33",
         "iso_date": "2026-12-01T21:33:54+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
+        "summary": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
+        "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
+        "source": "Ámbito",
+        "time": "01/12 07:00",
+        "iso_date": "2026-12-01T10:00:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
+        "summary": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
+        "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
+        "source": "Ámbito Mercados",
+        "time": "01/12 07:00",
+        "iso_date": "2026-12-01T10:00:00+00:00",
         "tickers": [
           "AL30"
         ],
