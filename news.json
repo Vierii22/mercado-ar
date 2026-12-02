@@ -1,329 +1,443 @@
 {
-  "updated_at": "2026-12-01T14:17:57.945267",
-  "updated_str": "01/12/2026 14:17",
+  "updated_at": "2026-12-02T07:46:53.365137",
+  "updated_str": "02/12/2026 07:46",
   "cutoff_hours": 48,
-  "total_news": 237,
+  "total_news": 266,
   "news": {
     "GENERAL": [
       {
-        "title": "El riesgo país volvió a superar los 1.000 puntos en las primeras operaciones de este martes",
-        "summary": "El indicador avanzaba a 1.022 unidades en las primeras operaciones, 37 puntos por encima del cierre de ayer, tras una jornada de caídas para los bonos soberanos argentinos",
+        "title": "XP ve acciones de MercadoLibre subiendo hasta 30% en Wall Street",
+        "summary": "El broker brasileño mantuvo su recomendación de compra y fijó un precio objetivo de US$2.000, pese a recortar sus proyecciones de márgenes por mayores costos de envío. El papel acumula una baja de 25% en 12 meses.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/xp-ve-acciones-de-mercadolibre-subiendo-hasta-30-en-wall-street/",
+        "source": "Bloomberg Línea AR",
+        "time": "02/12 03:43",
+        "iso_date": "2026-12-02T06:43:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El Gobierno despeja el horizonte de vencimientos de deuda y todas las dudas se concentran a partir del 2028",
+        "summary": "Las garantías que aportará el BID permitirán colocar deuda a tasas bajas, que se suma a otros organismos que otorgarán financiamiento y el swap chino. Los bonos en dólares volvieron a caer, más allá de la leve baja del riesgo país",
+        "link": "https://www.infobae.com/economia/2026/12/02/el-gobierno-despeja-el-horizonte-de-vencimientos-de-deuda-y-todas-las-dudas-se-concentran-a-partir-del-2028/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:44",
+        "iso_date": "2026-12-02T05:44:14+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Por cada argentino que vende dólares, hay dos que compran: cuál es el destino de los billetes adquiridos",
+        "summary": "En octubre las compras netas superaron los USD 2.500 millones. La mayor parte fue para ahorro en activos externos y después para gastos en turismo en la previa de la temporada de verano 2027/2027",
+        "link": "https://www.infobae.com/economia/2026/12/02/por-cada-argentino-que-vende-dolares-hay-dos-que-compran-cual-es-el-destino-de-los-billetes-adquiridos/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:43",
+        "iso_date": "2026-12-02T05:43:55+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El próximo gran negocio de YPF: tras lanzar Argentina LNG, ya negocia venderle energía a los data centers que podrían llegar al país",
+        "summary": "Tras cerrar el mayor proyecto de inversión privada de la historia del país, Horacio Marín reveló ante la industria que negocia con gigantes tecnológicos para proveerles energía en la Argentina",
+        "link": "https://www.infobae.com/economia/2026/12/02/el-proximo-gran-negocio-de-ypf-tras-lanzar-argentina-lng-ya-negocia-venderle-energia-a-los-data-centers-que-podrian-llegar-al-pais/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:43",
+        "iso_date": "2026-12-02T05:43:25+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Las 10 frases más recordadas de Warren Buffett, el inversor que hizo de la paciencia una estrategia",
+        "summary": "El “Oráculo de Omaha” murió a los 96 años y dejó enseñanzas sobre el valor de las empresas, el cuidado de la reputación y la calma frente a los vaivenes de la bolsa",
+        "link": "https://www.infobae.com/economia/2026/12/02/las-10-frases-mas-recordadas-de-warren-buffett-el-inversor-que-hizo-de-la-paciencia-una-estrategia/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:43",
+        "iso_date": "2026-12-02T05:43:09+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país perforó los 1.000 puntos pero una presión externa complica a los bonos argentinos",
+        "summary": "El respaldo del BID y las subas de los títulos dieron alivio al mercado local, aunque la suba de tasas en Estados Unidos, el dólar fuerte y el encarecimiento del petróleo mantienen la cautela entre los inversores",
+        "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-perforo-los-1000-puntos-pero-una-presion-externa-complica-a-los-bonos-argentinos/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:24",
+        "iso_date": "2026-12-02T05:24:57+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Wall Street, tasas y dólar: los 10 pronósticos de Bank of America para la economía y los mercados en 2027",
+        "summary": "BofA Global Research prevé un crecimiento económico mundial sostenido en 2027, impulsado por una continua y sólida inversión en IA. El sólido crecimiento del PBI y de los beneficios, junto con valoraciones más atractivas, debería traducirse en un potencial alcista para el créd...",
+        "link": "https://www.ambito.com/economia/wall-street-tasas-y-dolar-los-10-pronosticos-bank-of-america-la-y-los-mercados-2027-n6351498",
+        "source": "Ámbito",
+        "time": "02/12 00:00",
+        "iso_date": "2026-12-02T03:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Warren Buffett versus Wall Street: cuánto ganó con sus inversiones en casi 60 años",
+        "summary": "El llamado Oráculo de Omaha convirtió a Berkshire Hathaway en uno de los mayores casos de creación de riqueza de la historia de los mercados",
+        "link": "https://www.iprofesional.com/finanzas/470726-warren-buffett-versus-wall-street-cuanto-gano-con-sus-inversiones",
+        "source": "iProfesional",
+        "time": "01/12 23:16",
+        "iso_date": "2026-12-02T02:16:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Warren Buffett: quién era, qué hizo y por qué marcó la historia de Wall Street",
+        "summary": "El ‘Oráculo de Omaha’ transformó Berkshire Hathaway en un conglomerado de más de US$1 billón y desarrolló una filosofía de inversión que marcó a generaciones de inversionistas.",
+        "link": "https://www.bloomberglinea.com/mercados/warren-buffett-quien-era-que-hizo-y-por-que-marco-la-historia-de-wall-street/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 21:48",
+        "iso_date": "2026-12-02T00:48:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Horacio Marín: “YPF va a ganar cuatro veces más y el año que viene vamos a pagar USD 2.000 millones de impuestos”",
+        "summary": "En una entrevista con Infobae en Vivo, el presidente de la petrolera defendió el RIGI, detalló el financiamiento récord para el proyecto de GNL y proyectó que Argentina pasará a ser “un país petrolero” con exportaciones por unos USD 55.000 millones hacia 2031",
+        "link": "https://www.infobae.com/economia/2026/12/02/horacio-marin-ypf-va-a-ganar-cuatro-veces-mas-y-el-ano-que-viene-vamos-a-pagar-usd-2000-millones-de-impuestos/",
+        "source": "Infobae Economía",
+        "time": "01/12 21:03",
+        "iso_date": "2026-12-02T00:03:13+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Mercado Pago obtuvo la licencia del BCRA y se prepara para operar como banco: qué deben saber los usuarios",
+        "summary": "La autorización permitirá a la compañía sumar el pago de salarios y jubilaciones, aunque conservará su esquema completamente en línea y comunicará los nuevos servicios cuando estén disponibles para sus usuarios",
+        "link": "https://www.infobae.com/economia/2026/12/01/mercado-pago-obtuvo-la-licencia-del-bcra-y-se-prepara-para-operar-como-banco-digital-que-deben-saber-los-usuarios/",
+        "source": "Infobae Economía",
+        "time": "01/12 20:43",
+        "iso_date": "2026-12-01T23:43:15+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Mercado Pago obtuvo la licencia del BCRA y podrá operar como banco en Argentina",
+        "summary": "La decisión fue comunicada este martes por el presidente de MercadoLibre en Argentina, Juan Martín De la Serna, durante un brindis de fin de año que organizó la empresa en Buenos Aires.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/mercado-pago-obtuvo-la-licencia-del-bcra-y-podra-operar-como-banco-en-argentina/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 20:19",
+        "iso_date": "2026-12-01T23:19:56+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Sueldos, jubilación y plazo fijo: qué cambia para usuarios de Mercado Pago que ya es banco",
+        "summary": "Con la autorización por parte del Banco Central, la billetera mejorará su oferta y permitirá cobrar sueldos y lanzar nuevos instrumentos financieros",
+        "link": "https://www.iprofesional.com/finanzas/470717-que-cambiara-para-usuarios-de-mercado-pago-que-ya-es-banco",
+        "source": "iProfesional",
+        "time": "01/12 20:18",
+        "iso_date": "2026-12-01T23:18:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Mercado Pago comenzará a operar como banco tras obtener la autorización del BCRA",
+        "summary": "La empresa fundada por Marcos Galperin informó este martes que obtuvo la autorización del Banco Central para operar como entidad financiera",
+        "link": "https://www.iprofesional.com/economia/470719-mercado-pago-comenzara-a-operar-como-banco-tras-obtener-la-autorizacion-del-bcra",
+        "source": "iProfesional",
+        "time": "01/12 20:15",
+        "iso_date": "2026-12-01T23:15:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Los jacarandás de Karina, faltazos y el reencuentro con Bullrich: el detrás de escena del estreno de Macri",
+        "summary": "El expresidente estrenó su documental con gran parte del gabinete de Milei invitado, aunque hubo faltados contundentes. El regreso de “La Piba” en plena negociación por una alianza para 2027. El guiño de la hermana del líder de LLA sobre el presente y futuro de la Ciudad que e...",
+        "link": "https://www.cronista.com/economia-politica/los-jacarandas-de-karina-los-faltazos-del-gobierno-y-el-reencuentro-con-bullrich-asi-fue-el-estreno-de-macri/",
+        "source": "El Cronista",
+        "time": "01/12 19:48",
+        "iso_date": "2026-12-01T22:48:18+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Argentina potencia petrolera: en qué proyectos inmobiliarios invertir ahora en Vaca Muerta",
+        "summary": "El megaproyecto de YPF, Eni y XRG por u$s50.750 millones refuerza expectativas sobre la región. Añelo concentra el avance de construcción y vivienda.",
+        "link": "https://www.iprofesional.com/realestate/470709-argentina-potencia-petrolera-en-que-proyectos-inmobiliarios-invertir-en-vaca-muerta",
+        "source": "iProfesional",
+        "time": "01/12 19:45",
+        "iso_date": "2026-12-01T22:45:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "\"Argentina será Kuwait\": cómo cambiará el sur del país en 10 años por dólares del petróleo",
+        "summary": "Del boom petrolero a la potencia exportadora global. Qué dicen las proyecciones sobre el salto en empleo, migración e infraestructura en la Patagonia",
+        "link": "https://www.iprofesional.com/energia/470573-argentina-sera-kuwait-como-sera-el-sur-del-pais-con-los-dolares-del-petroleo-en-10-anos",
+        "source": "iProfesional",
+        "time": "01/12 19:30",
+        "iso_date": "2026-12-01T22:30:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Dos gigantes brasileños en alerta por las elecciones 2027 y el riesgo país arriba de 1.000 puntos",
+        "summary": "Dos de los principales jugadores -Bradesco y BTG Pactual- se sumaron a las dudas de Wall Street sobre la performance de LLA.",
+        "link": "https://eleconomista.com.ar/finanzas/dos-gigantes-brasilenos-alerta-elecciones-2027-riesgo-pais-arriba-1000-puntos-n100097",
+        "source": "El Economista",
+        "time": "01/12 19:27",
+        "iso_date": "2026-12-01T22:27:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Cómo es el plan de Camuzzi para abastecer con gas a Vaca Muerta",
+        "summary": "Invertirá en una planta compresora y una flota de tráilers para abastecer a las operadoras en el campo y sustituir parte de los combustibles líquidos",
+        "link": "https://www.iprofesional.com/negocios/470704-camuzzi-desembarca-en-vaca-muerta-con-gas-para-reducir-el-uso-de-diesel",
+        "source": "iProfesional",
+        "time": "01/12 19:26",
+        "iso_date": "2026-12-01T22:26:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "La mayor distribuidora de gas del país desembarca en el negocio de servicios en Vaca Muerta con una inversión de USD 12 millones",
+        "summary": "Camuzzi lanzó un esquema de abastecimiento de GNC para fracturadores que apunta a replicar la transición energética que ya transformó las operaciones no convencionales en el Permian de Estados Unidos",
+        "link": "https://www.infobae.com/economia/2026/12/01/la-mayor-distribuidora-de-gas-del-pais-desembarca-en-el-negocio-de-servicios-en-vaca-muerta-con-una-inversion-de-usd-12-millones/",
+        "source": "Infobae Economía",
+        "time": "01/12 19:02",
+        "iso_date": "2026-12-01T22:02:28+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Plazo fijo en dólares a 30 días: ¿conviene inmovilizar ahorros con las tasas actuales?",
+        "summary": "Los bancos ofrecen distintas ganancias para quienes buscan hacer rendir sus dólares. La diferencia entre las tasas y la disponibilidad del dinero son aspectos a considerar.",
+        "link": "https://www.ambito.com/economia/plazo-fijo-dolares-30-dias-conviene-inmovilizar-ahorros-las-tasas-actuales-n6351260",
+        "source": "Ámbito",
+        "time": "01/12 19:00",
+        "iso_date": "2026-12-01T22:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "La recaudación tributaria quedó por debajo de la inflación en noviembre: cuáles son los factores que explican la baja",
+        "summary": "Después de dos meses de aumento en valores reales ARCA registró leves caídas respecto de la suba del IPC en los últimos 12 meses en todos los recursos: impositivos, aduaneros y de la Seguridad Social",
+        "link": "https://www.infobae.com/economia/2026/12/01/la-recaudacion-tributaria-quedo-por-debajo-de-la-inflacion-en-noviembre-cuales-son-los-factores-que-explican-la-baja/",
+        "source": "Infobae Economía",
+        "time": "01/12 18:52",
+        "iso_date": "2026-12-01T21:52:15+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El pronóstico del número dos de Caputo para el dólar: “Espero una relativa estabilidad del tipo de cambio en 2027”",
+        "summary": "El viceministro, José Luis Daza, sostuvo la tendencia que ven en el plano cambiario va en contra de lo que muchos piensan y que el año que viene van a crecer los empleos y los salarios. Su postura inicial en contra del RIGI",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-pronositico-del-numero-dos-de-caputo-para-el-dolar-espero-una-relativa-estabilidad-del-tipo-de-cambio-en-2027/",
+        "source": "Infobae Economía",
+        "time": "01/12 18:50",
+        "iso_date": "2026-12-01T21:50:39+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país cerró a la baja tras superar los 1.000 puntos, el dólar subió por segundo día y cayeron las acciones argentinas",
+        "summary": "El indicador elaborado por JP Morgan cedió a 968 unidades tras una rueda volátil, mientras el tipo de cambio oficial alcanzó $1.617, el Banco Central no intervino en el mercado y cayó la Bolsa porteña",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/",
+        "source": "Infobae Economía",
+        "time": "01/12 18:39",
+        "iso_date": "2026-12-01T21:39:15+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país cayó tras superar los 1.000 puntos básicos durante buena parte del día",
+        "summary": "El indicador llegó a tocar 1.022 unidades y luego bajó a 968 puntos, por debajo del indicador de ayer. Las acciones mostraron mayoría de bajas",
         "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/",
         "source": "Infobae Economía",
-        "time": "01/12 11:09",
-        "iso_date": "2026-12-01T14:09:32+00:00",
+        "time": "01/12 18:33",
+        "iso_date": "2026-12-01T21:33:54+00:00",
         "tickers": [
           "AL30"
         ],
         "is_general": true
       },
       {
-        "title": "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así fue la presentación de Argentina LNG",
-        "summary": "La petrolera estatal y sus socios italiano y emiratí sellaron en el Palacio Libertad la mayor inversión privada de la historia argentina para exportar el gas de Vaca Muerta a los mercados de Europa y Asia desde 2030",
-        "link": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
-        "source": "Infobae Economía",
-        "time": "01/12 11:03",
-        "iso_date": "2026-12-01T14:03:16+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Jensen Huang, CEO de Nvidia, comparece ante el Congreso: qué está en juego para sus acciones",
-        "summary": "Las comparecencias de Jensen Huang ante el Congreso pondrán a prueba la confianza de Wall Street en Nvidia y las perspectivas de crecimiento del sector tecnológico hacia 2027.",
-        "link": "https://www.bloomberglinea.com/mercados/jensen-huang-ceo-de-nvidia-comparece-ante-el-congreso-que-esta-en-juego-para-sus-acciones/",
-        "source": "Bloomberg Línea AR",
-        "time": "01/12 11:01",
-        "iso_date": "2026-12-01T14:01:56+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Cuánto cuesta hacer una sucesión en Argentina: tasas, honorarios y gastos clave al heredar una casa",
-        "summary": "Heredar una propiedad puede traer gastos importantes para una familia. Los montos cambian según el lugar donde se haga el trámite y el valor del inmueble.",
-        "link": "https://www.ambito.com/economia/cuanto-cuesta-hacer-una-sucesion-argentina-tasas-honorarios-y-gastos-clave-al-heredar-una-casa-n6350785",
-        "source": "Ámbito Mercados",
-        "time": "01/12 11:00",
-        "iso_date": "2026-12-01T14:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este martes 1 de diciembre",
-        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-        "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-martes-1-diciembre-n6351073",
-        "source": "Ámbito",
-        "time": "01/12 10:58",
-        "iso_date": "2026-12-01T13:58:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El dólar comienza diciembre bajo presión: alcanza un nuevo récord tras cerrar noviembre con un avance del 5%",
-        "summary": "En la previa a la apertura de este martes, los inversores siguen de cerca la evolución de la brecha cambiaria, la demanda de cobertura y las reservas del BCRA. El dólar mayorista viene de acumular una suba de casi 5% mensual.",
-        "link": "https://www.ambito.com/finanzas/el-dolar-comienza-diciembre-presion-cerrar-noviembre-su-maximo-nominal-historico-n6351082",
-        "source": "Ámbito",
-        "time": "01/12 10:54",
-        "iso_date": "2026-12-01T13:54:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Dólar blue hoy: a cuánto opera este martes 1 de diciembre",
-        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-        "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-1-diciembre-n6351050",
-        "source": "Ámbito",
-        "time": "01/12 10:51",
-        "iso_date": "2026-12-01T13:51:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Dólar hoy: a cuánto cotiza este martes 1 de diciembre",
-        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-        "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-1-diciembre-n6351049",
-        "source": "Ámbito",
-        "time": "01/12 10:50",
-        "iso_date": "2026-12-01T13:50:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El Gobierno autorizó la compra de Telefónica por parte de Telecom y las empresas inician el proceso de fusión",
-        "summary": "Telecom informó este martes a la Comisión Nacional de Valores (CNV) que recibió los avales regulatorios definitivos, luego de que debió desprenderse de 6 millones de usuarios de telefonía móvil para cumplir con las exigencias en materia de defensa de la competencia",
-        "link": "https://www.infobae.com/economia/2026/12/01/el-gobierno-autorizo-la-compra-de-telefonica-por-parte-de-telecom-y-las-empresas-inician-el-proceso-de-fusion/",
-        "source": "Infobae Economía",
-        "time": "01/12 10:47",
-        "iso_date": "2026-12-01T13:47:44+00:00",
-        "tickers": [
-          "TECO2"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "En qué invertir en diciembre: los bonos, acciones y Cedears que eligen los expertos",
-        "summary": "Para inversores conservadores, recomiendan bonos y ONs, mientras que la renta variable queda limitada a Cedears defensivos. Las mejores alternativas para perfiles más agresivos.",
-        "link": "https://www.ambito.com/finanzas/en-que-invertir-diciembre-los-bonos-acciones-y-cedears-que-eligen-los-expertos-n6351135",
-        "source": "Ámbito",
-        "time": "01/12 10:46",
-        "iso_date": "2026-12-01T13:46:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país vuelve a superar los 1.000 puntos básicos ante una nueva caída de los bonos Globales",
-        "summary": "Los títulos soberanos argentinos muestran una tendencia mixta este martes, con mejor desempeño entre los bonos bajo legislación local. En tanto, los Globales registran bajas generalizadas.",
-        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162",
-        "source": "Ámbito",
-        "time": "01/12 10:41",
-        "iso_date": "2026-12-01T13:41:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Nuevo alivio judicial para Milei en $LIBRA: las tres decisiones del juez en contra de volver a investigar",
-        "summary": "El magistrado Martínez de Giorgi rechazó los recursos de damnificados y de la Procuraduría de Investigaciones Administrativas en contra del sobreseimiento del Presidente y los otros imputados. También desestimó el planteo de dos organizaciones civiles. Los argumentos",
-        "link": "https://www.cronista.com/economia-politica/nuevo-alivio-judicial-para-milei-en-la-causa-libra-las-tres-decisiones-del-juez-en-contra-de-volver-a-investigar/",
-        "source": "El Cronista",
-        "time": "01/12 10:06",
-        "iso_date": "2026-12-01T13:06:14+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Donald Trump evalúa que el Gobierno de EEUU compre una participación en Nvidia: se disparan las acciones",
-        "summary": "La Casa Blanca analiza ingresar al capital del gigante tecnológico, poco más de un año después de concretar una operación similar con Intel. Por el momento, no hubo conversaciones formales con la compañía.",
-        "link": "https://www.ambito.com/finanzas/donald-trump-evalua-comprar-una-participacion-nvidia-y-las-acciones-la-compania-suben-mas-3-n6351129",
-        "source": "Ámbito",
-        "time": "01/12 09:40",
-        "iso_date": "2026-12-01T12:40:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Bitcoin sorprende y trepa hasta los u$s61.000, pese a la expectativa de suba de tasas de la Fed y los ETFs",
-        "summary": "La principal criptomoneda se incrementa casi 2,8%, en un marco dónde la mayoría de las altcoin cotizan al alza. Sin embargo, retiros récord de ETFs de Bitcoin en noviembre impactan el mercado, mientras el banco central estadounidense se prepara para subir las tasas.",
-        "link": "https://www.ambito.com/finanzas/bitcoin-sorprende-y-trepa-los-us61000-pese-la-expectativa-suba-tasas-la-fed-y-los-etfs-n6351092",
-        "source": "Ámbito",
-        "time": "01/12 09:37",
-        "iso_date": "2026-12-01T12:37:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El agro liquidó USD 1.970 millones en noviembre y acumula más de USD 27.000 millones en lo que va del año",
-        "summary": "El ingreso de dólares del principal complejo exportador presentó un avance interanual pronunciado, aunque registró una caída frente a octubre",
-        "link": "https://www.infobae.com/economia/2026/12/01/el-agro-liquido-usd-1970-millones-en-noviembre-y-acumula-mas-de-usd-27000-millones-en-lo-que-va-del-ano/",
-        "source": "Infobae Economía",
-        "time": "01/12 09:22",
-        "iso_date": "2026-12-01T12:22:23+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "IPC de noviembre 2026: qué inflación esperan las consultoras en Argentina",
-        "summary": "En octubre, el Índice de Precios al Consumidor (IPC) había escalado a 2,2%. Cuáles son las proyecciones de noviembre y qué pasó con el rubro de alimentos.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/ipc-de-noviembre-2026-que-inflacion-esperan-las-consultoras-en-argentina/",
-        "source": "Bloomberg Línea AR",
-        "time": "01/12 09:19",
-        "iso_date": "2026-12-01T12:19:45+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Rodríguez Larreta y Cristina Kirchner, ¿aliados para 2027?: el exPRO dice que “no tendría problemas” en reunirse con ella",
-        "summary": "El ex jefe de Gobierno porteño abrió la puerta a un posible acuerdo electoral con el kirchnerismo en busca de armar un frente amplio contra Milei.",
-        "link": "https://www.cronista.com/economia-politica/rodriguez-larreta-y-cristina-kirchner-aliados-para-2027-el-expro-dice-que-no-tendria-problemas-en-reunirse-con-ella/",
-        "source": "El Cronista",
-        "time": "01/12 08:59",
-        "iso_date": "2026-12-01T11:59:32+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja",
-        "summary": "Los precios de la energía fueron el principal factor de la aceleración inflacionaria entre los países miembro de la OCDE.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
-        "source": "Bloomberg Línea AR",
-        "time": "01/12 08:56",
-        "iso_date": "2026-12-01T11:56:53+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Lula da Silva analiza un nuevo paquete de ajuste fiscal para contener el crecimiento de la deuda pública",
-        "summary": "Con los inversores dudando de si el gobierno brasileño estabilice la deuda pública, el presidente reelecto evalúa más medidas de impacto fiscal. La llegada de Trabuco, entre la confianza del mandatario y la esperanza de los inversores.",
-        "link": "https://www.ambito.com/economia/lula-da-silva-analiza-un-nuevo-paquete-ajuste-fiscal-contener-el-crecimiento-la-deuda-publica-n6351083",
-        "source": "Ámbito Mercados",
-        "time": "01/12 08:51",
-        "iso_date": "2026-12-01T11:51:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Argentina LNG: “Este proyecto va a aumentar aproximadamente el 50% toda la producción de gas del país”",
-        "summary": "El megaproyecto impulsado por YPF, Eni y XRG prevé una inversión de USD 51.000 millones para transformar el gas de Vaca Muerta en GNL y exportarlo a los mercados internacionales",
-        "link": "https://www.infobae.com/economia/2026/12/01/argentina-lng-este-proyecto-va-a-aumentar-aproximadamente-el-50-toda-la-produccion-de-gas-del-pais/",
-        "source": "Infobae Economía",
-        "time": "01/12 08:48",
-        "iso_date": "2026-12-01T11:48:54+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Wall Street adelanta una nueva jornada al alza, en medio de rumores sobre una participación de EEUU en Nvidia",
-        "summary": "Los futuros de las acciones estadounidenses prolongaron su repunte por tercer día consecutivo, mientras que las acciones de Nvidia se dispararon después de que, según se informó, Trump planteara la idea de que el gobierno de EEUU adquiriera una participación en la empresa fabr...",
-        "link": "https://www.ambito.com/finanzas/wall-street-adelanta-una-nueva-jornada-al-alza-medio-rumores-una-participacion-eeuu-nvidia-n6351087",
-        "source": "Ámbito",
-        "time": "01/12 08:48",
-        "iso_date": "2026-12-01T11:48:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Cómo se financiará el proyecto que busca convertir a Argentina en potencia de GNL",
-        "summary": "YPF, ENI y XRG combinarán capital propio, deuda y préstamos de organismos internacionales para financiar la primera etapa del proyecto",
-        "link": "https://www.cronista.com/economia-politica/como-se-financiara-el-proyecto-que-traera-una-lluvia-de-dolares-al-pais/",
-        "source": "El Cronista",
-        "time": "01/12 08:26",
-        "iso_date": "2026-12-01T11:26:00+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Oficializaron el aumento de las jubilaciones y asignaciones de diciembre: de cuánto será el haber mínimo y el bono",
-        "summary": "El ajuste sigue a la inflación de octubre y alcanza también a la PUAM, la PBU y las asignaciones familiares. El haber máximo queda en $3.053.622,04.",
-        "link": "https://www.ambito.com/economia/oficializaron-el-aumento-las-jubilaciones-y-asignaciones-diciembre-cuanto-sera-el-haber-minimo-y-el-bono-n6351066",
-        "source": "Ámbito Mercados",
-        "time": "01/12 08:05",
-        "iso_date": "2026-12-01T11:05:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Personal de frigoríficos cerró paritaria hasta febrero: cómo quedó la escala salarial",
-        "summary": "La suba ronda el 8%. El gremio y las cámaras volverán a reunirse en febrero. Reclaman que se active la producción y el pago del bono de fin de año",
-        "link": "https://www.iprofesional.com/economia/470574-personal-de-frigorificos-cerro-paritaria-hasta-febrero-como-quedo-la-escala-salarial",
+        "title": "Canjeó puntos para viajar a Miami, no pudo volar y perdió el juicio contra Galicia y Gol",
+        "summary": "El pasajero olvidó poner su apellido en la reserva. La Cámara revocó la condena inicial a las empresas, atribuyendo la negligencia al cliente",
+        "link": "https://www.iprofesional.com/legales/470695-canjeo-puntos-para-volar-a-miami-no-pudo-hacerlo-y-perdio-un-juicio",
         "source": "iProfesional",
-        "time": "01/12 07:16",
-        "iso_date": "2026-12-01T10:16:00+00:00",
+        "time": "01/12 18:30",
+        "iso_date": "2026-12-01T21:30:00+00:00",
         "tickers": [
-          "TECO2"
+          "GGAL"
         ],
         "is_general": false
       },
       {
-        "title": "ARCA habilita la inscripción al Fondo de Asistencia Laboral",
-        "summary": "ARCA abre la inscripción de la identificación ID FAL de la empresa en una administradora de Fondos de Asistencia Laboral y habrá un mes para hacerlo",
-        "link": "https://www.iprofesional.com/impuestos/470507-arca-habilita-la-inscripcion-al-fondo-de-asistencia-laboral",
-        "source": "iProfesional",
-        "time": "01/12 07:03",
-        "iso_date": "2026-12-01T10:03:00+00:00",
+        "title": "La recaudación crece menos que la inflación y el IVA vuelve a ser la señal de alerta",
+        "summary": "El IVA solo trepó 19%, y Ganancias ayudó a frenar la baja.",
+        "link": "https://www.cronista.com/economia-politica/la-recaudacion-crece-menos-que-la-inflacion-y-el-iva-vuelve-a-ser-la-senal-de-alerta/",
+        "source": "El Cronista",
+        "time": "01/12 18:17",
+        "iso_date": "2026-12-01T21:17:50+00:00",
         "tickers": [],
         "is_general": true
       },
       {
-        "title": "BCRA desplegó una artillería millonaria para frenar al dólar pero para la City no alcanza",
-        "summary": "El Central vendió cobertura cambiaria por más de u$s3.150 millones en noviembre. El dólar subió 5% el mes pasado, por encima de la inflación esperada",
-        "link": "https://www.iprofesional.com/finanzas/470542-la-millonaria-artilleria-que-desplego-el-bcra-para-contener-al-dolar",
-        "source": "iProfesional",
-        "time": "01/12 07:01",
-        "iso_date": "2026-12-01T10:01:00+00:00",
+        "title": "La recaudación de noviembre registró una leve caída real, en medio de otro fuerte retroceso del IVA",
+        "summary": "Los ingresos tributarios reportados por ARCA alcanzaron en noviembre los $20,45 billones, con una suba nominal interanual del 31,4%, por debajo de la inflación estimada del 32,2% para el período. El resultado estuvo condicionado por una nueva y pronunciada caída real en la rec...",
+        "link": "https://www.ambito.com/la-recaudacion-noviembre-registro-una-leve-caida-real-medio-otro-fuerte-retroceso-del-iva-n6351438",
+        "source": "Ámbito",
+        "time": "01/12 18:15",
+        "iso_date": "2026-12-01T21:15:00+00:00",
         "tickers": [],
         "is_general": true
       },
       {
-        "title": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
-        "summary": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
-        "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
-        "source": "Ámbito Mercados",
-        "time": "01/12 07:00",
-        "iso_date": "2026-12-01T10:00:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Dólar, tasas o inflación: ¿cuál ganará la carrera en un diciembre marcado por aguinaldos y la cobertura de cara a 2027?",
-        "summary": "La mayor demanda de pesos por el pago de aguinaldos y los gastos de las fiestas podría moderar la presión sobre los dólares financieros. Sin embargo, la búsqueda de cobertura cambiaria, los abultados vencimientos de deuda en moneda local y la incertidumbre sobre el financiamie...",
-        "link": "https://www.ambito.com/economia/dolar-tasas-o-inflacion-cual-ganara-la-carrera-un-diciembre-marcado-aguinaldos-y-la-cobertura-cara-2027-n6350826",
-        "source": "Ámbito Mercados",
-        "time": "01/12 07:00",
-        "iso_date": "2026-12-01T10:00:00+00:00",
+        "title": "S&P 500 arranca diciembre al alza y alcanza tres jornadas de ganancias en línea",
+        "summary": "El repunte tecnológico permitió a Wall Street encadenar tres jornadas de ganancias. Los sólidos datos económicos de Estados Unidos reforzaron las apuestas por nuevas alzas de tasas de la Fed.",
+        "link": "https://www.bloomberglinea.com/mercados/sp-500-sube-por-repunte-de-la-ia-y-con-la-atencion-en-testimonio-del-ceo-de-nvidia-en-el-congreso/",
+        "source": "Bloomberg Línea AR",
+        "time": "01/12 18:02",
+        "iso_date": "2026-12-01T21:02:34+00:00",
         "tickers": [],
         "is_general": true
       },
       {
-        "title": "La mirada de los inversores externos: aplauden las políticas de Javier Milei pero temen el avance de la oposición para 2027",
-        "summary": "A pesar del fuerte respaldo empresario al rumbo fiscal y las extraordinarias proyecciones de superávit comercial, los analistas internacionales imponen cautela bajo la consigna de \"Wait and see\". Preocupación por la fragilidad institucional y el temor al regreso del péndulo po...",
-        "link": "https://www.ambito.com/economia/la-mirada-los-inversores-externos-aplauden-las-politicas-milei-pero-temen-el-avance-la-oposicion-2027-n6351019",
-        "source": "Ámbito Mercados",
-        "time": "01/12 07:00",
-        "iso_date": "2026-12-01T10:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Alarma en EEUU: la quiebra de un banco con activos por u$s5.900 millones expone los riesgos de la deuda inmobiliaria",
-        "summary": "El viernes clausuraron un banco de Indiana con activos por casi 6.000 millones de dólares. Los analistas advierten que los bancos regionales en EEUU están empezando a quebrar de nuevo. ¿La culpa?, los bienes inmuebles comerciales. También la suba de las tasas.",
-        "link": "https://www.ambito.com/economia/eeuu-otra-vez-bancos-regionales-la-picota-n6351023",
-        "source": "Ámbito Mercados",
-        "time": "01/12 07:00",
-        "iso_date": "2026-12-01T10:00:00+00:00",
+        "title": "El BID anunció financiamiento por USD 6.000 millones para la Argentina en 2027",
+        "summary": "El presidente recibió en la Casa Rosada a Ilan Goldfajn. También participó el ministro de Economía, Luis Caputo. El encuentro ocurrió en medio de las gestiones del Gobierno para fortalecer su programa financiero",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-bid-anuncio-financiamiento-por-usd-6000-millones-para-la-argentina-en-2027/",
+        "source": "Infobae Economía",
+        "time": "01/12 17:59",
+        "iso_date": "2026-12-01T20:59:22+00:00",
         "tickers": [],
         "is_general": true
       }
     ],
     "YPFD": [
       {
+        "title": "El próximo gran negocio de YPF: tras lanzar Argentina LNG, ya negocia venderle energía a los data centers que podrían llegar al país",
+        "summary": "Tras cerrar el mayor proyecto de inversión privada de la historia del país, Horacio Marín reveló ante la industria que negocia con gigantes tecnológicos para proveerles energía en la Argentina",
+        "link": "https://www.infobae.com/economia/2026/12/02/el-proximo-gran-negocio-de-ypf-tras-lanzar-argentina-lng-ya-negocia-venderle-energia-a-los-data-centers-que-podrian-llegar-al-pais/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:43",
+        "iso_date": "2026-12-02T05:43:25+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Horacio Marín: “YPF va a ganar cuatro veces más y el año que viene vamos a pagar USD 2.000 millones de impuestos”",
+        "summary": "En una entrevista con Infobae en Vivo, el presidente de la petrolera defendió el RIGI, detalló el financiamiento récord para el proyecto de GNL y proyectó que Argentina pasará a ser “un país petrolero” con exportaciones por unos USD 55.000 millones hacia 2031",
+        "link": "https://www.infobae.com/economia/2026/12/02/horacio-marin-ypf-va-a-ganar-cuatro-veces-mas-y-el-ano-que-viene-vamos-a-pagar-usd-2000-millones-de-impuestos/",
+        "source": "Infobae Economía",
+        "time": "01/12 21:03",
+        "iso_date": "2026-12-02T00:03:13+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Argentina potencia petrolera: en qué proyectos inmobiliarios invertir ahora en Vaca Muerta",
+        "summary": "El megaproyecto de YPF, Eni y XRG por u$s50.750 millones refuerza expectativas sobre la región. Añelo concentra el avance de construcción y vivienda.",
+        "link": "https://www.iprofesional.com/realestate/470709-argentina-potencia-petrolera-en-que-proyectos-inmobiliarios-invertir-en-vaca-muerta",
+        "source": "iProfesional",
+        "time": "01/12 19:45",
+        "iso_date": "2026-12-01T22:45:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Cómo es el plan de Camuzzi para abastecer con gas a Vaca Muerta",
+        "summary": "Invertirá en una planta compresora y una flota de tráilers para abastecer a las operadoras en el campo y sustituir parte de los combustibles líquidos",
+        "link": "https://www.iprofesional.com/negocios/470704-camuzzi-desembarca-en-vaca-muerta-con-gas-para-reducir-el-uso-de-diesel",
+        "source": "iProfesional",
+        "time": "01/12 19:26",
+        "iso_date": "2026-12-01T22:26:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "La mayor distribuidora de gas del país desembarca en el negocio de servicios en Vaca Muerta con una inversión de USD 12 millones",
+        "summary": "Camuzzi lanzó un esquema de abastecimiento de GNC para fracturadores que apunta a replicar la transición energética que ya transformó las operaciones no convencionales en el Permian de Estados Unidos",
+        "link": "https://www.infobae.com/economia/2026/12/01/la-mayor-distribuidora-de-gas-del-pais-desembarca-en-el-negocio-de-servicios-en-vaca-muerta-con-una-inversion-de-usd-12-millones/",
+        "source": "Infobae Economía",
+        "time": "01/12 19:02",
+        "iso_date": "2026-12-01T22:02:28+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Más de 2.800 Pymes buscan sumarse al boom de Vaca Muerta tras histórico anuncio de YPF",
+        "summary": "El Gobierno apuesta a reactivar el motor productivo convocando a pequeñas y medianas empresas para conectar con grandes firmas energéticas",
+        "link": "https://www.iprofesional.com/economia/470684-pymes-limite-milei-apuesta-todo-anuncio-marcar-antes-despues",
+        "source": "iProfesional",
+        "time": "01/12 17:31",
+        "iso_date": "2026-12-01T20:31:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Un gigante petrolero de Colombia invertirá u$s1.000 millones en Vaca Muerta",
+        "summary": "El plan abarca las áreas Loma Jarillosa Este y Puesto Silva Oeste, en Neuquén. Se proyectan 680 empleos entre directos e indirectos en la construcción",
+        "link": "https://www.iprofesional.com/economia/470653-empresa-petrolera-geopark-de-colombia-invertira-1000-millones-de-dolares-en-vaca-muerta",
+        "source": "iProfesional",
+        "time": "01/12 13:30",
+        "iso_date": "2026-12-01T16:30:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "El Gobierno aprobó el RIGI para una petrolera latinoamericana que invertirá USD 1.068 millones en Vaca Muerta",
+        "summary": "GeoPark llegó al país en 2006, se fue en 2021 y regresó en 2025 tras una compra frustrada. Ahora tiene luz verde del régimen para desarrollar un hub petrolero en Vaca Muerta",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-gobierno-aprobo-el-rigi-para-una-petrolera-latinoamericana-que-invertira-usd-1068-millones-en-vaca-muerta/",
+        "source": "Infobae Economía",
+        "time": "01/12 12:44",
+        "iso_date": "2026-12-01T15:44:52+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Cómo se financiará el proyecto que busca convertir a Argentina en potencia de GNL",
+        "summary": "YPF, ENI y XRG combinarán capital propio, deuda y préstamos de organismos internacionales para financiar la primera etapa del proyecto",
+        "link": "https://www.cronista.com/economia-politica/como-se-financiara-el-proyecto-que-traera-una-lluvia-de-dolares-al-pais/",
+        "source": "El Cronista",
+        "time": "01/12 11:25",
+        "iso_date": "2026-12-01T14:25:11+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": true
+      },
+      {
         "title": "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así fue la presentación de Argentina LNG",
         "summary": "La petrolera estatal y sus socios italiano y emiratí sellaron en el Palacio Libertad la mayor inversión privada de la historia argentina para exportar el gas de Vaca Muerta a los mercados de Europa y Asia desde 2030",
         "link": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
@@ -346,18 +460,6 @@
           "YPFD"
         ],
         "is_general": false
-      },
-      {
-        "title": "Cómo se financiará el proyecto que busca convertir a Argentina en potencia de GNL",
-        "summary": "YPF, ENI y XRG combinarán capital propio, deuda y préstamos de organismos internacionales para financiar la primera etapa del proyecto",
-        "link": "https://www.cronista.com/economia-politica/como-se-financiara-el-proyecto-que-traera-una-lluvia-de-dolares-al-pais/",
-        "source": "El Cronista",
-        "time": "01/12 08:26",
-        "iso_date": "2026-12-01T11:26:00+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": true
       },
       {
         "title": "Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta",
@@ -502,26 +604,39 @@
           "YPFD"
         ],
         "is_general": false
-      },
+      }
+    ],
+    "GGAL": [
       {
-        "title": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
-        "summary": "YPF, Eni y XRG firmarán la decisión final de inversión. Son 3.000 páginas de contratos, USD 50.750 millones de inversión y una arquitectura legal que hace que retroceder sea, en la práctica, inviable",
-        "link": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
-        "source": "Infobae Economía",
-        "time": "29/11 17:04",
-        "iso_date": "2026-11-29T20:04:48+00:00",
+        "title": "Canjeó puntos para viajar a Miami, no pudo volar y perdió el juicio contra Galicia y Gol",
+        "summary": "El pasajero olvidó poner su apellido en la reserva. La Cámara revocó la condena inicial a las empresas, atribuyendo la negligencia al cliente",
+        "link": "https://www.iprofesional.com/legales/470695-canjeo-puntos-para-volar-a-miami-no-pudo-hacerlo-y-perdio-un-juicio",
+        "source": "iProfesional",
+        "time": "01/12 18:30",
+        "iso_date": "2026-12-01T21:30:00+00:00",
         "tickers": [
-          "YPFD"
+          "GGAL"
         ],
         "is_general": false
       }
     ],
-    "GGAL": [],
     "PAMP": [],
     "BMA": [],
     "TXAR": [],
     "ALUA": [],
     "TECO2": [
+      {
+        "title": "El Gobierno dio luz verde a la concentración y Telecom empieza a integrar las operaciones",
+        "summary": "Las autoridades dieron por cumplidas las condiciones y habilitó el proceso que ahora deberá seguir con la integración operativa de ambas sociedades",
+        "link": "https://www.iprofesional.com/negocios/470634-el-gobierno-habilito-la-concentracion-entre-telecom-y-telefonica-y-habilito-la-integracion",
+        "source": "iProfesional",
+        "time": "01/12 11:25",
+        "iso_date": "2026-12-01T14:25:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
       {
         "title": "El Gobierno autorizó la compra de Telefónica por parte de Telecom y las empresas inician el proceso de fusión",
         "summary": "Telecom informó este martes a la Comisión Nacional de Valores (CNV) que recibió los avales regulatorios definitivos, luego de que debió desprenderse de 6 millones de usuarios de telefonía móvil para cumplir con las exigencias en materia de defensa de la competencia",
@@ -529,18 +644,6 @@
         "source": "Infobae Economía",
         "time": "01/12 10:47",
         "iso_date": "2026-12-01T13:47:44+00:00",
-        "tickers": [
-          "TECO2"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Personal de frigoríficos cerró paritaria hasta febrero: cómo quedó la escala salarial",
-        "summary": "La suba ronda el 8%. El gremio y las cámaras volverán a reunirse en febrero. Reclaman que se active la producción y el pago del bono de fin de año",
-        "link": "https://www.iprofesional.com/economia/470574-personal-de-frigorificos-cerro-paritaria-hasta-febrero-como-quedo-la-escala-salarial",
-        "source": "iProfesional",
-        "time": "01/12 07:16",
-        "iso_date": "2026-12-01T10:16:00+00:00",
         "tickers": [
           "TECO2"
         ],
@@ -557,53 +660,77 @@
           "TECO2"
         ],
         "is_general": false
-      },
-      {
-        "title": "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento de despidos y alarma en las fábricas",
-        "summary": "Concursos preventivos, sueldos atrasados y ceses de personal marcan el presente de firmas relevantes. Cuáles enfrentan problemas financieros en un escenario de menor actividad y competencia importada",
-        "link": "https://www.infobae.com/economia/2026/11/29/se-profundiza-la-crisis-de-un-sector-clave-del-agro-desplome-de-ventas-aumento-de-despidos-y-alarma-en-las-fabricas/",
-        "source": "Infobae Economía",
-        "time": "29/11 20:05",
-        "iso_date": "2026-11-29T23:05:19+00:00",
-        "tickers": [
-          "TECO2"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Qué factores pueden limitar el impulso exportador del agro, la energía y la minería argentinas",
-        "summary": "Se trata de los grandes proveedores de dólares de la Argentina, pero el peso de los impuestos, la volatilidad de los precios, las fallas logísticas, la escasez de personal capacitado y la incertidumbre electoral condicionan el próximo salto",
-        "link": "https://www.infobae.com/economia/2026/11/29/que-factores-pueden-limitar-el-impulso-exportador-del-agro-la-energia-y-la-mineria-argentinas/",
-        "source": "Infobae Economía",
-        "time": "29/11 18:20",
-        "iso_date": "2026-11-29T21:20:37+00:00",
-        "tickers": [
-          "TECO2"
-        ],
-        "is_general": true
       }
     ],
     "CEPU": [],
     "AL30": [
       {
-        "title": "El riesgo país volvió a superar los 1.000 puntos en las primeras operaciones de este martes",
-        "summary": "El indicador avanzaba a 1.022 unidades en las primeras operaciones, 37 puntos por encima del cierre de ayer, tras una jornada de caídas para los bonos soberanos argentinos",
-        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/",
+        "title": "El Gobierno despeja el horizonte de vencimientos de deuda y todas las dudas se concentran a partir del 2028",
+        "summary": "Las garantías que aportará el BID permitirán colocar deuda a tasas bajas, que se suma a otros organismos que otorgarán financiamiento y el swap chino. Los bonos en dólares volvieron a caer, más allá de la leve baja del riesgo país",
+        "link": "https://www.infobae.com/economia/2026/12/02/el-gobierno-despeja-el-horizonte-de-vencimientos-de-deuda-y-todas-las-dudas-se-concentran-a-partir-del-2028/",
         "source": "Infobae Economía",
-        "time": "01/12 11:09",
-        "iso_date": "2026-12-01T14:09:32+00:00",
+        "time": "02/12 02:44",
+        "iso_date": "2026-12-02T05:44:14+00:00",
         "tickers": [
           "AL30"
         ],
         "is_general": true
       },
       {
-        "title": "El riesgo país vuelve a superar los 1.000 puntos básicos ante una nueva caída de los bonos Globales",
-        "summary": "Los títulos soberanos argentinos muestran una tendencia mixta este martes, con mejor desempeño entre los bonos bajo legislación local. En tanto, los Globales registran bajas generalizadas.",
-        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162",
+        "title": "El riesgo país perforó los 1.000 puntos pero una presión externa complica a los bonos argentinos",
+        "summary": "El respaldo del BID y las subas de los títulos dieron alivio al mercado local, aunque la suba de tasas en Estados Unidos, el dólar fuerte y el encarecimiento del petróleo mantienen la cautela entre los inversores",
+        "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-perforo-los-1000-puntos-pero-una-presion-externa-complica-a-los-bonos-argentinos/",
+        "source": "Infobae Economía",
+        "time": "02/12 02:24",
+        "iso_date": "2026-12-02T05:24:57+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Dos gigantes brasileños en alerta por las elecciones 2027 y el riesgo país arriba de 1.000 puntos",
+        "summary": "Dos de los principales jugadores -Bradesco y BTG Pactual- se sumaron a las dudas de Wall Street sobre la performance de LLA.",
+        "link": "https://eleconomista.com.ar/finanzas/dos-gigantes-brasilenos-alerta-elecciones-2027-riesgo-pais-arriba-1000-puntos-n100097",
+        "source": "El Economista",
+        "time": "01/12 19:27",
+        "iso_date": "2026-12-01T22:27:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país cerró a la baja tras superar los 1.000 puntos, el dólar subió por segundo día y cayeron las acciones argentinas",
+        "summary": "El indicador elaborado por JP Morgan cedió a 968 unidades tras una rueda volátil, mientras el tipo de cambio oficial alcanzó $1.617, el Banco Central no intervino en el mercado y cayó la Bolsa porteña",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/",
+        "source": "Infobae Economía",
+        "time": "01/12 18:39",
+        "iso_date": "2026-12-01T21:39:15+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país cayó tras superar los 1.000 puntos básicos durante buena parte del día",
+        "summary": "El indicador llegó a tocar 1.022 unidades y luego bajó a 968 puntos, por debajo del indicador de ayer. Las acciones mostraron mayoría de bajas",
+        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/",
+        "source": "Infobae Economía",
+        "time": "01/12 18:33",
+        "iso_date": "2026-12-01T21:33:54+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
+        "summary": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
+        "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
         "source": "Ámbito",
-        "time": "01/12 10:41",
-        "iso_date": "2026-12-01T13:41:00+00:00",
+        "time": "01/12 07:00",
+        "iso_date": "2026-12-01T10:00:00+00:00",
         "tickers": [
           "AL30"
         ],
@@ -676,18 +803,6 @@
         "source": "El Cronista",
         "time": "30/11 18:13",
         "iso_date": "2026-11-30T21:13:01+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país trepó 22% y el MSCI Merval se hundió 13% en noviembre entre dudas locales y volatilidad global",
-        "summary": "El deterioro de la actividad económica, las dificultades para acumular reservas y las perspectivas de tasas elevadas en Estados Unidos condicionaron el desempeño de los mercados, pese al rebote de las últimas ruedas. De cara a diciembre, los analistas ponen el foco en los próx...",
-        "link": "https://www.ambito.com/finanzas/los-bonos-argentinos-rebotan-2-y-llevarian-alivio-al-riesgo-pais-n6350721",
-        "source": "Ámbito",
-        "time": "30/11 18:06",
-        "iso_date": "2026-11-30T21:06:00+00:00",
         "tickers": [
           "AL30"
         ],
