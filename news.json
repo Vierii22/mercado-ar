@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T18:40:19.341263",
-  "updated_str": "03/12/2026 18:40",
+  "updated_at": "2026-12-03T18:56:54.088899",
+  "updated_str": "03/12/2026 18:56",
   "cutoff_hours": 48,
-  "total_news": 256,
+  "total_news": 255,
   "news": {
     "GENERAL": [
       {
@@ -46,16 +46,6 @@
         "source": "Ámbito",
         "time": "03/12 14:21",
         "iso_date": "2026-12-03T17:21:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "La inflación trepó hasta el 5,04%, su valor más alto en 17 meses",
-        "summary": "El IPC tuvo un avance del 0,3% mensual, más fuerte que el guarismo en octubre, y marcó cuatro meses consecutivos por encima de la meta del Banco Central del Uruguay.",
-        "link": "https://www.ambito.com/uruguay/la-inflacion-trepo-el-504-su-valor-mas-alto-17-meses-n6352221",
-        "source": "Ámbito",
-        "time": "03/12 14:10",
-        "iso_date": "2026-12-03T17:10:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -304,22 +294,34 @@
         "is_general": true
       },
       {
-        "title": "El dólar global sigue al alza ante la expectativa de una suba de tasas de la Reserva Federal",
-        "summary": "La divisa estadounidense alcanzó su nivel más alto en 21 meses tras superar los 105 puntos, mientras Japón y Estados Unidos evalúan intervenir el yen.",
-        "link": "https://www.ambito.com/uruguay/el-dolar-global-sigue-al-alza-la-expectativa-una-suba-tasas-la-reserva-federal-n6352039",
-        "source": "Ámbito",
-        "time": "03/12 09:14",
-        "iso_date": "2026-12-03T12:14:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
         "title": "Una consultora comparó el dólar actual con las últimas crisis cambiarias y encontró una diferencia",
         "summary": "Expertos analizaron el comportamiento del mercado cambiario y explican por qué los valores actuales permiten evitar escenarios de alta volatilidad",
         "link": "https://www.iprofesional.com/finanzas/470919-dolar-estable-evita-saltos-bruscos-aleja-temor-nueva-crisis-diciembre-2026",
         "source": "iProfesional",
         "time": "03/12 08:55",
         "iso_date": "2026-12-03T11:55:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Vicuña aprobó la primera etapa de su megaproyecto minero por u$s8.700 millones",
+        "summary": "La \"Vaca Muerta del cobre\" acelera con este anuncio. La industria celebra la decisión. Es la mayor inversión para extraer cobre en décadas",
+        "link": "https://www.iprofesional.com/comex/470913-vicuna-aprobo-primera-etapa-megaproyecto-minero-8700-millones-dolares",
+        "source": "iProfesional",
+        "time": "03/12 08:14",
+        "iso_date": "2026-12-03T11:14:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "El dólar desafía a Japón y pone en alerta al mundo financiero por el carry trade",
+        "summary": "El índice DXY se mantiene cerca de sus máximos anuales mientras el par dólar/yen supera los 160. Los inversores vuelven la mirada a las autoridades niponas mientras esperan a la Fed.",
+        "link": "https://www.ambito.com/economia/divisas-otra-vez-la-atencion-se-centra-el-yen-vs-el-dolar-n6351924",
+        "source": "Ámbito",
+        "time": "03/12 07:00",
+        "iso_date": "2026-12-03T10:00:00+00:00",
         "tickers": [],
         "is_general": true
       }
