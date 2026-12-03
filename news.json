@@ -1,10 +1,44 @@
 {
-  "updated_at": "2026-12-03T17:35:11.096208",
-  "updated_str": "03/12/2026 17:35",
+  "updated_at": "2026-12-03T18:24:05.989178",
+  "updated_str": "03/12/2026 18:24",
   "cutoff_hours": 48,
-  "total_news": 252,
+  "total_news": 256,
   "news": {
     "GENERAL": [
+      {
+        "title": "El riesgo país se dio vuelta y ahora cede para ubicarse por debajo de los 1.000 punto",
+        "summary": "El indicador llegó a tocar los 1.010 puntos durante el inicio de la rueda, pero luego revirtió esa suba y ahora baja. Caen los ADR en Wall Street",
+        "link": "https://www.iprofesional.com/finanzas/470955-el-riesgo-pais-se-dio-vuelta-y-ahora-cede-para-ubicarse-por-debajo-de-los-1000-punto",
+        "source": "iProfesional",
+        "time": "03/12 15:05",
+        "iso_date": "2026-12-03T18:05:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "La primera medida que tomará Milei si gana en 2027 y el factor clave que hoy frena las inversiones, según Ramiro Castiñeira",
+        "summary": "El economista detalló cómo impactaría una reelección en la demanda de pesos y por qué la recuperación de la actividad todavía no se traduce en una ampliación de la capacidad productiva.",
+        "link": "https://www.cronista.com/economia-politica/la-primera-medida-que-tomara-milei-si-gana-en-2027-y-el-factor-clave-que-hoy-frena-las-inversiones-segun-ramiro-castineira/",
+        "source": "El Cronista",
+        "time": "03/12 14:43",
+        "iso_date": "2026-12-03T17:43:15+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Empleadas domésticas: cuánto cobrarán en diciembre con el aumento salarial y el aguinaldo",
+        "summary": "El personal de casas particulares recibirá un aumento del 1,7% y la segunda cuota del aguinaldo. Cuáles son los nuevos salarios mínimos por categoría y cuánto corresponde cobrar por el SAC.",
+        "link": "https://www.ambito.com/economia/empleadas-domesticas-cuanto-cobraran-diciembre-el-aumento-salarial-y-el-aguinaldo-n6349601",
+        "source": "Ámbito",
+        "time": "03/12 14:37",
+        "iso_date": "2026-12-03T17:37:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
       {
         "title": "El FMI discutirá en diciembre la tercera revisión de metas y el desembolso de u$s900 millones para la Argentina",
         "summary": "El Fondo Monetario Internacional discutirá a mediados de mes la tercera revisión de metas y definirá si otorga un desembolso de u$s800 millones para la Argentina.",
@@ -65,18 +99,6 @@
         "time": "03/12 13:33",
         "iso_date": "2026-12-03T16:33:56+00:00",
         "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Pese al anuncio de financiamiento del BID por u$s6.000 millones, el riesgo país volvió a subir.",
-        "summary": "La escalada del indicador se produce mientras el mercado observa con preocupación las reservas del Banco Central y los pagos de deuda inminentes",
-        "link": "https://www.iprofesional.com/finanzas/470955-riesgo-pais-las-razones-detras-de-la-nueva-suba-por-encima-de-los-1000-puntos",
-        "source": "iProfesional",
-        "time": "03/12 13:31",
-        "iso_date": "2026-12-03T16:31:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
         "is_general": true
       },
       {
@@ -298,28 +320,6 @@
         "source": "iProfesional",
         "time": "03/12 08:55",
         "iso_date": "2026-12-03T11:55:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Vicuña aprobó la primera etapa de su megaproyecto minero por u$s8.700 millones",
-        "summary": "La \"Vaca Muerta del cobre\" acelera con este anuncio. La industria celebra la decisión. Es la mayor inversión para extraer cobre en décadas",
-        "link": "https://www.iprofesional.com/comex/470913-vicuna-aprobo-primera-etapa-megaproyecto-minero-8700-millones-dolares",
-        "source": "iProfesional",
-        "time": "03/12 08:14",
-        "iso_date": "2026-12-03T11:14:00+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "El dólar desafía a Japón y pone en alerta al mundo financiero por el carry trade",
-        "summary": "El índice DXY se mantiene cerca de sus máximos anuales mientras el par dólar/yen supera los 160. Los inversores vuelven la mirada a las autoridades niponas mientras esperan a la Fed.",
-        "link": "https://www.ambito.com/economia/divisas-otra-vez-la-atencion-se-centra-el-yen-vs-el-dolar-n6351924",
-        "source": "Ámbito",
-        "time": "03/12 07:00",
-        "iso_date": "2026-12-03T10:00:00+00:00",
         "tickers": [],
         "is_general": true
       }
@@ -554,6 +554,30 @@
     "ALUA": [],
     "TECO2": [
       {
+        "title": "Empleadas domésticas: cuánto cobrarán en diciembre con el aumento salarial y el aguinaldo",
+        "summary": "El personal de casas particulares recibirá un aumento del 1,7% y la segunda cuota del aguinaldo. Cuáles son los nuevos salarios mínimos por categoría y cuánto corresponde cobrar por el SAC.",
+        "link": "https://www.ambito.com/economia/empleadas-domesticas-cuanto-cobraran-diciembre-el-aumento-salarial-y-el-aguinaldo-n6349601",
+        "source": "Ámbito",
+        "time": "03/12 14:37",
+        "iso_date": "2026-12-03T17:37:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Empleadas domésticas: cuánto cobrarán en diciembre con el aumento salarial y el aguinaldo",
+        "summary": "El personal de casas particulares recibirá un aumento del 1,7% y la segunda cuota del aguinaldo. Cuáles son los nuevos salarios mínimos por categoría y cuánto corresponde cobrar por el SAC.",
+        "link": "https://www.ambito.com/economia/empleadas-domesticas-cuanto-cobraran-diciembre-el-aumento-salarial-y-el-aguinaldo-n6349601",
+        "source": "Ámbito Mercados",
+        "time": "03/12 14:37",
+        "iso_date": "2026-12-03T17:37:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
         "title": "Javier Milei mejora en una de las encuestas más importantes para el mercado argentino",
         "summary": "El Presidente vuelve a superar el 40% de aprobación por primera vez desde junio. En términos de imagen personal tuvo un leve repunte.",
         "link": "https://www.bloomberglinea.com/latinoamerica/argentina/javier-milei-mejora-en-una-de-las-encuestas-mas-importantes-para-el-mercado-argentino/",
@@ -569,24 +593,24 @@
     "CEPU": [],
     "AL30": [
       {
-        "title": "El riesgo país dejó atrás una suba inicial y ahora retrocede frente al cierre del día previo",
-        "summary": "El indicador de JPMorgan se ubica en 979 unidades, 17 puntos por debajo del cierre previo; el Merval pierde 2% y el dólar mayorista baja a $ 1.619",
-        "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
-        "source": "Infobae Economía",
-        "time": "03/12 13:36",
-        "iso_date": "2026-12-03T16:36:48+00:00",
+        "title": "El riesgo país se dio vuelta y ahora cede para ubicarse por debajo de los 1.000 punto",
+        "summary": "El indicador llegó a tocar los 1.010 puntos durante el inicio de la rueda, pero luego revirtió esa suba y ahora baja. Caen los ADR en Wall Street",
+        "link": "https://www.iprofesional.com/finanzas/470955-el-riesgo-pais-se-dio-vuelta-y-ahora-cede-para-ubicarse-por-debajo-de-los-1000-punto",
+        "source": "iProfesional",
+        "time": "03/12 15:05",
+        "iso_date": "2026-12-03T18:05:00+00:00",
         "tickers": [
           "AL30"
         ],
         "is_general": true
       },
       {
-        "title": "Pese al anuncio de financiamiento del BID por u$s6.000 millones, el riesgo país volvió a subir.",
-        "summary": "La escalada del indicador se produce mientras el mercado observa con preocupación las reservas del Banco Central y los pagos de deuda inminentes",
-        "link": "https://www.iprofesional.com/finanzas/470955-riesgo-pais-las-razones-detras-de-la-nueva-suba-por-encima-de-los-1000-puntos",
-        "source": "iProfesional",
-        "time": "03/12 13:31",
-        "iso_date": "2026-12-03T16:31:00+00:00",
+        "title": "El riesgo país dejó atrás una suba inicial y ahora retrocede frente al cierre del día previo",
+        "summary": "El indicador de JPMorgan se ubica en 979 unidades, 17 puntos por debajo del cierre previo; el Merval pierde 2% y el dólar mayorista baja a $ 1.619",
+        "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
+        "source": "Infobae Economía",
+        "time": "03/12 13:36",
+        "iso_date": "2026-12-03T16:36:48+00:00",
         "tickers": [
           "AL30"
         ],
