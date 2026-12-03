@@ -1,20 +1,94 @@
 {
-  "updated_at": "2026-12-03T21:16:07.629362",
-  "updated_str": "03/12/2026 21:16",
+  "updated_at": "2026-12-03T23:47:08.410226",
+  "updated_str": "03/12/2026 23:47",
   "cutoff_hours": 48,
-  "total_news": 262,
+  "total_news": 271,
   "news": {
     "GENERAL": [
+      {
+        "title": "El dólar retomó la suba y marcó su nivel más alto de 2026",
+        "summary": "Tanto el tipo de cambio mayorista como el oficial en el Banco Nación avanzaron cinco pesos. También subieron el CCL y el MEP, mientras que el blue anotó una baja",
+        "link": "https://www.infobae.com/economia/2026/12/03/el-dolar-retomo-la-suba-y-marco-su-nivel-mas-alto-de-2026/",
+        "source": "Infobae Economía",
+        "time": "03/12 20:25",
+        "iso_date": "2026-12-03T23:25:54+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El Gobierno volvió a cuestionar la medición de pobreza de la UCA y ratificó datos de INDEC",
+        "summary": "En el centro de la controversia, distintas metodologías de medición exponen las diferencias entre los indicadores sociales de UCA y los oficiales",
+        "link": "https://www.iprofesional.com/economia/471012-el-gobierno-volvio-a-cuestionar-la-medicion-de-pobreza-de-la-uca-y-ratifico-datos-de-indec",
+        "source": "iProfesional",
+        "time": "03/12 20:01",
+        "iso_date": "2026-12-03T23:01:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país dejó atrás una suba inicial y retrocedió frente al cierre del día previo",
+        "summary": "El indicador de JPMorgan se ubicó en 984 unidades, 12 puntos por debajo del cierre previo; el Merval perdió 2,7% y el dólar mayorista subió a $1.618",
+        "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
+        "source": "Infobae Economía",
+        "time": "03/12 20:00",
+        "iso_date": "2026-12-03T23:00:48+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
       {
         "title": "Jornada financiera: el riesgo país se alejó de los 1.000 puntos y las acciones argentinas cayeron hasta 6% en Wall Street",
         "summary": "El indicador elaborado por JP Morgan se contrajo doce unidades hasta los 984 puntos básicos. La Bolsa local cedió 2,7%, el dólar tocó un nuevo récord nominal y el BCRA compró USD 61 millones en el mercado",
         "link": "https://www.infobae.com/economia/2026/12/03/jornada-financiera-el-riesgo-pais-se-alejo-de-los-1000-puntos-y-las-acciones-argentinas-cayeron-hasta-6-en-wall-street/",
         "source": "Infobae Economía",
-        "time": "03/12 18:11",
-        "iso_date": "2026-12-03T21:11:29+00:00",
+        "time": "03/12 19:51",
+        "iso_date": "2026-12-03T22:51:15+00:00",
         "tickers": [
           "AL30"
         ],
+        "is_general": true
+      },
+      {
+        "title": "El precio que alcanzaría el dólar en los próximos meses, según la City y Wall Street",
+        "summary": "Expertos advierten sobre el impacto que la incertidumbre electoral y la demanda de cobertura pueden tener en la economía durante los próximos meses",
+        "link": "https://www.iprofesional.com/finanzas/470997-el-precio-que-alcanzaria-el-dolar-tras-elecciones-segun-44-expertos",
+        "source": "iProfesional",
+        "time": "03/12 19:48",
+        "iso_date": "2026-12-03T22:48:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Vuelo hacia la una calidad que puede convertirse en un agujero negro",
+        "summary": "Los mercados tuvieron hoy un día inquietante. Siguen apareciendo riesgos de intromisión de la inteligencia artificial y las criptomonedas se hundieron, volviendo a precios de hace 5 años. Al mismo tiempo, las tasas largas de EE.UU. regresaron a niveles de 2002. El dólar subió ...",
+        "link": "https://eleconomista.com.ar/finanzas/vuelo-una-calidad-puede-convertirse-agujero-negro-n100169",
+        "source": "El Economista",
+        "time": "03/12 19:36",
+        "iso_date": "2026-12-03T22:36:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
+        "summary": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
+        "link": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
+        "source": "Ámbito",
+        "time": "03/12 19:03",
+        "iso_date": "2026-12-03T22:03:00+00:00",
+        "tickers": [
+          "TXAR"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Los datos de la pobreza en la Argentina: el Gobierno cuestionó la medición de la UCA y ratificó la metodología del Indec",
+        "summary": "El Ministerio de Capital Humano realizó un informe en el que objetó el relevamiento del Observatorio de la Deuda Social, y advirtió que su estimación del 43,4% no resulta equiparable con la serie estatal",
+        "link": "https://www.infobae.com/economia/2026/12/03/los-datos-de-la-pobreza-en-la-argentina-el-gobierno-cuestiono-la-medicion-de-la-uca-y-ratifico-la-metodologia-del-indec/",
+        "source": "Infobae Economía",
+        "time": "03/12 18:52",
+        "iso_date": "2026-12-03T21:52:31+00:00",
+        "tickers": [],
         "is_general": true
       },
       {
@@ -104,16 +178,6 @@
         "is_general": true
       },
       {
-        "title": "El dólar global subió por sexta jornada y alcanzó máximos de nueve meses ante las apuestas por la Fed",
-        "summary": "Los pedidos de subsidio por desempleo cayeron a mínimos de 57 años y medio, mientras el desplome cripto y los roces tecnológicos sostienen la demanda del dólar.",
-        "link": "https://www.ambito.com/uruguay/el-dolar-global-subio-sexta-jornada-y-alcanzo-maximos-nueve-meses-las-apuestas-la-fed-n6352039",
-        "source": "Ámbito",
-        "time": "03/12 16:38",
-        "iso_date": "2026-12-03T19:38:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
         "title": "¿Se puede anticipar una suba del dólar? El novedoso índice que mide la fiebre del precio más importante de la Argentina",
         "summary": "A partir de un balance de 13 señales económicas, Fundar desarrolló un \"Termómetro Cambiario\".",
         "link": "https://eleconomista.com.ar/finanzas/se-puede-anticipar-una-suba-dolar-novedoso-indice-mide-fiebre-precio-mas-importante-argentina-n100161",
@@ -130,16 +194,6 @@
         "source": "Bloomberg Línea AR",
         "time": "03/12 16:33",
         "iso_date": "2026-12-03T19:33:59+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El dólar oficial volvió a subir y anotó un nuevo máximo histórico",
-        "summary": "El tipo de cambio minorista subió otros $5 hasta los $1.645. El mayorista también trepó, mientras que cerraron a la baja los financieros y el blue",
-        "link": "https://www.iprofesional.com/finanzas/470960-el-dolar-oficial-volvio-a-subir-y-anoto-un-nuevo-maximo-historico",
-        "source": "iProfesional",
-        "time": "03/12 16:32",
-        "iso_date": "2026-12-03T19:32:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -180,16 +234,6 @@
         "source": "iProfesional",
         "time": "03/12 16:00",
         "iso_date": "2026-12-03T19:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El dólar retomó la suba y marcó su nivel más alto de 2026",
-        "summary": "Tanto el tipo de cambio mayorista como el oficial en el Banco Nación avanzaron cinco pesos. También subieron el CCL y el MEP, mientras que el blue anotó una baja",
-        "link": "https://www.infobae.com/economia/2026/12/03/el-dolar-retomo-la-suba-y-marco-su-nivel-mas-alto-de-2026/",
-        "source": "Infobae Economía",
-        "time": "03/12 15:57",
-        "iso_date": "2026-12-03T18:57:11+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -246,38 +290,6 @@
         "is_general": true
       },
       {
-        "title": "La inflación trepó hasta el 5,04%, su valor más alto en 17 meses",
-        "summary": "El IPC tuvo un avance del 0,3% mensual, más fuerte que el guarismo en octubre, y marcó cuatro meses consecutivos por encima de la meta del Banco Central del Uruguay.",
-        "link": "https://www.ambito.com/uruguay/la-inflacion-trepo-el-504-su-valor-mas-alto-17-meses-n6352221",
-        "source": "Ámbito",
-        "time": "03/12 14:10",
-        "iso_date": "2026-12-03T17:10:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Demandaron a una popular cadena de gimnasios por cobrar cuotas en pandemia",
-        "summary": "El proceso judicial en marcha busca que se le reintegren a sus socios los abonos cobrados mientras los gimnasios de la cadena permanecían cerrados",
-        "link": "https://www.iprofesional.com/negocios/470946-demandaron-a-popular-cadena-de-gimnasios-on-fit-por-cobrar-cuotas-en-pandemia",
-        "source": "iProfesional",
-        "time": "03/12 13:45",
-        "iso_date": "2026-12-03T16:45:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país dejó atrás una suba inicial y ahora retrocede frente al cierre del día previo",
-        "summary": "El indicador de JPMorgan se ubica en 979 unidades, 17 puntos por debajo del cierre previo; el Merval pierde 2% y el dólar mayorista baja a $ 1.619",
-        "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
-        "source": "Infobae Economía",
-        "time": "03/12 13:36",
-        "iso_date": "2026-12-03T16:36:48+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
         "title": "El FMI confirmó cuándo tratará la revisión del acuerdo que habilitaría u$s 900 millones para Argentina",
         "summary": "El directorio debatirá si el país cumplió con los compromisos acordados para la tercera revisión.",
         "link": "https://www.cronista.com/economia-politica/el-fmi-confirmo-cuando-tratara-la-revision-del-acuerdo-que-habilitaria-us-900-millones-para-argentina/",
@@ -306,16 +318,6 @@
         "source": "Infobae Economía",
         "time": "03/12 12:41",
         "iso_date": "2026-12-03T15:41:16+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Alertan que la apreciación del dólar dificultó la compra de reservas necesaria para enfrentar los vencimientos de deuda",
-        "summary": "Un informe de la Facultad de Ciencias Económicas de la UBA advierte que el menor ritmo de adquisiciones del BCRA de los últimos meses puede complicar el programa financiero. Los riesgos de priorizar la desaceleración de la inflación sobre otros objetivos",
-        "link": "https://www.infobae.com/economia/2026/12/03/alertan-que-la-apreciacion-del-dolar-dificulto-la-compra-de-reservas-necesaria-para-enfrentar-los-vencimientos-de-deuda/",
-        "source": "Infobae Economía",
-        "time": "03/12 12:34",
-        "iso_date": "2026-12-03T15:34:11+00:00",
         "tickers": [],
         "is_general": true
       }
@@ -352,18 +354,6 @@
         "source": "El Cronista",
         "time": "03/12 10:00",
         "iso_date": "2026-12-03T13:00:39+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Vicuña aprobó la primera etapa de su megaproyecto minero por u$s8.700 millones",
-        "summary": "La \"Vaca Muerta del cobre\" acelera con este anuncio. La industria celebra la decisión. Es la mayor inversión para extraer cobre en décadas",
-        "link": "https://www.iprofesional.com/comex/470913-vicuna-aprobo-primera-etapa-megaproyecto-minero-8700-millones-dolares",
-        "source": "iProfesional",
-        "time": "03/12 08:14",
-        "iso_date": "2026-12-03T11:14:00+00:00",
         "tickers": [
           "YPFD"
         ],
@@ -425,8 +415,8 @@
         "time": "02/12 16:45",
         "iso_date": "2026-12-02T19:45:49+00:00",
         "tickers": [
-          "YPFD",
-          "PAMP"
+          "PAMP",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -465,18 +455,6 @@
           "YPFD"
         ],
         "is_general": false
-      },
-      {
-        "title": "La mayor distribuidora de gas del país desembarca en el negocio de servicios en Vaca Muerta con una inversión de USD 12 millones",
-        "summary": "Camuzzi lanzó un esquema de abastecimiento de GNC para fracturadores que apunta a replicar la transición energética que ya transformó las operaciones no convencionales en el Permian de Estados Unidos",
-        "link": "https://www.infobae.com/economia/2026/12/01/la-mayor-distribuidora-de-gas-del-pais-desembarca-en-el-negocio-de-servicios-en-vaca-muerta-con-una-inversion-de-usd-12-millones/",
-        "source": "Infobae Economía",
-        "time": "01/12 19:02",
-        "iso_date": "2026-12-01T22:02:28+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
       }
     ],
     "GGAL": [],
@@ -489,8 +467,8 @@
         "time": "02/12 16:45",
         "iso_date": "2026-12-02T19:45:49+00:00",
         "tickers": [
-          "YPFD",
-          "PAMP"
+          "PAMP",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -521,7 +499,32 @@
         "is_general": false
       }
     ],
-    "TXAR": [],
+    "TXAR": [
+      {
+        "title": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
+        "summary": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
+        "link": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
+        "source": "Ámbito",
+        "time": "03/12 19:03",
+        "iso_date": "2026-12-03T22:03:00+00:00",
+        "tickers": [
+          "TXAR"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
+        "summary": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
+        "link": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
+        "source": "Ámbito Mercados",
+        "time": "03/12 19:03",
+        "iso_date": "2026-12-03T22:03:00+00:00",
+        "tickers": [
+          "TXAR"
+        ],
+        "is_general": false
+      }
+    ],
     "ALUA": [],
     "TECO2": [
       {
@@ -571,17 +574,53 @@
           "TECO2"
         ],
         "is_general": true
+      },
+      {
+        "title": "Promulgan la reforma del Tribunal Fiscal bonaerense, que crea una tasa del 0,75% para apelar",
+        "summary": "Los contribuyentes que recurran ante el organismo tendrán que pagar la nueva tasa. Lo recaudado irá a un fondo para el personal, y los vocales cobrarán lo mismo que los del Tribunal de Cuentas.",
+        "link": "https://www.ambito.com/economia/promulgan-la-reforma-del-tribunal-fiscal-bonaerense-que-crea-una-tasa-del-075-apelar-n6351526",
+        "source": "Ámbito",
+        "time": "02/12 08:21",
+        "iso_date": "2026-12-02T11:21:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Promulgan la reforma del Tribunal Fiscal bonaerense, que crea una tasa del 0,75% para apelar",
+        "summary": "Los contribuyentes que recurran ante el organismo tendrán que pagar la nueva tasa. Lo recaudado irá a un fondo para el personal, y los vocales cobrarán lo mismo que los del Tribunal de Cuentas.",
+        "link": "https://www.ambito.com/economia/promulgan-la-reforma-del-tribunal-fiscal-bonaerense-que-crea-una-tasa-del-075-apelar-n6351526",
+        "source": "Ámbito Mercados",
+        "time": "02/12 08:21",
+        "iso_date": "2026-12-02T11:21:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
       }
     ],
     "CEPU": [],
     "AL30": [
       {
+        "title": "El riesgo país dejó atrás una suba inicial y retrocedió frente al cierre del día previo",
+        "summary": "El indicador de JPMorgan se ubicó en 984 unidades, 12 puntos por debajo del cierre previo; el Merval perdió 2,7% y el dólar mayorista subió a $1.618",
+        "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
+        "source": "Infobae Economía",
+        "time": "03/12 20:00",
+        "iso_date": "2026-12-03T23:00:48+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
         "title": "Jornada financiera: el riesgo país se alejó de los 1.000 puntos y las acciones argentinas cayeron hasta 6% en Wall Street",
         "summary": "El indicador elaborado por JP Morgan se contrajo doce unidades hasta los 984 puntos básicos. La Bolsa local cedió 2,7%, el dólar tocó un nuevo récord nominal y el BCRA compró USD 61 millones en el mercado",
         "link": "https://www.infobae.com/economia/2026/12/03/jornada-financiera-el-riesgo-pais-se-alejo-de-los-1000-puntos-y-las-acciones-argentinas-cayeron-hasta-6-en-wall-street/",
         "source": "Infobae Economía",
-        "time": "03/12 18:11",
-        "iso_date": "2026-12-03T21:11:29+00:00",
+        "time": "03/12 19:51",
+        "iso_date": "2026-12-03T22:51:15+00:00",
         "tickers": [
           "AL30"
         ],
@@ -594,18 +633,6 @@
         "source": "iProfesional",
         "time": "03/12 17:35",
         "iso_date": "2026-12-03T20:35:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país dejó atrás una suba inicial y ahora retrocede frente al cierre del día previo",
-        "summary": "El indicador de JPMorgan se ubica en 979 unidades, 17 puntos por debajo del cierre previo; el Merval pierde 2% y el dólar mayorista baja a $ 1.619",
-        "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
-        "source": "Infobae Economía",
-        "time": "03/12 13:36",
-        "iso_date": "2026-12-03T16:36:48+00:00",
         "tickers": [
           "AL30"
         ],
@@ -630,18 +657,6 @@
         "source": "El Cronista",
         "time": "03/12 10:04",
         "iso_date": "2026-12-03T13:04:44+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El \"círculo vicioso\" del que habla la City y que a Caputo le impide bajar el riesgo país",
-        "summary": "Con el nivel de exigencia sobre las arcas del Banco Central, las dudas sobre el acceso a divisas y la fragilidad financiera se intensifican",
-        "link": "https://www.iprofesional.com/finanzas/470862-que-es-el-circulo-vicioso-que-impide-que-baje-el-riesgo-pais-en-argentina",
-        "source": "iProfesional",
-        "time": "03/12 06:50",
-        "iso_date": "2026-12-03T09:50:00+00:00",
         "tickers": [
           "AL30"
         ],
@@ -738,42 +753,6 @@
         "source": "Infobae Economía",
         "time": "02/12 02:24",
         "iso_date": "2026-12-02T05:24:57+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Dos gigantes brasileños en alerta por las elecciones 2027 y el riesgo país arriba de 1.000 puntos",
-        "summary": "Dos de los principales jugadores -Bradesco y BTG Pactual- se sumaron a las dudas de Wall Street sobre la performance de LLA.",
-        "link": "https://eleconomista.com.ar/finanzas/dos-gigantes-brasilenos-alerta-elecciones-2027-riesgo-pais-arriba-1000-puntos-n100097",
-        "source": "El Economista",
-        "time": "01/12 19:27",
-        "iso_date": "2026-12-01T22:27:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país cerró a la baja tras superar los 1.000 puntos, el dólar subió por segundo día y cayeron las acciones argentinas",
-        "summary": "El indicador elaborado por JP Morgan cedió a 968 unidades tras una rueda volátil, mientras el tipo de cambio oficial alcanzó $1.617, el Banco Central no intervino en el mercado y cayó la Bolsa porteña",
-        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/",
-        "source": "Infobae Economía",
-        "time": "01/12 18:39",
-        "iso_date": "2026-12-01T21:39:15+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país cayó tras superar los 1.000 puntos básicos durante buena parte del día",
-        "summary": "El indicador llegó a tocar 1.022 unidades y luego bajó a 968 puntos, por debajo del indicador de ayer. Las acciones mostraron mayoría de bajas",
-        "link": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/",
-        "source": "Infobae Economía",
-        "time": "01/12 18:33",
-        "iso_date": "2026-12-01T21:33:54+00:00",
         "tickers": [
           "AL30"
         ],
