@@ -1,17 +1,37 @@
 {
-  "updated_at": "2026-12-04T22:04:45.667405",
-  "updated_str": "04/12/2026 22:04",
+  "updated_at": "2026-12-04T22:15:10.255891",
+  "updated_str": "04/12/2026 22:15",
   "cutoff_hours": 48,
-  "total_news": 241,
+  "total_news": 277,
   "news": {
     "GENERAL": [
+      {
+        "title": "Milei redobló las críticas contra la UCA por la medición de pobreza: sacó de contexto una frase y habló de \"operetas\"",
+        "summary": "El Presidente se metió en la polémica por la medición de la universidad al tomar una frase recortada de Agustín Salvia en la que reconocía un error en la muestra. Sin embargo, en la entrevista el sociólogo también aclaró que la falla no alteró los resultados, algo que el liber...",
+        "link": "https://www.ambito.com/economia/milei-redoblo-las-criticas-contra-la-uca-la-medicion-pobreza-saco-contexto-una-frase-y-hablo-operetas-n6352823",
+        "source": "Ámbito",
+        "time": "04/12 19:07",
+        "iso_date": "2026-12-04T22:07:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Las consultoras que releva el BCRA estiman una inflación de 1,8% para noviembre y proyectaron menor crecimiento para este año",
+        "summary": "Los analistas corrigieron sus datos en relación al Relevamiento de Expectativas de Mercado (REM) anterior. Qué esperan para el dólar, la desocupación y las exportaciones",
+        "link": "https://www.infobae.com/economia/2026/12/04/las-consultoras-que-releva-el-bcra-estiman-una-inflacion-de-18-para-noviembre-y-proyectaron-menor-crecimiento-para-este-ano/",
+        "source": "Infobae Economía",
+        "time": "04/12 19:02",
+        "iso_date": "2026-12-04T22:02:57+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Entre el dólar y la inflación: cuánto aumentaron los autos 0 km en diciembre y qué modelo bajó de precio",
         "summary": "Solo una marca decidió mantener sus precios con ajustes mínimos, mientras otras aplicaron subas de hasta 7% en algunos modelos. El detalle de cada una.",
         "link": "https://www.infobae.com/economia/2026/12/04/entre-el-dolar-y-la-inflacion-cuanto-aumentaron-los-autos-0-km-en-diciembre-y-que-modelo-bajo-de-precio/",
         "source": "Infobae Economía",
-        "time": "04/12 18:55",
-        "iso_date": "2026-12-04T21:55:03+00:00",
+        "time": "04/12 19:01",
+        "iso_date": "2026-12-04T22:01:36+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -25,16 +45,6 @@
         "tickers": [
           "AL30"
         ],
-        "is_general": true
-      },
-      {
-        "title": "Las consultoras que releva el BCRA estiman una inflación de 1,8% para noviembre y proyectaron menor crecimiento para este año",
-        "summary": "Los analistas corrigieron sus datos en relación al Relevamiento de Expectativas de Mercado (REM) anterior. Qué esperan para el dólar, la desocupación y las exportaciones",
-        "link": "https://www.infobae.com/economia/2026/12/04/las-consultoras-que-releva-el-bcra-estiman-una-inflacion-de-18-para-noviembre-y-proyectaron-menor-crecimiento-para-este-ano/",
-        "source": "Infobae Economía",
-        "time": "04/12 18:51",
-        "iso_date": "2026-12-04T21:51:48+00:00",
-        "tickers": [],
         "is_general": true
       },
       {
@@ -178,16 +188,6 @@
         "source": "Ámbito",
         "time": "04/12 16:47",
         "iso_date": "2026-12-04T19:47:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El dólar global cayó tras el informe de empleo de Estados Unidos",
-        "summary": "La divisa estadounidense sigue impulsada por la incertidumbre en torno a la IA y las perspectivas de una Reserva Federal más restrictiva.",
-        "link": "https://www.ambito.com/uruguay/el-dolar-global-cayo-el-informe-empleo-estados-unidos-n6352473",
-        "source": "Ámbito",
-        "time": "04/12 16:08",
-        "iso_date": "2026-12-04T19:08:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -426,7 +426,32 @@
         "is_general": false
       }
     ],
-    "TXAR": [],
+    "TXAR": [
+      {
+        "title": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
+        "summary": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
+        "link": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
+        "source": "Ámbito",
+        "time": "03/12 19:03",
+        "iso_date": "2026-12-03T22:03:00+00:00",
+        "tickers": [
+          "TXAR"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
+        "summary": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
+        "link": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
+        "source": "Ámbito Mercados",
+        "time": "03/12 19:03",
+        "iso_date": "2026-12-03T22:03:00+00:00",
+        "tickers": [
+          "TXAR"
+        ],
+        "is_general": false
+      }
+    ],
     "ALUA": [],
     "TECO2": [
       {
@@ -436,6 +461,30 @@
         "source": "El Cronista",
         "time": "03/12 17:01",
         "iso_date": "2026-12-03T20:01:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Empleadas domésticas: cuánto cobrarán en diciembre con el aumento salarial y el aguinaldo",
+        "summary": "El personal de casas particulares recibirá un aumento del 1,7% y la segunda cuota del aguinaldo. Cuáles son los nuevos salarios mínimos por categoría y cuánto corresponde cobrar por el SAC.",
+        "link": "https://www.ambito.com/economia/empleadas-domesticas-cuanto-cobraran-diciembre-el-aumento-salarial-y-el-aguinaldo-n6349601",
+        "source": "Ámbito",
+        "time": "03/12 14:37",
+        "iso_date": "2026-12-03T17:37:00+00:00",
+        "tickers": [
+          "TECO2"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Empleadas domésticas: cuánto cobrarán en diciembre con el aumento salarial y el aguinaldo",
+        "summary": "El personal de casas particulares recibirá un aumento del 1,7% y la segunda cuota del aguinaldo. Cuáles son los nuevos salarios mínimos por categoría y cuánto corresponde cobrar por el SAC.",
+        "link": "https://www.ambito.com/economia/empleadas-domesticas-cuanto-cobraran-diciembre-el-aumento-salarial-y-el-aguinaldo-n6349601",
+        "source": "Ámbito Mercados",
+        "time": "03/12 14:37",
+        "iso_date": "2026-12-03T17:37:00+00:00",
         "tickers": [
           "TECO2"
         ],
