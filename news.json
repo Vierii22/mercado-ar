@@ -1,10 +1,40 @@
 {
-  "updated_at": "2026-12-04T10:52:47.867215",
-  "updated_str": "04/12/2026 10:52",
+  "updated_at": "2026-12-04T12:58:01.513595",
+  "updated_str": "04/12/2026 12:58",
   "cutoff_hours": 48,
-  "total_news": 244,
+  "total_news": 241,
   "news": {
     "GENERAL": [
+      {
+        "title": "Jubilación en dólares: cuánto habría juntado un empleado si hubiera invertido sus aportes",
+        "summary": "Un cálculo hipotético de un contador tributarista estimó cuánto se habría juntado en 30 años si el dinero destinado a la jubilación hubiera seguido un fondo que replica el S&P 500.",
+        "link": "https://www.cronista.com/economia-politica/jubilacion-en-dolares-cuanto-habria-juntado-un-empleado-si-hubiera-invertido-sus-aportes/",
+        "source": "El Cronista",
+        "time": "04/12 08:55",
+        "iso_date": "2026-12-04T11:55:14+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "“La violencia tapa ideas”: Bullrich cuestionó a Milei tras el video hecho con IA en el que golpea a periodistas",
+        "summary": "La senadora marcó nuevamente distancia con el Presidente al cuestionar su actitud frente al video que se viralizó. Qué dijo de Cristina Fernández de Kirchner.",
+        "link": "https://www.cronista.com/economia-politica/la-violencia-tapa-ideas-bullrich-cuestiono-a-milei-tras-el-video-hecho-con-ia-en-el-que-golpea-a-periodistas/",
+        "source": "El Cronista",
+        "time": "04/12 08:35",
+        "iso_date": "2026-12-04T11:35:10+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "“Courier blue”: el mercado paralelo que crece con las importaciones puerta a puerta",
+        "summary": "El uso de DNI de terceros para sortear el límite de envíos anuales por persona enciende alarmas en la industria",
+        "link": "https://www.cronista.com/economia-politica/courier-paralelo-el-mecanismo-que-empuja-las-importaciones-puerta-a-puerta/",
+        "source": "El Cronista",
+        "time": "04/12 08:30",
+        "iso_date": "2026-12-04T11:30:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Milei y Lula se verán cara a cara en el Mercosur: el “volantazo” que podría desarmar la unión aduanera",
         "summary": "La Argentina reclama en la cumbre de Montevideo que cada socio pueda cerrar acuerdos comerciales con terceros sin el aval del resto, como el que firmó con Estados Unidos. La postura de Brasil.",
@@ -36,19 +66,21 @@
         "is_general": true
       },
       {
-        "title": "Si salario mínimo de 2027 sube más de 8% en Colombia, inflación seguiría desalineada",
-        "summary": "Analistas advierten que un incremento superior al rango que resulta de sumar la inflación y la productividad generaría presiones adicionales sobre los precios.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/colombia/si-salario-minimo-de-2027-sube-mas-de-8-en-colombia-inflacion-seguiria-desalineada/",
+        "title": "El factor técnico que limita un rebote de los bonos argentinos y mantiene a Wall Street vendedor",
+        "summary": "Daniel Chodos, jefe de research y socio de Dhalmore Capital, atribuyó las recientes caídas de los títulos soberanos a una reducción global de riesgo por parte de fondos offshore. Sin embargo, consideró que las valuaciones empiezan a resultar atractivas y que una recuperación e...",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/deuda-argentina-por-que-wall-street-vende-y-dos-factores-que-podrian-impulsar-una-recuperacion-en-2027/",
         "source": "Bloomberg Línea AR",
         "time": "04/12 07:00",
         "iso_date": "2026-12-04T10:00:00+00:00",
-        "tickers": [],
+        "tickers": [
+          "AL30"
+        ],
         "is_general": true
       },
       {
-        "title": "Deuda argentina: por qué Wall Street vende y qué dos factores impulsarían una recuperación en 2027",
-        "summary": "Daniel Chodos, jefe de research y socio de Dhalmore Capital, atribuyó las recientes caídas de los títulos soberanos a una reducción global de riesgo por parte de fondos offshore. Sin embargo, consideró que las valuaciones empiezan a resultar atractivas y que una recuperación e...",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/deuda-argentina-por-que-wall-street-vende-y-dos-factores-que-podrian-impulsar-una-recuperacion-en-2027/",
+        "title": "Si salario mínimo de 2027 sube más de 8% en Colombia, inflación seguiría desalineada",
+        "summary": "Analistas advierten que un incremento superior al rango que resulta de sumar la inflación y la productividad generaría presiones adicionales sobre los precios.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/colombia/si-salario-minimo-de-2027-sube-mas-de-8-en-colombia-inflacion-seguiria-desalineada/",
         "source": "Bloomberg Línea AR",
         "time": "04/12 07:00",
         "iso_date": "2026-12-04T10:00:00+00:00",
@@ -130,9 +162,9 @@
         "is_general": true
       },
       {
-        "title": "Inflación, dólar y PBI: los gurúes de la city renuevan pronósticos para 2026 y 2027 en medio de la presión cambiaria",
-        "summary": "El Banco Central difundirá este viernes el REM de noviembre. Tras la suba del 5% del dólar oficial durante el último mes, la atención estará puesta en las nuevas proyecciones cambiarias, la dinámica de los precios y las perspectivas del PBI para los próximos meses.",
-        "link": "https://www.ambito.com/economia/inflacion-dolar-y-pbi-los-gurues-la-city-renuevan-pronosticos-2026-y-2027-medio-la-presion-cambiaria-n6352415",
+        "title": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
+        "summary": "Las mesas miran las reservas, los vencimientos en dólares y el riesgo electoral. Las alternativas de financiamiento y sus costos para la economía.",
+        "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-desafiante-dilema-que-enfrenta-el-bcra-2027-n6352424",
         "source": "Ámbito",
         "time": "04/12 00:00",
         "iso_date": "2026-12-04T03:00:00+00:00",
@@ -140,9 +172,9 @@
         "is_general": true
       },
       {
-        "title": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
-        "summary": "Las mesas miran las reservas, los vencimientos en dólares y el riesgo electoral. Las alternativas de financiamiento y sus costos para la economía.",
-        "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-desafiante-dilema-que-enfrenta-el-bcra-2027-n6352424",
+        "title": "Inflación, dólar y PBI: los gurúes de la city renuevan pronósticos para 2026 y 2027 en medio de la presión cambiaria",
+        "summary": "El Banco Central difundirá este viernes el REM de noviembre. Tras la suba del 5% del dólar oficial durante el último mes, la atención estará puesta en las nuevas proyecciones cambiarias, la dinámica de los precios y las perspectivas del PBI para los próximos meses.",
+        "link": "https://www.ambito.com/economia/inflacion-dolar-y-pbi-los-gurues-la-city-renuevan-pronosticos-2026-y-2027-medio-la-presion-cambiaria-n6352415",
         "source": "Ámbito",
         "time": "04/12 00:00",
         "iso_date": "2026-12-04T03:00:00+00:00",
@@ -188,16 +220,6 @@
         "source": "Infobae Economía",
         "time": "03/12 20:25",
         "iso_date": "2026-12-03T23:25:54+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El Gobierno volvió a cuestionar la medición de pobreza de la UCA y ratificó datos de INDEC",
-        "summary": "En el centro de la controversia, distintas metodologías de medición exponen las diferencias entre los indicadores sociales de UCA y los oficiales",
-        "link": "https://www.iprofesional.com/economia/471012-el-gobierno-volvio-a-cuestionar-la-medicion-de-pobreza-de-la-uca-y-ratifico-datos-de-indec",
-        "source": "iProfesional",
-        "time": "03/12 20:01",
-        "iso_date": "2026-12-03T23:01:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -298,30 +320,6 @@
           "AL30"
         ],
         "is_general": true
-      },
-      {
-        "title": "Jorge Brito, presidente de Genneia, inauguró un nuevo parque solar en San Rafael: se invirtieron USD 180 millones",
-        "summary": "Con 180 MW de potencia instalada, el complejo fotovoltaico lleva a 450 MW la capacidad solar de la empresa en Mendoza y supera los USD 430 millones acumulados en la provincia",
-        "link": "https://www.infobae.com/economia/2026/12/03/genneia-inauguro-un-nuevo-parque-solar-en-san-rafael-invirtio-usd-180-millones-para-abastecer-la-industria-y-la-mineria-mendocina/",
-        "source": "Infobae Economía",
-        "time": "03/12 17:22",
-        "iso_date": "2026-12-03T20:22:38+00:00",
-        "tickers": [
-          "BMA"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "Empleadas domésticas: cuánto vale la hora de limpieza en diciembre 2026 y cómo se calcula el aguinaldo",
-        "summary": "El personal de casas particulares percibirá un nuevo incremento salarial, que se liquidará junto con la segunda cuota del Sueldo Anual Complementario (SAC).",
-        "link": "https://www.cronista.com/economia-politica/empleadas-domesticas-cuanto-vale-la-hora-de-limpieza-en-diciembre-2026-y-como-se-calcula-el-aguinaldo/",
-        "source": "El Cronista",
-        "time": "03/12 17:01",
-        "iso_date": "2026-12-03T20:01:00+00:00",
-        "tickers": [
-          "TECO2"
-        ],
-        "is_general": false
       }
     ],
     "YPFD": [
@@ -580,6 +578,18 @@
     ],
     "CEPU": [],
     "AL30": [
+      {
+        "title": "El factor técnico que limita un rebote de los bonos argentinos y mantiene a Wall Street vendedor",
+        "summary": "Daniel Chodos, jefe de research y socio de Dhalmore Capital, atribuyó las recientes caídas de los títulos soberanos a una reducción global de riesgo por parte de fondos offshore. Sin embargo, consideró que las valuaciones empiezan a resultar atractivas y que una recuperación e...",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/deuda-argentina-por-que-wall-street-vende-y-dos-factores-que-podrian-impulsar-una-recuperacion-en-2027/",
+        "source": "Bloomberg Línea AR",
+        "time": "04/12 07:00",
+        "iso_date": "2026-12-04T10:00:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
       {
         "title": "Las elecciones de 2027 condicionan el riesgo país: la fuerte brecha entre dos bonos que expone el temor de los inversores",
         "summary": "Los rendimientos de la deuda con vencimientos previos y posteriores a los comicios muestran la cautela del mercado ante la continuidad del programa económico, en una jornada marcada por la volatilidad global",
