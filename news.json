@@ -1,10 +1,54 @@
 {
-  "updated_at": "2026-12-10T08:41:34.080473",
-  "updated_str": "10/12/2026 08:41",
+  "updated_at": "2026-12-10T10:04:39.468638",
+  "updated_str": "10/12/2026 10:04",
   "cutoff_hours": 48,
-  "total_news": 231,
+  "total_news": 226,
   "news": {
     "GENERAL": [
+      {
+        "title": "Inversiones en 2027: qué riesgos y oportunidades identifican los economistas en los mercados locales e internacionales",
+        "summary": "La incertidumbre electoral, el encarecimiento del crédito y la expansión de la inteligencia artificial configuran un escenario desafiante para los activos financieros. Seis especialistas reunidos en el Simposio del IAEF analizaron las valuaciones de bonos y acciones y los fact...",
+        "link": "https://www.ambito.com/finanzas/inversiones-2027-que-riesgos-y-oportunidades-identifican-los-economistas-los-mercados-locales-e-internacionales-n6354122",
+        "source": "Ámbito",
+        "time": "10/12 07:00",
+        "iso_date": "2026-12-10T10:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "La deuda mundial trepa a un récord de u$s372 billones y se desata una feroz batalla por el capital global",
+        "summary": "Varios factores socioeconómicos presionarán los mercados de deuda en los próximos años potenciando la pelea por el financiamiento global, donde la inteligencia artificial (IA) es el nuevo jugador y muy desequilibrante, pero no el único.",
+        "link": "https://www.ambito.com/economia/la-deuda-mundial-trepa-un-record-us372-billones-y-se-desata-una-feroz-batalla-el-capital-global-n6354247",
+        "source": "Ámbito Mercados",
+        "time": "10/12 07:00",
+        "iso_date": "2026-12-10T10:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El próximo gran negocio de YPF: la apuesta de Marín para capitalizar el boom de los data centers en Argentina",
+        "summary": "Horacio Marín reveló por qué la petrolera se quedó con el 100% de YPF Luz y qué ventajas competitivas tiene el país para atraer inversiones en IA.",
+        "link": "https://www.cronista.com/economia-politica/el-proximo-gran-negocio-de-ypf-la-apuesta-de-marin-para-capitalizar-el-boom-de-los-data-centers-en-argentina/",
+        "source": "El Cronista",
+        "time": "10/12 06:00",
+        "iso_date": "2026-12-10T09:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Tres años de Milei: los logros macro y el talón de Aquiles de la economía",
+        "summary": "Pese al deterioro del empleo, la industria y el consumo, el Gobierno reivindica el ajuste fiscal. Economistas advierten sobre la necesidad de recalibrar el programa",
+        "link": "https://www.cronista.com/economia-politica/tres-anos-de-milei-los-logros-macro-y-el-talon-de-aquiles-de-la-economia/",
+        "source": "El Cronista",
+        "time": "10/12 06:00",
+        "iso_date": "2026-12-10T09:00:00+00:00",
+        "tickers": [
+          "BMA"
+        ],
+        "is_general": true
+      },
       {
         "title": "GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027",
         "summary": "La cañería de cinco kilómetros conectará la costa de Río Negro con el Hilli Episeyo. El primer buque de Southern Energy se abastecerá inicialmente desde la red de transporte existente, mientras avanza el gasoducto dedicado desde Neuquén.",
@@ -96,22 +140,66 @@
         "is_general": true
       },
       {
+        "title": "Bank of America advierte que el Wall Street actual se asemeja a la burbuja puntocom de los 2000",
+        "summary": "Amazon, Alphabet, Microsoft, Meta y Oracle se encuentran entre las compañías de Wall Street que lideran la expansión de infraestructura.",
+        "link": "https://www.ambito.com/finanzas/bank-of-america-advierte-que-el-wall-street-actual-se-asemeja-la-burbuja-puntocom-los-2000-n6354151",
+        "source": "Ámbito",
+        "time": "09/12 23:33",
+        "iso_date": "2026-12-10T02:33:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "La Fed volvió a subir las tasas: cómo impactará en el dólar, los bonos y el riesgo país argentino",
+        "summary": "La Reserva Federal elevó el costo del dinero en EEUU y anticipó otros dos incrementos para 2027. En la city advierten que el escenario internacional suma viento de frente para los activos argentinos, aunque los factores locales seguirán siendo determinantes.",
+        "link": "https://www.ambito.com/finanzas/la-fed-volvio-subir-las-tasas-como-impactara-el-dolar-los-bonos-y-el-riesgo-pais-argentino-n6354261",
+        "source": "Ámbito",
+        "time": "09/12 23:27",
+        "iso_date": "2026-12-10T02:27:28+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este miércoles 9 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-miercoles-9-diciembre-n6353839",
+        "source": "Ámbito",
+        "time": "09/12 22:45",
+        "iso_date": "2026-12-10T01:45:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Riesgo país: Citi Research advirtió sobre el \"error estratégico\" del Gobierno al dejar pasar una ventana clave",
+        "summary": "El área de investigación independiente de Citigroup aseguró que la Argentina no se encontraba en condiciones de \"tomar decisiones de financiamiento por tasa\", aun cuando la prima de riesgo soberana se situaba a menos de la mitad de su nivel actual.",
+        "link": "https://www.ambito.com/finanzas/riesgo-pais-citi-research-advirtio-el-error-estrategico-del-gobierno-al-dejar-pasar-una-ventana-clave-n6354071",
+        "source": "Ámbito",
+        "time": "09/12 22:29",
+        "iso_date": "2026-12-10T01:29:02+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Recompra de deuda en dólares: las claves que mira el mercado tras la señal de Javier Milei",
+        "summary": "Los analistas advierten que el éxito de una eventual operación dependerá del origen del financiamiento, su impacto sobre las reservas del BCRA y el alivio de los futuros vencimientos. El antecedente de Ecuador con garantías internacionales.",
+        "link": "https://www.ambito.com/finanzas/recompra-deuda-dolares-las-claves-que-mira-el-mercado-la-senal-javier-milei-n6354032",
+        "source": "Ámbito",
+        "time": "09/12 20:56",
+        "iso_date": "2026-12-09T23:56:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
         "title": "Polémica por la pobreza: lanzan una campaña de apoyo para respaldar a Agustín Salvia tras las críticas de Milei",
         "summary": "El director del Observatorio de la Deuda Social de la UCA fue cuestionado durante la semana por su medición de la pobreza. El Presidente lo calificó de “delincuente”",
         "link": "https://www.infobae.com/economia/2026/12/09/polemica-por-la-pobreza-lanzan-una-campana-de-apoyo-para-respaldar-a-agustin-salvia-tras-las-criticas-de-milei/",
         "source": "Infobae Economía",
         "time": "09/12 20:28",
         "iso_date": "2026-12-09T23:28:33+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Milei usó el acto en el BCRA para nivelar la interna de Caputo y Karina rumbo a la campaña",
-        "summary": "El Presidente se aseguró de que asistan \"Las Fuerzas del Cielo\", la agrupación del asesor presidencial. Gestos a la militancia y señal para la interna",
-        "link": "https://www.iprofesional.com/politica/471584-milei-uso-el-acto-en-el-bcra-para-nivelar-la-interna-de-caputo-y-karina-rumbo-a-la-campana",
-        "source": "iProfesional",
-        "time": "09/12 20:10",
-        "iso_date": "2026-12-09T23:10:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -158,6 +246,18 @@
         "is_general": true
       },
       {
+        "title": "El riesgo país volvió a superar los 900 puntos, pero el MSCI Merval anotó su mayor suba diaria del mes",
+        "summary": "Los bonos soberanos bajo legislación extranjera revirtieron las ganancias iniciales, en medio de las expectativas por una eventual recompra de deuda y tras la suba de tasas de la Fed. Las acciones argentinas, en cambio, avanzaron hasta casi 4% en Wall Street, con las energétic...",
+        "link": "https://www.ambito.com/finanzas/el-riesgo-pais-cae-los-900-puntos-basicos-y-los-bonos-ensayan-una-recuperacion-n6353942",
+        "source": "Ámbito",
+        "time": "09/12 19:39",
+        "iso_date": "2026-12-09T22:39:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
         "title": "El riesgo país retomó la senda alcista y volvió a perforar el techo de los 900 puntos",
         "summary": "El riesgo país rebotó luego de la decisión de la Fed de subir las tasas. Las acciones argentinas operan con mayoría de subas en Wall Street",
         "link": "https://www.iprofesional.com/finanzas/471515-el-riesgo-pais-retomo-la-senda-alcista-y-volvio-a-perforar-el-techo-de-los-900-puntos",
@@ -180,6 +280,16 @@
         "is_general": true
       },
       {
+        "title": "Wall Street cerró con leve alza tras la suba de tasas de la Fed y previo a informe financiero de Nvidia",
+        "summary": "Las acciones del sector tecnológico cerraron con una leve suba, mientras que el S&P 500 y Dow Jones finalizaron flat tras la decisión de la Fed de una nueva suba de la tasa de interés de EEUU del miércoles, mientras los operadores esperan el informe trimestral de Nvidia y los ...",
+        "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-adelantan-una-caida-la-espera-la-decision-la-fed-y-los-balances-nvidia-n6353853",
+        "source": "Ámbito",
+        "time": "09/12 19:27",
+        "iso_date": "2026-12-09T22:27:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
         "title": "El detalle de la indumentaria del CEO de Vicuña en el anunció de la inversión de USD 8.700 millones en Casa Rosada",
         "summary": "Ron Hochstein se reunió con el presidente Javier Milei y el ministro de Economía, Luis Caputo, días después de que BHP y Lundin Mining aprobaran la construcción del mayor proyecto minero de la historia argentina",
         "link": "https://www.infobae.com/economia/2026/12/09/el-detalle-de-la-indumentaria-del-ceo-de-vicuna-en-el-anuncio-de-la-inversion-de-usd-8700-millones-en-casa-rosada/",
@@ -190,10 +300,10 @@
         "is_general": true
       },
       {
-        "title": "Milei y Caputo, eufóricos cantando y saltando bajo la lluvia en el Banco Central",
-        "summary": "El Presidente encabezó junto a su equipo económico y el titular del BCRA el acto para celebrar la reforma de la Carta Orgánica de la entidad",
-        "link": "https://www.iprofesional.com/politica/471576-milei-y-caputo-euforicos-cantando-y-saltando-bajo-la-lluvia-en-el-banco-central",
-        "source": "iProfesional",
+        "title": "Deuda: el Tesoro buscará renovar $14,9 billones con nuevas Lecaps, cobertura cambiaria poselectoral y Duales hasta 2029",
+        "summary": "Finanzas ofrecerá este viernes ocho instrumentos en la última licitación del año. Será en un contexto de mayor demanda estacional de pesos y escasa liquidez en el sistema financiero. En la city advierten que la necesidad de comprar dólares para afrontar los vencimientos de ene...",
+        "link": "https://www.ambito.com/finanzas/deuda-el-tesoro-buscara-renovar-149-billones-nuevas-lecaps-cobertura-cambiaria-poselectoral-y-duales-2029-n6354220",
+        "source": "Ámbito",
         "time": "09/12 19:07",
         "iso_date": "2026-12-09T22:07:00+00:00",
         "tickers": [],
@@ -218,117 +328,21 @@
         "iso_date": "2026-12-09T21:52:37+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "Milei cambió el cartel del BCRA que puso el kirchnerismo: \"Es un cepo a la decadencia\"",
-        "summary": "El Presidente encabezó un acto para celebrar la reforma de la Carta Orgánica del Banco Central y modificó la frase que hay en su ingreso",
-        "link": "https://www.iprofesional.com/politica/471571-milei-quito-el-cartel-del-bcra-que-puso-el-kirchnerismo-era-el-simbolo-de-la-corrupcion",
-        "source": "iProfesional",
-        "time": "09/12 18:46",
-        "iso_date": "2026-12-09T21:46:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país volvió a subir y las acciones locales avanzaron tras la decisión de tasas de la Fed",
-        "summary": "El indicador de JP Morgan cerró en 911 unidades, mientras que el panel líder porteño avanzó 2,3% y el dólar mayorista alcanzó un nuevo máximo nominal de $1.625",
-        "link": "https://www.infobae.com/economia/2026/12/09/suben-el-riesgo-pais-de-argentina-y-las-acciones-locales-mientras-el-mercado-espera-por-la-fed/",
-        "source": "Infobae Economía",
-        "time": "09/12 18:40",
-        "iso_date": "2026-12-09T21:40:59+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Gas de Vaca Muerta para Chile y Brasil: el plan de J&F para invertir más de US$4.000 millones",
-        "summary": "El grupo brasileño presentó en Neuquén un proyecto de más de US$4.000 millones para transportar gas y recuperar sus líquidos. La propuesta prevé mover 30 millones de metros cúbicos por día y destinar dos tercios a mercados regionales.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/gas-de-vaca-muerta-para-chile-y-brasil-el-plan-de-jf-para-invertir-mas-de-us4000-millones/",
-        "source": "Bloomberg Línea AR",
-        "time": "09/12 18:30",
-        "iso_date": "2026-12-09T21:30:15+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "El riesgo país volvió a superar los 900 puntos y las acciones argentinas subieron tras el aumento de tasas de la Fed",
-        "summary": "El índice de JP Morgan trepó a 911 unidades por la postura restrictiva de la banca central estadounidense, mientras que el panel líder porteño avanzó 2,3% y el dólar mayorista tocó un valor récord de 1.625 pesos",
-        "link": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/",
-        "source": "Infobae Economía",
-        "time": "09/12 18:27",
-        "iso_date": "2026-12-09T21:27:20+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Wall Street cierra casi sin cambios tras alza de la Fed y señales de más aumentos en 2027",
-        "summary": "Los principales índices bursátiles recuperaron terreno al cierre de una jornada volátil. Aunque la Fed proyecta dos aumentos de tasas en 2027, ocho de sus 18 funcionarios anticipan tres incrementos.",
-        "link": "https://www.bloomberglinea.com/mercados/sp-500-retrocede-antes-de-la-decision-de-la-fed-y-en-medio-de-las-dudas-sobre-nvidia/",
-        "source": "Bloomberg Línea AR",
-        "time": "09/12 18:09",
-        "iso_date": "2026-12-09T21:09:44+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Plazo fijo en dólares: cuánto debés invertir para obtener u$s100",
-        "summary": "Los intereses cambian bastante de un banco a otro y el tiempo que se deja depositado el dinero también influye en la ganancia.",
-        "link": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-debes-invertir-obtener-us100-n6354103",
-        "source": "Ámbito",
-        "time": "09/12 18:00",
-        "iso_date": "2026-12-09T21:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Milei saludó a los militantes en Casa Rosada y volvió a criticar a la UCA por la pobreza",
-        "summary": "Tras oficializar la nueva ley para limitar la asistencia financiera directa al Tesoro, el mandatario criticó el informe de pobreza de la UCA",
-        "link": "https://www.iprofesional.com/economia/471566-milei-saludo-a-los-militantes-en-casa-rosada-y-volvio-a-criticar-a-la-uca-por-la-pobreza",
-        "source": "iProfesional",
-        "time": "09/12 17:57",
-        "iso_date": "2026-12-09T20:57:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El trasfondo de la pelea entre la UCA y Milei: la “grieta” interna, la réplica en curso y una nueva carta que circula",
-        "summary": "El Consejo Superior deliberará jueves y viernes y prevé emitir un comunicado para contestar cada una de las críticas del Gobierno. Puertas adentro hay quienes interpretan que la ofensiva excede al director del organismo. La doble vara de Milei y sus funcionarios frente a los n...",
-        "link": "https://www.cronista.com/economia-politica/el-trasfondo-de-la-pelea-entre-la-uca-y-milei-la-grieta-interna-los-ecos-del-papa-y-la-replica-que-preparan/",
-        "source": "El Cronista",
-        "time": "09/12 17:53",
-        "iso_date": "2026-12-09T20:53:49+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Vaca Muerta y el litio impulsan la producción minera argentina, mientras caen el oro y la plata",
-        "summary": "La actividad extractiva creció un 8,8% interanual en octubre. La producción de petróleo no convencional aumentó un 24,9%, pero la minería metalífera registró una caída del 10%.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-y-el-litio-impulsan-la-produccion-minera-argentina-mientras-caen-el-oro-y-la-plata/",
-        "source": "Bloomberg Línea AR",
-        "time": "09/12 17:36",
-        "iso_date": "2026-12-09T20:36:47+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "IPI e ISAC de octubre de 2026: industria crece por tercer mes y la construcción cae 4,3%, según el INDEC",
-        "summary": "La producción manufacturera subió un 0,7% mensual, pero bajó un 2,7% interanual. Por su parte, la construcción retrocedió 4,3% mensual y 3,2% interanual.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/ipi-e-isac-de-octubre-de-2026-industria-crece-por-tercer-mes-y-la-construccion-cae-43-segun-el-indec/",
-        "source": "Bloomberg Línea AR",
-        "time": "09/12 17:25",
-        "iso_date": "2026-12-09T20:25:31+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
+      {
+        "title": "El próximo gran negocio de YPF: la apuesta de Marín para capitalizar el boom de los data centers en Argentina",
+        "summary": "Horacio Marín reveló por qué la petrolera se quedó con el 100% de YPF Luz y qué ventajas competitivas tiene el país para atraer inversiones en IA.",
+        "link": "https://www.cronista.com/economia-politica/el-proximo-gran-negocio-de-ypf-la-apuesta-de-marin-para-capitalizar-el-boom-de-los-data-centers-en-argentina/",
+        "source": "El Cronista",
+        "time": "10/12 06:00",
+        "iso_date": "2026-12-10T09:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
       {
         "title": "GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027",
         "summary": "La cañería de cinco kilómetros conectará la costa de Río Negro con el Hilli Episeyo. El primer buque de Southern Energy se abastecerá inicialmente desde la red de transporte existente, mientras avanza el gasoducto dedicado desde Neuquén.",
@@ -400,18 +414,6 @@
           "YPFD"
         ],
         "is_general": true
-      },
-      {
-        "title": "Cuenta regresiva del VMOS: últimos pasos clave para que arranque el megaoleoducto de Vaca Muerta",
-        "summary": "El proyecto de US$3.000 millones se prepara para recibir los primeros barriles de petróleo en enero de 2027. Qué trabajos quedan pendientes, cómo se financió la obra y cuándo comenzarán las exportaciones.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/cuenta-regresiva-del-vmos-ultimos-pasos-clave-para-que-arranque-el-megaoleoducto-de-vaca-muerta/",
-        "source": "Bloomberg Línea AR",
-        "time": "08/12 06:00",
-        "iso_date": "2026-12-08T09:00:00+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
       }
     ],
     "GGAL": [
@@ -429,7 +431,20 @@
       }
     ],
     "PAMP": [],
-    "BMA": [],
+    "BMA": [
+      {
+        "title": "Tres años de Milei: los logros macro y el talón de Aquiles de la economía",
+        "summary": "Pese al deterioro del empleo, la industria y el consumo, el Gobierno reivindica el ajuste fiscal. Economistas advierten sobre la necesidad de recalibrar el programa",
+        "link": "https://www.cronista.com/economia-politica/tres-anos-de-milei-los-logros-macro-y-el-talon-de-aquiles-de-la-economia/",
+        "source": "El Cronista",
+        "time": "10/12 06:00",
+        "iso_date": "2026-12-10T09:00:00+00:00",
+        "tickers": [
+          "BMA"
+        ],
+        "is_general": true
+      }
+    ],
     "TXAR": [],
     "ALUA": [],
     "TECO2": [
@@ -485,12 +500,48 @@
         "is_general": true
       },
       {
+        "title": "La Fed volvió a subir las tasas: cómo impactará en el dólar, los bonos y el riesgo país argentino",
+        "summary": "La Reserva Federal elevó el costo del dinero en EEUU y anticipó otros dos incrementos para 2027. En la city advierten que el escenario internacional suma viento de frente para los activos argentinos, aunque los factores locales seguirán siendo determinantes.",
+        "link": "https://www.ambito.com/finanzas/la-fed-volvio-subir-las-tasas-como-impactara-el-dolar-los-bonos-y-el-riesgo-pais-argentino-n6354261",
+        "source": "Ámbito",
+        "time": "09/12 23:27",
+        "iso_date": "2026-12-10T02:27:28+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Riesgo país: Citi Research advirtió sobre el \"error estratégico\" del Gobierno al dejar pasar una ventana clave",
+        "summary": "El área de investigación independiente de Citigroup aseguró que la Argentina no se encontraba en condiciones de \"tomar decisiones de financiamiento por tasa\", aun cuando la prima de riesgo soberana se situaba a menos de la mitad de su nivel actual.",
+        "link": "https://www.ambito.com/finanzas/riesgo-pais-citi-research-advirtio-el-error-estrategico-del-gobierno-al-dejar-pasar-una-ventana-clave-n6354071",
+        "source": "Ámbito",
+        "time": "09/12 22:29",
+        "iso_date": "2026-12-10T01:29:02+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
         "title": "Banco que mide el riesgo país dejó a Argentina fuera de sus mercados preferidos para 2027",
         "summary": "Las dudas sobre el escenario político y financiero suman presión sobre los activos argentinos, mientras inversores priorizan otros destinos",
         "link": "https://www.iprofesional.com/finanzas/471581-banco-que-mide-el-riesgo-pais-dejo-a-argentina-fuera-de-sus-mercados-preferidos-para-2027",
         "source": "iProfesional",
         "time": "09/12 19:42",
         "iso_date": "2026-12-09T22:42:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "El riesgo país volvió a superar los 900 puntos, pero el MSCI Merval anotó su mayor suba diaria del mes",
+        "summary": "Los bonos soberanos bajo legislación extranjera revirtieron las ganancias iniciales, en medio de las expectativas por una eventual recompra de deuda y tras la suba de tasas de la Fed. Las acciones argentinas, en cambio, avanzaron hasta casi 4% en Wall Street, con las energétic...",
+        "link": "https://www.ambito.com/finanzas/el-riesgo-pais-cae-los-900-puntos-basicos-y-los-bonos-ensayan-una-recuperacion-n6353942",
+        "source": "Ámbito",
+        "time": "09/12 19:39",
+        "iso_date": "2026-12-09T22:39:00+00:00",
         "tickers": [
           "AL30"
         ],
@@ -623,30 +674,6 @@
         "source": "El Cronista",
         "time": "08/12 14:12",
         "iso_date": "2026-12-08T17:12:57+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Javier Milei anticipó una posible recompra de bonos: \"Desaparecería el riesgo país\"",
-        "summary": "El Presidente aseguró que el Gobierno podría avanzar con una operación de recompra de deuda si las cotizaciones resultan favorables. En paralelo, el equipo económico retomó las negociaciones con organismos internacionales para acceder a financiamiento a menores tasas.",
-        "link": "https://www.ambito.com/economia/javier-milei-anticipo-una-posible-recompra-bonos-desapareceria-el-riesgo-pais-n6353664",
-        "source": "Ámbito",
-        "time": "08/12 13:20",
-        "iso_date": "2026-12-08T16:20:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Javier Milei anticipó una posible recompra de bonos: \"Desaparecería el riesgo país\"",
-        "summary": "El Presidente aseguró que el Gobierno podría avanzar con una operación de recompra de deuda si las cotizaciones resultan favorables. En paralelo, el equipo económico retomó las negociaciones con organismos internacionales para acceder a financiamiento a menores tasas.",
-        "link": "https://www.ambito.com/economia/javier-milei-anticipo-una-posible-recompra-bonos-desapareceria-el-riesgo-pais-n6353664",
-        "source": "Ámbito Mercados",
-        "time": "08/12 13:20",
-        "iso_date": "2026-12-08T16:20:00+00:00",
         "tickers": [
           "AL30"
         ],
