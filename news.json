@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-10T07:46:18.834557",
-  "updated_str": "10/12/2026 07:46",
+  "updated_at": "2026-12-10T08:08:31.283116",
+  "updated_str": "10/12/2026 08:08",
   "cutoff_hours": 48,
-  "total_news": 229,
+  "total_news": 231,
   "news": {
     "GENERAL": [
+      {
+        "title": "GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027",
+        "summary": "La cañería de cinco kilómetros conectará la costa de Río Negro con el Hilli Episeyo. El primer buque de Southern Energy se abastecerá inicialmente desde la red de transporte existente, mientras avanza el gasoducto dedicado desde Neuquén.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/gnl-de-vaca-muerta-arranca-el-tendido-del-gasoducto-submarino-clave-para-exportar-en-2027/",
+        "source": "Bloomberg Línea AR",
+        "time": "10/12 05:00",
+        "iso_date": "2026-12-10T08:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "Aciertos y errores al invertir: expertos del mercado argentino repasan sus mejores y peores decisiones",
+        "summary": "Cuatro referentes del mercado repasaron en el podcast La estrategia del día Argentina, de Bloomberg Línea, las decisiones que hoy evitarían, desde Wall Street en 2008 hasta inmuebles rusos y la elección de 2019.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/aciertos-y-errores-al-invertir-expertos-del-mercado-argentino-repasan-sus-mejores-y-peores-decisiones/",
+        "source": "Bloomberg Línea AR",
+        "time": "10/12 04:59",
+        "iso_date": "2026-12-10T07:59:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Recompra de bonos en Argentina: cuánto puede bajar el riesgo país, según analistas del mercado",
         "summary": "Javier Milei dejó abierta la chance de que el Estado argentino adquiera bonos soberanos siguen cayendo sus cotizaciones. Los expertos responden con cierto escepticismo.",
@@ -304,31 +326,21 @@
         "iso_date": "2026-12-09T20:25:31+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "La Fed subió las tasas: cómo impacta en la Argentina el endurecimiento de la política monetaria de EEUU",
-        "summary": "La Reserva Federal elevó su tasa al 4%-4,25% y anticipó que podría volver a aumentarla en 2027. Por qué esa señal repercute en el dólar, las acciones, el riesgo país y el acceso al financiamiento argentino",
-        "link": "https://www.infobae.com/economia/2026/12/09/la-fed-subio-las-tasas-como-impacta-en-la-argentina-el-endurecimiento-de-la-politica-monetaria-de-eeuu/",
-        "source": "Infobae Economía",
-        "time": "09/12 17:13",
-        "iso_date": "2026-12-09T20:13:55+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
-        "summary": "La Reserva Federal elevó su tasa de interés en 25 puntos básicos y anticipó nuevos incrementos en 2027. El endurecimiento monetario en Estados Unidos se suma a los riesgos locales.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/colombia/fed-sube-tasas-y-presiona-al-alza-las-proyecciones-del-precio-del-dolar-en-colombia/",
-        "source": "Bloomberg Línea AR",
-        "time": "09/12 17:13",
-        "iso_date": "2026-12-09T20:13:13+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
+      {
+        "title": "GNL de Vaca Muerta: arranca el tendido del gasoducto submarino clave para exportar en 2027",
+        "summary": "La cañería de cinco kilómetros conectará la costa de Río Negro con el Hilli Episeyo. El primer buque de Southern Energy se abastecerá inicialmente desde la red de transporte existente, mientras avanza el gasoducto dedicado desde Neuquén.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/gnl-de-vaca-muerta-arranca-el-tendido-del-gasoducto-submarino-clave-para-exportar-en-2027/",
+        "source": "Bloomberg Línea AR",
+        "time": "10/12 05:00",
+        "iso_date": "2026-12-10T08:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
       {
         "title": "Por el boom del petróleo y el litio, la minería marcó un nuevo récord en octubre y nueve meses consecutivos de crecimiento",
         "summary": "El índice de producción minero alcanzó en octubre el nivel más alto desde que se mide la serie. El crudo, por la producción no convencional en Vaca Muerta, y el litio impulsaron el crecimiento",
