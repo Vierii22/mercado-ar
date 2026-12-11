@@ -1,10 +1,22 @@
 {
-  "updated_at": "2026-12-11T08:47:47.821374",
-  "updated_str": "11/12/2026 08:47",
+  "updated_at": "2026-12-11T09:19:27.803031",
+  "updated_str": "11/12/2026 09:19",
   "cutoff_hours": 48,
-  "total_news": 237,
+  "total_news": 241,
   "news": {
     "GENERAL": [
+      {
+        "title": "Mientras Milei busca épica en el BCRA, Marín hace política sectorial con industriales",
+        "summary": "El fin de la inflación y el “dilema de la ambulancia” que enfrenta Milei según el Citibank. Encuentro en YPF con un movimiento de jóvenes industriales y el apoyo a la gestión del CEO",
+        "link": "https://www.cronista.com/economia-politica/mientras-milei-busca-epica-en-el-bcra-marin-hace-politica-sectorial-con-industriales/",
+        "source": "El Cronista",
+        "time": "11/12 06:00",
+        "iso_date": "2026-12-11T09:00:01+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": true
+      },
       {
         "title": "La señal que llegó desde Estados Unidos y complica al Gobierno antes de las elecciones",
         "summary": "La suba de tasas en EEUU complejiza el escenario local. El riesgo país se ubicó en 923 puntos y se complican las emisiones de empresas y provincias para 2027. Además, el dólar se fortalece en el mundo",
@@ -306,19 +318,21 @@
         "iso_date": "2026-12-10T18:47:47+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "El dólar subió por cuarto día consecutivo: qué espera el mercado para los primeros meses de 2027",
-        "summary": "El tipo de cambio mayorista avanzó a $1.628 mientras que el billete se negoció a $1.655 en el Banco Nación. Las proyecciones de las consultoras para el año que viene",
-        "link": "https://www.infobae.com/economia/2026/12/10/el-dolar-subio-por-cuarto-dia-consecutivo-que-espera-el-mercado-para-los-primeros-meses-de-2027/",
-        "source": "Infobae Economía",
-        "time": "10/12 15:41",
-        "iso_date": "2026-12-10T18:41:50+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
+      {
+        "title": "Mientras Milei busca épica en el BCRA, Marín hace política sectorial con industriales",
+        "summary": "El fin de la inflación y el “dilema de la ambulancia” que enfrenta Milei según el Citibank. Encuentro en YPF con un movimiento de jóvenes industriales y el apoyo a la gestión del CEO",
+        "link": "https://www.cronista.com/economia-politica/mientras-milei-busca-epica-en-el-bcra-marin-hace-politica-sectorial-con-industriales/",
+        "source": "El Cronista",
+        "time": "11/12 06:00",
+        "iso_date": "2026-12-11T09:00:01+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": true
+      },
       {
         "title": "Profertil presentó al RIGI su plan de expansión: invertirá USD 1.800 millones para duplicar su producción de urea",
         "summary": "La empresa controlada por Adecoagro busca elevar la producción en Bahía Blanca de 1,3 a 2,8 millones de toneladas anuales, con gas de Vaca Muerta como materia prima y Brasil como principal destino exportador",
