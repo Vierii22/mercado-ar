@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-15T14:52:51.741231",
-  "updated_str": "15/12/2026 14:52",
+  "updated_at": "2026-12-15T15:52:23.508984",
+  "updated_str": "15/12/2026 15:52",
   "summary": {
-    "change": 0.62,
-    "leader": "ALUA",
-    "leader_change": 1.57,
-    "worst": "YPFD",
-    "worst_change": -0.58,
-    "hot_count": 5,
+    "change": 1.96,
+    "leader": "CEPU",
+    "leader_change": 3.41,
+    "worst": "TECO2",
+    "worst_change": 0.26,
+    "hot_count": 7,
     "cold_count": 0
   },
   "stocks": [
     {
       "ticker": "YPFD",
       "name": "YPF",
-      "price": 6020.0,
-      "change": -0.58,
-      "volume": 166658,
-      "volume_ratio": 0.07,
-      "hot": false,
+      "price": 6135.0,
+      "change": 1.32,
+      "volume": 547441,
+      "volume_ratio": 0.23,
+      "hot": true,
       "cold": false,
       "trend": [
         6075.0,
@@ -30,23 +30,23 @@
         5870.0,
         5810.0,
         6055.0,
-        6020.0
+        6135.0
       ],
-      "trend_dir": "neutral",
-      "trend_streak": 0,
-      "ma5": 5920.0,
-      "ma20": 5887.0,
+      "trend_dir": "up",
+      "trend_streak": 4,
+      "ma5": 5943.0,
+      "ma20": 5892.75,
       "ma_cross": 1,
-      "score": 51,
-      "signal": "neutral"
+      "score": 74,
+      "signal": "fuerte_suba"
     },
     {
       "ticker": "GGAL",
       "name": "Galicia",
-      "price": 5050.0,
-      "change": 1.41,
-      "volume": 142761,
-      "volume_ratio": 0.05,
+      "price": 5125.0,
+      "change": 2.91,
+      "volume": 938630,
+      "volume_ratio": 0.32,
       "hot": true,
       "cold": false,
       "trend": [
@@ -59,23 +59,23 @@
         4887.5,
         4932.5,
         4980.0,
-        5050.0
+        5125.0
       ],
       "trend_dir": "up",
       "trend_streak": 5,
-      "ma5": 4924.5,
-      "ma20": 4802.88,
+      "ma5": 4939.5,
+      "ma20": 4806.62,
       "ma_cross": 1,
-      "score": 75,
+      "score": 85,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "PAMP",
       "name": "Pampa Energía",
-      "price": 4635.0,
-      "change": 0.82,
-      "volume": 75198,
-      "volume_ratio": 0.06,
+      "price": 4695.0,
+      "change": 2.12,
+      "volume": 280413,
+      "volume_ratio": 0.22,
       "hot": true,
       "cold": false,
       "trend": [
@@ -88,23 +88,23 @@
         4457.5,
         4450.0,
         4597.5,
-        4635.0
+        4695.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 4500.5,
-      "ma20": 4404.75,
+      "ma5": 4512.5,
+      "ma20": 4407.75,
       "ma_cross": 1,
-      "score": 71,
+      "score": 80,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "BMA",
       "name": "Banco Macro",
-      "price": 9760.0,
-      "change": 0.88,
-      "volume": 3762,
-      "volume_ratio": 0.01,
+      "price": 9925.0,
+      "change": 2.58,
+      "volume": 33655,
+      "volume_ratio": 0.05,
       "hot": true,
       "cold": false,
       "trend": [
@@ -117,23 +117,23 @@
         9495.0,
         9685.0,
         9675.0,
-        9760.0
+        9925.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 9579.0,
-      "ma20": 9232.5,
+      "ma5": 9612.0,
+      "ma20": 9240.75,
       "ma_cross": 1,
-      "score": 71,
+      "score": 83,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "TXAR",
       "name": "Ternium AR",
-      "price": 710.5,
-      "change": 0.57,
-      "volume": 213945,
-      "volume_ratio": 0.14,
+      "price": 710.0,
+      "change": 0.5,
+      "volume": 329266,
+      "volume_ratio": 0.22,
       "hot": false,
       "cold": false,
       "trend": [
@@ -146,23 +146,23 @@
         691.0,
         721.0,
         706.5,
-        710.5
+        710.0
       ],
       "trend_dir": "neutral",
       "trend_streak": 0,
-      "ma5": 703.9,
-      "ma20": 701.83,
+      "ma5": 703.8,
+      "ma20": 701.8,
       "ma_cross": 1,
-      "score": 59,
+      "score": 58,
       "signal": "suba"
     },
     {
       "ticker": "ALUA",
       "name": "Aluar",
-      "price": 876.0,
-      "change": 1.57,
-      "volume": 100620,
-      "volume_ratio": 0.17,
+      "price": 884.5,
+      "change": 2.55,
+      "volume": 215600,
+      "volume_ratio": 0.36,
       "hot": true,
       "cold": false,
       "trend": [
@@ -175,22 +175,22 @@
         870.0,
         871.5,
         862.5,
-        876.0
+        884.5
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 865.8,
-      "ma20": 843.35,
+      "ma5": 867.5,
+      "ma20": 843.77,
       "ma_cross": 1,
-      "score": 76,
+      "score": 83,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "TECO2",
       "name": "Telecom AR",
-      "price": 3842.5,
-      "change": 0.46,
-      "volume": 5083,
+      "price": 3835.0,
+      "change": 0.26,
+      "volume": 5846,
       "volume_ratio": 0.05,
       "hot": true,
       "cold": false,
@@ -204,24 +204,24 @@
         3600.0,
         3702.5,
         3825.0,
-        3842.5
+        3835.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 3718.0,
-      "ma20": 3638.62,
+      "ma5": 3716.5,
+      "ma20": 3638.25,
       "ma_cross": 1,
-      "score": 68,
+      "score": 67,
       "signal": "suba"
     },
     {
       "ticker": "CEPU",
       "name": "Central Puerto",
-      "price": 1931.0,
-      "change": -0.16,
-      "volume": 20491,
-      "volume_ratio": 0.02,
-      "hot": false,
+      "price": 2000.0,
+      "change": 3.41,
+      "volume": 119893,
+      "volume_ratio": 0.13,
+      "hot": true,
       "cold": false,
       "trend": [
         1901.0,
@@ -233,15 +233,15 @@
         1871.0,
         1865.0,
         1934.0,
-        1931.0
+        2000.0
       ],
-      "trend_dir": "neutral",
-      "trend_streak": 0,
-      "ma5": 1887.4,
-      "ma20": 1846.0,
+      "trend_dir": "up",
+      "trend_streak": 4,
+      "ma5": 1901.2,
+      "ma20": 1849.45,
       "ma_cross": 1,
-      "score": 54,
-      "signal": "neutral"
+      "score": 89,
+      "signal": "fuerte_suba"
     }
   ]
 }
