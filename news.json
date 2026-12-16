@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-16T22:04:51.131015",
-  "updated_str": "16/12/2026 22:04",
+  "updated_at": "2026-12-16T22:15:26.564995",
+  "updated_str": "16/12/2026 22:15",
   "cutoff_hours": 48,
   "total_news": 281,
   "news": {
     "GENERAL": [
+      {
+        "title": "Los salarios volvieron a perder con la inflación y acumularon una caída del 1,4% en un año",
+        "summary": "El retroceso del ingreso afecta a trabajadores registrados, que enfrentan once meses consecutivos de reducción en su poder de compra real",
+        "link": "https://www.iprofesional.com/economia/472403-los-salarios-volvieron-a-perder-con-la-inflacion-y-acumularon-una-caida-del-14-en-un-ano",
+        "source": "iProfesional",
+        "time": "16/12 19:01",
+        "iso_date": "2026-12-16T22:01:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Volvió a caer el uso de las máquinas en la industria y cuatro sectores operan por debajo del 50%",
         "summary": "El indicador del Indec se ubicó en 59,3% en octubre y no pudo superar el registro de un año atrás, cuando había marcado 60,9%; también cayó contra el mes anterior",
@@ -269,8 +279,8 @@
         "time": "16/12 15:43",
         "iso_date": "2026-12-16T18:43:00+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       },
@@ -305,18 +315,6 @@
         "iso_date": "2026-12-16T18:09:32+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "YPF completa inversión de US$646 millones en Mendoza y apunta a la demanda de combustibles de la minería",
-        "summary": "La petrolera que conduce Horacio Marín modernizó su segunda mayor refinería del país, donde elabora un diésel especial para la actividad minera. El CEO reveló también qué papel jugó el potencial del sector en la compra del 100% de YPF Luz.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-completa-inversion-de-us646-millones-en-mendoza-y-apunta-a-la-demanda-de-combustibles-de-la-mineria/",
-        "source": "Bloomberg Línea AR",
-        "time": "16/12 15:07",
-        "iso_date": "2026-12-16T18:07:08+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
       }
     ],
     "YPFD": [
@@ -328,8 +326,8 @@
         "time": "16/12 15:43",
         "iso_date": "2026-12-16T18:43:00+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       },
@@ -442,8 +440,8 @@
         "time": "16/12 15:43",
         "iso_date": "2026-12-16T18:43:00+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       },
