@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-12-17T18:51:22.846290",
-  "updated_str": "17/12/2026 18:51",
+  "updated_at": "2026-12-17T19:10:22.856183",
+  "updated_str": "17/12/2026 19:10",
   "cutoff_hours": 48,
-  "total_news": 276,
+  "total_news": 275,
   "news": {
     "GENERAL": [
+      {
+        "title": "La inflación mayorista en noviembre fue 0% y acumuló 27,7% en los últimos doce meses",
+        "summary": "El índice mayorista cayó 1,6 puntos porcentuales respecto a octubre y quedó por debajo del IPC del mismo mes",
+        "link": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
+        "source": "Infobae Economía",
+        "time": "17/12 16:05",
+        "iso_date": "2026-12-17T19:05:15+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Inflación mayorista: los precios cayeron en noviembre y dos sectores fueron clave para perforar el piso del 0%",
+        "summary": "La caída del petróleo y de los productos agropecuarios compensó las subas de los bienes industriales y la energía.",
+        "link": "https://www.cronista.com/economia-politica/inflacion-mayorista-los-precios-cayeron-en-noviembre-y-dos-sectores-fueron-clave-para-perforar-el-piso-del-0/",
+        "source": "El Cronista",
+        "time": "17/12 16:01",
+        "iso_date": "2026-12-17T19:01:55+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
         "summary": "Así lo aseguró el ministro, luego de la ratificación del apoyo financiero por parte de Scott Bessent, secretario del Tesoro de los EEUU.",
@@ -290,28 +310,6 @@
           "YPFD"
         ],
         "is_general": true
-      },
-      {
-        "title": "Energética de Sigman y Cartellone evalúa concurso preventivo y busca fondos para asegurar su continuidad",
-        "summary": "FRESA, la compañía de generación eléctrica a partir de biomasa forestal que comparten los grupos Insud y Benicio, convocó a sus accionistas para analizar alternativas financieras. En agosto ya había planteado la necesidad de cubrir descubiertos bancarios.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/energetica-de-sigman-y-cartellone-evalua-concurso-preventivo-y-busca-fondos-para-asegurar-su-continuidad/",
-        "source": "Bloomberg Línea AR",
-        "time": "17/12 12:09",
-        "iso_date": "2026-12-17T15:09:28+00:00",
-        "tickers": [
-          "CEPU"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "“Argentina está en el centro de la estrategia para controlar nuestro hemisferio”, dice Scott Bessent",
-        "summary": "En el America Business Forum de Miami, tras el G20, el secretario del Tesoro de EE.UU. destacó la baja de la inflación y del déficit, y comparó los rendimientos de los bonos dentro y fuera del mandato de Milei.",
-        "link": "https://www.bloomberglinea.com/mercados/argentina-esta-en-el-centro-de-la-estrategia-para-controlar-nuestro-hemisferio-dice-scott-bessent/",
-        "source": "Bloomberg Línea AR",
-        "time": "17/12 12:08",
-        "iso_date": "2026-12-17T15:08:19+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -359,8 +357,8 @@
         "time": "16/12 19:26",
         "iso_date": "2026-12-16T22:26:24+00:00",
         "tickers": [
-          "YPFD",
-          "PAMP"
+          "PAMP",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -401,8 +399,8 @@
         "time": "16/12 19:26",
         "iso_date": "2026-12-16T22:26:24+00:00",
         "tickers": [
-          "YPFD",
-          "PAMP"
+          "PAMP",
+          "YPFD"
         ],
         "is_general": false
       },
