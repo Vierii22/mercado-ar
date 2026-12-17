@@ -1,17 +1,37 @@
 {
-  "updated_at": "2026-12-17T19:10:22.856183",
-  "updated_str": "17/12/2026 19:10",
+  "updated_at": "2026-12-17T19:28:33.990329",
+  "updated_str": "17/12/2026 19:28",
   "cutoff_hours": 48,
-  "total_news": 275,
+  "total_news": 276,
   "news": {
     "GENERAL": [
       {
+        "title": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
+        "summary": "Desde mayo de 2025 que el IPIM del INDEC no daba variaciones negativas. Resaltó una caída de casi 10% en los precios del petróleo.",
+        "link": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
+        "source": "Ámbito",
+        "time": "17/12 16:26",
+        "iso_date": "2026-12-17T19:26:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
         "title": "La inflación mayorista en noviembre fue 0% y acumuló 27,7% en los últimos doce meses",
-        "summary": "El índice mayorista cayó 1,6 puntos porcentuales respecto a octubre y quedó por debajo del IPC del mismo mes",
+        "summary": "El índice mayorista cayó 1,6 puntos porcentuales respecto a octubre y quedó por debajo del IPC del mismo mes. El retroceso del petróleo y los productos agropecuarios explicaron el resultado mensual",
         "link": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
         "source": "Infobae Economía",
-        "time": "17/12 16:05",
-        "iso_date": "2026-12-17T19:05:15+00:00",
+        "time": "17/12 16:19",
+        "iso_date": "2026-12-17T19:19:20+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El dólar se mantuvo calmo en todos los mercados, a la espera del desembolso del FMI",
+        "summary": "El dólar mayorista cerró a $1.619, en una plaza con bajo monto de operaciones y debilidad de demanda. Al público siguió a $1.645 en el Banco Nación. La extensión del “swap” con EEUU y un próximo desembolso de USD 900 millones del Fondo mejoran las expectativas cambiarias",
+        "link": "https://www.infobae.com/economia/2026/12/17/el-dolar-se-mantuvo-calmo-en-todos-los-mercados-a-la-espera-del-desembolso-del-fmi/",
+        "source": "Infobae Economía",
+        "time": "17/12 16:09",
+        "iso_date": "2026-12-17T19:09:11+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -104,16 +124,6 @@
         "source": "Infobae Economía",
         "time": "17/12 14:43",
         "iso_date": "2026-12-17T17:43:55+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El dólar se mantiene estable, pero el mercado sigue atento a las reservas del BCRA",
-        "summary": "Expectativa en el mercado por la estabilidad en la cotización informal y la expectativa de fuertes movimientos en los próximos días",
-        "link": "https://www.iprofesional.com/finanzas/472525-el-dolar-se-mantiene-estable-pero-crece-la-atencion-sobre-las-reservas-y-la-deuda",
-        "source": "iProfesional",
-        "time": "17/12 14:35",
-        "iso_date": "2026-12-17T17:35:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -298,18 +308,6 @@
         "iso_date": "2026-12-17T15:18:44+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "Wall Street sube con fuerza y le da impulso positivo a las acciones argentinas",
-        "summary": "El panel tecnológico Nasdaq avanza un 2,5% y el índice MSCI Merval gana 1,3%. La mayoría de los ADR negocia positivo e YPF avanza 3% por el encarecimiento del crudo",
-        "link": "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
-        "source": "Infobae Economía",
-        "time": "17/12 12:15",
-        "iso_date": "2026-12-17T15:15:15+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -384,8 +382,8 @@
         "time": "17/12 05:00",
         "iso_date": "2026-12-17T08:00:00+00:00",
         "tickers": [
-          "GGAL",
-          "BMA"
+          "BMA",
+          "GGAL"
         ],
         "is_general": true
       }
@@ -438,8 +436,8 @@
         "time": "17/12 05:00",
         "iso_date": "2026-12-17T08:00:00+00:00",
         "tickers": [
-          "GGAL",
-          "BMA"
+          "BMA",
+          "GGAL"
         ],
         "is_general": true
       }
