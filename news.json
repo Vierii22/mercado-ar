@@ -1,18 +1,20 @@
 {
-  "updated_at": "2026-12-17T20:59:52.517727",
-  "updated_str": "17/12/2026 20:59",
+  "updated_at": "2026-12-17T21:24:32.016087",
+  "updated_str": "17/12/2026 21:24",
   "cutoff_hours": 48,
-  "total_news": 277,
+  "total_news": 274,
   "news": {
     "GENERAL": [
       {
-        "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este jueves 17 de diciembre",
-        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-        "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-17-diciembre-n6356804",
-        "source": "Ámbito",
-        "time": "17/12 17:53",
-        "iso_date": "2026-12-17T20:53:00+00:00",
-        "tickers": [],
+        "title": "Wall Street subió con fuerza y le dio impulso positivo a las acciones argentinas",
+        "summary": "El panel tecnológico Nasdaq avanzó un 4,1% y el índice MSCI Merval ganó 3,7%. La mayoría de los ADR negoció positivo e YPF avanzó 6,7% por el encarecimiento del crudo",
+        "link": "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
+        "source": "Infobae Economía",
+        "time": "17/12 18:15",
+        "iso_date": "2026-12-17T21:15:08+00:00",
+        "tickers": [
+          "YPFD"
+        ],
         "is_general": true
       },
       {
@@ -20,8 +22,52 @@
         "summary": "La autoridad monetaria adquirió USD 36 millones este miércoles y las tenencias brutas de la entidad superaron los USD 51.000 millones",
         "link": "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/",
         "source": "Infobae Economía",
-        "time": "17/12 17:49",
-        "iso_date": "2026-12-17T20:49:04+00:00",
+        "time": "17/12 18:15",
+        "iso_date": "2026-12-17T21:15:05+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El BCRA superó la meta máxima anual de compras y reservas anotaron récord en la era Milei",
+        "summary": "El Central ya superó los u$s17.000 millones en compras, el escenario más optimista que se planteó para el año. Además, llegó el desembolso del FMI",
+        "link": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026",
+        "source": "iProfesional",
+        "time": "17/12 18:08",
+        "iso_date": "2026-12-17T21:08:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Los bonos argentinos subieron por tercer día seguido y el riesgo país cayó a su nivel más bajo en seis semanas",
+        "summary": "Los títulos públicos en dólares ganaron 2,1% en promedio y el indicador de JP Morgan cayó a 816 puntos básicos, un piso desde el 2 de noviembre",
+        "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
+        "source": "Infobae Economía",
+        "time": "17/12 18:07",
+        "iso_date": "2026-12-17T21:07:13+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Acciones y bonos argentinos escalaron hasta 8% tras una lluvia de buenas noticias",
+        "summary": "Subas generalizadas reflejan el optimismo de los inversores tras señales favorables de la Reserva Federal y la aceleración tecnológica global",
+        "link": "https://www.iprofesional.com/finanzas/472547-acciones-y-bonos-argentinos-saltan-hasta-8-por-ciento-tras-lluvia-de-buenas-noticias",
+        "source": "iProfesional",
+        "time": "17/12 18:05",
+        "iso_date": "2026-12-17T21:05:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Wall Street prolonga su recuperación y Nvidia se dispara casi 12% tras anuncios sobre IA",
+        "summary": "Los anuncios de Apple, Micron y Samsung devolvieron la confianza en la demanda de semiconductores y extendieron la recuperación de Wall Street por segunda jornada consecutiva.",
+        "link": "https://www.bloomberglinea.com/mercados/sp-500-extiende-su-recuperacion-de-la-mano-de-nvidia-y-a-la-espera-de-los-resultados-de-micron/",
+        "source": "Bloomberg Línea AR",
+        "time": "17/12 18:03",
+        "iso_date": "2026-12-17T21:03:04+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -69,7 +115,7 @@
         "title": "La canasta de crianza subió hasta 1,9% en noviembre, por encima de la inflación",
         "summary": "El componente de cuidado, que incluye el tiempo teórico requerido de cuidado, fue el que más aumentó, con una suba de 2,5%, según informó INDEC.",
         "link": "https://www.ambito.com/economia/la-canasta-crianza-subio-19-noviembre-encima-la-inflacion-n6357111",
-        "source": "Ámbito Mercados",
+        "source": "Ámbito",
         "time": "17/12 17:20",
         "iso_date": "2026-12-17T20:20:00+00:00",
         "tickers": [],
@@ -83,28 +129,6 @@
         "time": "17/12 17:17",
         "iso_date": "2026-12-17T20:17:00+00:00",
         "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Wall Street vuela hasta 4% de la mano de la recuperación de los papeles tecnológicos",
-        "summary": "Los principales índices estadounidenses prolongan la recuperación del miércoles, favorecidos por nuevos anuncios de inversión en inteligencia artificial.",
-        "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-anticipan-otra-jornada-subas-impulsadas-los-semiconductores-n6356819",
-        "source": "Ámbito",
-        "time": "17/12 17:12",
-        "iso_date": "2026-12-17T20:12:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país se hunde a mínimos en un mes y los ADR saltan hasta 7% en Wall Street",
-        "summary": "Optimismo inversor renueva el impulso de los activos argentinos tras apoyo desde Washington y renovado compromiso financiero internacional",
-        "link": "https://www.iprofesional.com/finanzas/472522-el-riesgo-pais-se-hunde-a-minimos-en-un-mes-y-los-adr-suben-con-fuerza-en-wall-street",
-        "source": "iProfesional",
-        "time": "17/12 17:05",
-        "iso_date": "2026-12-17T20:05:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
         "is_general": true
       },
       {
@@ -138,18 +162,6 @@
         "is_general": true
       },
       {
-        "title": "El riesgo país cae por debajo de los 840 puntos y los ADRs trepan hasta 7% en Nueva York",
-        "summary": "Los títulos soberanos extienden su rebote posterior al respaldo de Scott Bessent. El mercado espera precisiones sobre las negociaciones para una eventual recompra de deuda.",
-        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
-        "source": "Ámbito",
-        "time": "17/12 16:37",
-        "iso_date": "2026-12-17T19:37:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
         "title": "Inflación mayorista: los precios no subieron en noviembre y Caputo destacó un dato clave",
         "summary": "Los precios mayoristas se mantuvieron estables en noviembre. Según el ministro de Economía, fue el resultado más bajo desde mayo 2025",
         "link": "https://www.iprofesional.com/economia/472541-inflacion-mayorista-fue-del-0-por-ciento-y-caputo-destaco-un-dato-clave",
@@ -163,7 +175,7 @@
         "title": "El costo de la construcción subió 2,1% en noviembre ante un salto de los gastos generales",
         "summary": "El aumento se explicó por el aumento de 3,3% en los gastos generales, un 2,2% en materiales y otro 1,8% en mano de obra, según informó INDEC. En términos interanuales, el costo de construir aumentó 30,9%.",
         "link": "https://www.ambito.com/economia/el-costo-la-construccion-subio-21-noviembre-un-salto-los-gastos-generales-n6357088",
-        "source": "Ámbito Mercados",
+        "source": "Ámbito",
         "time": "17/12 16:29",
         "iso_date": "2026-12-17T19:29:00+00:00",
         "tickers": [],
@@ -173,22 +185,10 @@
         "title": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
         "summary": "Desde mayo de 2025 que el IPIM del INDEC no daba variaciones negativas. Entre los hidrocarburos y los productos agropecuario más que compensaron las subas de precios en artículos manufacturados.",
         "link": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
-        "source": "Ámbito Mercados",
+        "source": "Ámbito",
         "time": "17/12 16:26",
         "iso_date": "2026-12-17T19:26:00+00:00",
         "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Los bonos argentinos suben por tercer día seguido y el riesgo país cae a su nivel más bajo en un mes",
-        "summary": "Los títulos públicos en dólares ganan 2,5% en promedio y el indicador de JP Morgan cae a 832 puntos básicos, un piso desde el 12 de noviembre",
-        "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
-        "source": "Infobae Economía",
-        "time": "17/12 16:25",
-        "iso_date": "2026-12-17T19:25:01+00:00",
-        "tickers": [
-          "AL30"
-        ],
         "is_general": true
       },
       {
@@ -204,26 +204,6 @@
         "is_general": false
       },
       {
-        "title": "Dólar hoy: a cuánto cerró este jueves 17 de diciembre",
-        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-        "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357080",
-        "source": "Ámbito",
-        "time": "17/12 16:08",
-        "iso_date": "2026-12-17T19:08:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Dólar blue hoy: a cuánto cerró este jueves 17 de diciembre",
-        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-        "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357081",
-        "source": "Ámbito",
-        "time": "17/12 16:07",
-        "iso_date": "2026-12-17T19:07:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
         "title": "Inflación mayorista: los precios se estancaron en noviembre y marcaron un mínimo en 18 meses",
         "summary": "La caída del petróleo y de los productos agropecuarios compensó las subas de los bienes industriales y la energía.",
         "link": "https://www.cronista.com/economia-politica/inflacion-mayorista-los-precios-cayeron-en-noviembre-y-dos-sectores-fueron-clave-para-perforar-el-piso-del-0/",
@@ -234,20 +214,10 @@
         "is_general": true
       },
       {
-        "title": "El dólar mayorista avanzó sobre el cierre de la rueda y cortó con tres jornadas sin subas",
-        "summary": "El tipo de cambio oficial repuntó en un escenario marcado por la renovación del swap con EEUU, la desaceleración de la inflación y el desembolso aprobado por el FMI.",
-        "link": "https://www.ambito.com/finanzas/dolar-el-mercado-cambiario-pone-prueba-la-calma-las-fuertes-compras-reservas-del-bcra-n6356811",
-        "source": "Ámbito",
-        "time": "17/12 15:31",
-        "iso_date": "2026-12-17T18:31:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
         "title": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
         "summary": "Así lo aseguró el ministro, luego de la ratificación del apoyo financiero por parte de Scott Bessent, secretario del Tesoro de los EEUU.",
         "link": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
-        "source": "Ámbito Mercados",
+        "source": "Ámbito",
         "time": "17/12 15:31",
         "iso_date": "2026-12-17T18:31:00+00:00",
         "tickers": [],
@@ -267,7 +237,7 @@
         "title": "Salarios de bancarios: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
         "summary": "Los salarios del sector bancario continúan con el incremento que acompaña la inflación. Acumulan una importante mejora en lo que va de 2026 y de cara al año próximo.",
         "link": "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6357047",
-        "source": "Ámbito Mercados",
+        "source": "Ámbito",
         "time": "17/12 15:24",
         "iso_date": "2026-12-17T18:24:00+00:00",
         "tickers": [],
@@ -312,9 +282,51 @@
         "iso_date": "2026-12-17T17:43:55+00:00",
         "tickers": [],
         "is_general": true
+      },
+      {
+        "title": "El Banco Central renovó su histórico cartel de entrada tras la reforma de Milei",
+        "summary": "La inscripción reemplaza la que estaba vigente desde 2012 y refleja el cambio introducido por la Carta Orgánica promulgada por Javier Milei",
+        "link": "https://www.iprofesional.com/politica/472520-el-bcra-cambio-su-cartel-de-entrada-por-la-nueva-carta-organica",
+        "source": "iProfesional",
+        "time": "17/12 14:10",
+        "iso_date": "2026-12-17T17:10:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El Banco Central cambió el cartel de su hall central con el mandato de la nueva Carta Orgánica",
+        "summary": "La nueva inscripción reemplaza a la que estaba desde 2012 y sintetiza el cambio de prioridades que impulsa el Gobierno para la autoridad monetaria",
+        "link": "https://www.infobae.com/economia/2026/12/17/el-banco-central-cambio-el-cartel-de-su-hall-central-con-el-mandato-de-la-nueva-carta-organica/",
+        "source": "Infobae Economía",
+        "time": "17/12 14:09",
+        "iso_date": "2026-12-17T17:09:32+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El Senado debate el Presupuesto 2027: qué se vota y qué diferencias tiene con las últimas proyecciones del FMI",
+        "summary": "El oficialismo consiguió quorum y la Cámara alta votará este jueves el proyecto de ley que presentó el Gobierno de Javier Milei en septiembre y que ya obtuvo media sanción en Diputados.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/el-senado-debate-el-presupuesto-2027-que-se-vota-y-que-diferencias-tiene-con-las-ultimas-proyecciones-del-fmi/",
+        "source": "Bloomberg Línea AR",
+        "time": "17/12 14:07",
+        "iso_date": "2026-12-17T17:07:48+00:00",
+        "tickers": [],
+        "is_general": true
       }
     ],
     "YPFD": [
+      {
+        "title": "Wall Street subió con fuerza y le dio impulso positivo a las acciones argentinas",
+        "summary": "El panel tecnológico Nasdaq avanzó un 4,1% y el índice MSCI Merval ganó 3,7%. La mayoría de los ADR negoció positivo e YPF avanzó 6,7% por el encarecimiento del crudo",
+        "link": "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
+        "source": "Infobae Economía",
+        "time": "17/12 18:15",
+        "iso_date": "2026-12-17T21:15:08+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": true
+      },
       {
         "title": "YPF prepara nuevos RIGI y estima llegar a los u$s189.000 millones para Vaca Muerta",
         "summary": "La petrolera prepara tres nuevos proyectos al RIGI para desarrollar el upstream, y lleva Argentina LNG a u$s76.000 millones con la ampliación.",
@@ -326,18 +338,6 @@
           "YPFD"
         ],
         "is_general": false
-      },
-      {
-        "title": "Wall Street sube con fuerza y le da impulso positivo a las acciones argentinas",
-        "summary": "El panel tecnológico Nasdaq avanza un 2,5% y el índice MSCI Merval gana 1,3%. La mayoría de los ADR negocia positivo e YPF avanza 3% por el encarecimiento del crudo",
-        "link": "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
-        "source": "Infobae Economía",
-        "time": "17/12 12:15",
-        "iso_date": "2026-12-17T15:15:15+00:00",
-        "tickers": [
-          "YPFD"
-        ],
-        "is_general": true
       },
       {
         "title": "YPF completó la mayor modernización de su refinería en Mendoza con una inversión de USD 646 millones",
@@ -490,36 +490,24 @@
     ],
     "AL30": [
       {
-        "title": "El riesgo país se hunde a mínimos en un mes y los ADR saltan hasta 7% en Wall Street",
-        "summary": "Optimismo inversor renueva el impulso de los activos argentinos tras apoyo desde Washington y renovado compromiso financiero internacional",
-        "link": "https://www.iprofesional.com/finanzas/472522-el-riesgo-pais-se-hunde-a-minimos-en-un-mes-y-los-adr-suben-con-fuerza-en-wall-street",
-        "source": "iProfesional",
-        "time": "17/12 17:05",
-        "iso_date": "2026-12-17T20:05:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país cae por debajo de los 840 puntos y los ADRs trepan hasta 7% en Nueva York",
-        "summary": "Los títulos soberanos extienden su rebote posterior al respaldo de Scott Bessent. El mercado espera precisiones sobre las negociaciones para una eventual recompra de deuda.",
-        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
-        "source": "Ámbito",
-        "time": "17/12 16:37",
-        "iso_date": "2026-12-17T19:37:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Los bonos argentinos suben por tercer día seguido y el riesgo país cae a su nivel más bajo en un mes",
-        "summary": "Los títulos públicos en dólares ganan 2,5% en promedio y el indicador de JP Morgan cae a 832 puntos básicos, un piso desde el 12 de noviembre",
+        "title": "Los bonos argentinos subieron por tercer día seguido y el riesgo país cayó a su nivel más bajo en seis semanas",
+        "summary": "Los títulos públicos en dólares ganaron 2,1% en promedio y el indicador de JP Morgan cayó a 816 puntos básicos, un piso desde el 2 de noviembre",
         "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
         "source": "Infobae Economía",
-        "time": "17/12 16:25",
-        "iso_date": "2026-12-17T19:25:01+00:00",
+        "time": "17/12 18:07",
+        "iso_date": "2026-12-17T21:07:13+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Acciones y bonos argentinos escalaron hasta 8% tras una lluvia de buenas noticias",
+        "summary": "Subas generalizadas reflejan el optimismo de los inversores tras señales favorables de la Reserva Federal y la aceleración tecnológica global",
+        "link": "https://www.iprofesional.com/finanzas/472547-acciones-y-bonos-argentinos-saltan-hasta-8-por-ciento-tras-lluvia-de-buenas-noticias",
+        "source": "iProfesional",
+        "time": "17/12 18:05",
+        "iso_date": "2026-12-17T21:05:00+00:00",
         "tickers": [
           "AL30"
         ],
@@ -640,18 +628,6 @@
         "source": "Infobae Economía",
         "time": "15/12 19:17",
         "iso_date": "2026-12-15T22:17:00+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
-      },
-      {
-        "title": "Los bonos rebotaron y bajó el riesgo país luego de la auspiciosa reunión de Luis Caputo con Scott Bessent",
-        "summary": "Los títulos públicos pasaron a ganancias de 1,3% y el indicador de JP Morgan bajó a 947 puntos básicos. El índice MSCI Merval registró un alza de 2,3%, a 89.140 puntos",
-        "link": "https://www.infobae.com/economia/2026/12/15/la-bolsa-portena-sube-y-el-riesgo-pais-opera-estable-a-la-espera-de-la-reunion-de-caputo-en-estados-unidos/",
-        "source": "Infobae Economía",
-        "time": "15/12 18:19",
-        "iso_date": "2026-12-15T21:19:52+00:00",
         "tickers": [
           "AL30"
         ],
