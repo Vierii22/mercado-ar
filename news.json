@@ -1,17 +1,37 @@
 {
-  "updated_at": "2026-12-17T19:51:12.423424",
-  "updated_str": "17/12/2026 19:51",
+  "updated_at": "2026-12-17T20:04:55.750525",
+  "updated_str": "17/12/2026 20:04",
   "cutoff_hours": 48,
-  "total_news": 273,
+  "total_news": 274,
   "news": {
     "GENERAL": [
       {
-        "title": "La inflación mayorista en noviembre fue 0% y acumuló 27,7% en los últimos doce meses",
+        "title": "La inflación mayorista desaceleró fuerte y cerró noviembre en 0 por ciento",
         "summary": "El índice mayorista cayó 1,6 puntos porcentuales respecto a octubre y quedó por debajo del IPC del mismo mes. El retroceso del petróleo y los productos agropecuarios explicaron el resultado mensual",
         "link": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
         "source": "Infobae Economía",
-        "time": "17/12 16:35",
-        "iso_date": "2026-12-17T19:35:54+00:00",
+        "time": "17/12 16:56",
+        "iso_date": "2026-12-17T19:56:59+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Milei y Caputo celebraron el 0% de inflación mayorista de noviembre: “No más palabras, señor juez”",
+        "summary": "La cúpula del Gobierno celebró el dato oficial, que no registró variación alguna. El dato más positivo para la gestión se había registrado en mayo de 2025, cuando dio 0,3%.",
+        "link": "https://www.cronista.com/economia-politica/milei-y-caputo-celebraron-el-0-de-inflacion-mayorista-de-noviembre-no-mas-palabras-senor-juez/",
+        "source": "El Cronista",
+        "time": "17/12 16:55",
+        "iso_date": "2026-12-17T19:55:01+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Reservas del BCRA suben US$1.300 millones tras el ingreso del desembolso del FMI",
+        "summary": "Las reservas internaciones de la autoridad monetaria treparon con fuerza este jueves tras el ingreso de unos US$845 millones del FMI",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/reservas-del-bcra-suben-us1300-millones-tras-el-ingreso-del-desembolso-del-fmi/",
+        "source": "Bloomberg Línea AR",
+        "time": "17/12 16:48",
+        "iso_date": "2026-12-17T19:48:38+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -36,10 +56,22 @@
         "is_general": true
       },
       {
+        "title": "El riesgo país cae por debajo de los 840 puntos y los ADRs trepan hasta 7% en Nueva York",
+        "summary": "Los títulos soberanos extienden su rebote posterior al respaldo de Scott Bessent. El mercado espera precisiones sobre las negociaciones para una eventual recompra de deuda.",
+        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
+        "source": "Ámbito",
+        "time": "17/12 16:30",
+        "iso_date": "2026-12-17T19:30:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
         "title": "El costo de la construcción subió 2,1% en noviembre ante un salto de los gastos generales",
         "summary": "El aumento se explicó por el aumento de 3,3% en los gastos generales, un 2,2% en materiales y otro 1,8% en mano de obra, según informó INDEC. En términos interanuales, el costo de construir aumentó 30,9%.",
         "link": "https://www.ambito.com/economia/el-costo-la-construccion-subio-21-noviembre-un-salto-los-gastos-generales-n6357088",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "17/12 16:29",
         "iso_date": "2026-12-17T19:29:00+00:00",
         "tickers": [],
@@ -49,7 +81,7 @@
         "title": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
         "summary": "Desde mayo de 2025 que el IPIM del INDEC no daba variaciones negativas. Resaltó una caída de casi 10% en los precios del petróleo.",
         "link": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "17/12 16:26",
         "iso_date": "2026-12-17T19:26:00+00:00",
         "tickers": [],
@@ -80,6 +112,26 @@
         "is_general": false
       },
       {
+        "title": "Dólar hoy: a cuánto cerró este jueves 17 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357080",
+        "source": "Ámbito",
+        "time": "17/12 16:08",
+        "iso_date": "2026-12-17T19:08:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Dólar blue hoy: a cuánto cerró este jueves 17 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357081",
+        "source": "Ámbito",
+        "time": "17/12 16:07",
+        "iso_date": "2026-12-17T19:07:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
         "title": "Inflación mayorista: los precios se estancaron en noviembre y marcaron un mínimo en 18 meses",
         "summary": "La caída del petróleo y de los productos agropecuarios compensó las subas de los bienes industriales y la energía.",
         "link": "https://www.cronista.com/economia-politica/inflacion-mayorista-los-precios-cayeron-en-noviembre-y-dos-sectores-fueron-clave-para-perforar-el-piso-del-0/",
@@ -90,10 +142,20 @@
         "is_general": true
       },
       {
+        "title": "El dólar mayorista avanzó sobre el cierre de la rueda y cortó con tres jornadas sin subas",
+        "summary": "El tipo de cambio oficial repuntó en un escenario marcado por la renovación del swap con EEUU, la desaceleración de la inflación y el desembolso aprobado por el FMI.",
+        "link": "https://www.ambito.com/finanzas/dolar-el-mercado-cambiario-pone-prueba-la-calma-las-fuertes-compras-reservas-del-bcra-n6356811",
+        "source": "Ámbito",
+        "time": "17/12 15:31",
+        "iso_date": "2026-12-17T18:31:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
         "title": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
         "summary": "Así lo aseguró el ministro, luego de la ratificación del apoyo financiero por parte de Scott Bessent, secretario del Tesoro de los EEUU.",
         "link": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "17/12 15:31",
         "iso_date": "2026-12-17T18:31:00+00:00",
         "tickers": [],
@@ -125,7 +187,7 @@
         "title": "Salarios de bancarios: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
         "summary": "Los salarios del sector bancario continúan con el incremento que acompaña la inflación. Acumulan una importante mejora en lo que va de 2026 y de cara al año próximo.",
         "link": "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6357047",
-        "source": "Ámbito",
+        "source": "Ámbito Mercados",
         "time": "17/12 15:24",
         "iso_date": "2026-12-17T18:24:00+00:00",
         "tickers": [],
@@ -138,6 +200,16 @@
         "source": "iProfesional",
         "time": "17/12 15:11",
         "iso_date": "2026-12-17T18:11:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este jueves 17 de diciembre",
+        "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+        "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-17-diciembre-n6356804",
+        "source": "Ámbito",
+        "time": "17/12 15:02",
+        "iso_date": "2026-12-17T18:02:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -172,6 +244,16 @@
         "is_general": true
       },
       {
+        "title": "Aguinaldo 2026: cómo planificar el ingreso de fin de año y qué lugar ocupan los activos digitales",
+        "summary": "Pagar deudas, irse de vacaciones o invertir: las encuestas muestran dónde piensan poner el dinero los hogares. A eso se suma el avance de los activos digitales, que ya forman parte del ahorro de muchos inversores.",
+        "link": "https://www.ambito.com/finanzas/aguinaldo-2026-como-planificar-el-ingreso-fin-ano-y-que-lugar-ocupan-los-activos-digitales-n6357018",
+        "source": "Ámbito",
+        "time": "17/12 14:13",
+        "iso_date": "2026-12-17T17:13:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
         "title": "El Banco Central renovó su histórico cartel de entrada tras la reforma de Milei",
         "summary": "La inscripción reemplaza la que estaba vigente desde 2012 y refleja el cambio introducido por la Carta Orgánica promulgada por Javier Milei",
         "link": "https://www.iprofesional.com/politica/472520-el-bcra-cambio-su-cartel-de-entrada-por-la-nueva-carta-organica",
@@ -188,6 +270,16 @@
         "source": "Infobae Economía",
         "time": "17/12 14:09",
         "iso_date": "2026-12-17T17:09:32+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "Bitcoin se dispara más de 7% y roza los u$s46.000 en una rueda positiva para los mercados globales",
+        "summary": "Las tasas, la regulación y la amenaza de la computación cuántica pesan sobre el sector. Zcash se despegó con una actualización contra la computación cuántica. Los detalles, en la nota.",
+        "link": "https://www.ambito.com/finanzas/bitcoin-rebota-mas-4-y-llega-los-us45000-una-rueda-positiva-los-mercados-globales-n6356824",
+        "source": "Ámbito",
+        "time": "17/12 14:08",
+        "iso_date": "2026-12-17T17:08:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -218,96 +310,6 @@
         "source": "El Cronista",
         "time": "17/12 14:02",
         "iso_date": "2026-12-17T17:02:06+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Luis Caputo informó que en noviembre hubo un superávit fiscal primario de $2 billones",
-        "summary": "En los primeros 11 meses del año el Sector Público Nacional (SPN) acumula un superavit del 1,5% en línea con las metas acordadas con el FMI. En lo que va del año está sobrecumpliendo la meta anual con el FMI por unos $824.000 millones. Como diciembre es estacionalmente déficit...",
-        "link": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
-        "source": "Ámbito",
-        "time": "17/12 13:48",
-        "iso_date": "2026-12-17T16:48:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "La inflación se desaceleró en todo el país: qué provincias quedaron por encima del IPC nacional",
-        "summary": "Detrás del bajo número hay diferencias fuertes entre rubros. Mientras los alimentos casi no se movieron, los servicios de la vivienda y la salud treparon con fuerza.",
-        "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
-        "source": "Ámbito",
-        "time": "17/12 13:44",
-        "iso_date": "2026-12-17T16:44:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Deutsche Bank ve margen para mayores apuestas por alzas de tasas en Chile: su estrategia para 2027",
-        "summary": "El banco alemán considera que el mercado podría llegar a descontar alzas de entre 75 y 100 puntos básicos en 2027, por encima de su escenario base.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/chile/deutsche-bank-ve-margen-para-mayores-apuestas-por-alzas-de-tasas-en-chile-su-estrategia-para-2027/",
-        "source": "Bloomberg Línea AR",
-        "time": "17/12 13:42",
-        "iso_date": "2026-12-17T16:42:51+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Senado: Presupuesto, Súper RIGI y el plan de Milei para escalonar triunfos rumbo a 2027",
-        "summary": "El Presupuesto vuelve a Diputados pero el Gobierno verá su aprobación como una victoria. La estrategia para cerrar el año y arrancar la campaña",
-        "link": "https://www.iprofesional.com/politica/472517-senado-presupuesto-2027-super-rigi-y-plan-de-milei-para-escalonar-triunfos-rumbo-a-2027",
-        "source": "iProfesional",
-        "time": "17/12 13:40",
-        "iso_date": "2026-12-17T16:40:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El “error” inicial de Macri que Milei no cometió, según Dujovne",
-        "summary": "El exfuncionario analizó el panorama económico y financiero actual y se mostró optimista frente a los próximos meses.",
-        "link": "https://www.cronista.com/economia-politica/la-principal-diferencia-que-marco-nicolas-dujovne-entre-las-gestiones-macri-y-milei-no-era-el-caso/",
-        "source": "El Cronista",
-        "time": "17/12 13:36",
-        "iso_date": "2026-12-17T16:36:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El Senado debate la Ley Hojarasca: cuáles son las 58 leyes que el Gobierno busca derogar",
-        "summary": "La iniciativa de Federico Sturzenegger busca derogar normas que el Gobierno considera obsoletas. Diputados la aprobó y ahora se debate en el Senado.",
-        "link": "https://www.iprofesional.com/politica/472516-ley-hojarasca-cuales-son-las-58-leyes-que-busca-derogar-el-gobierno",
-        "source": "iProfesional",
-        "time": "17/12 13:18",
-        "iso_date": "2026-12-17T16:18:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Cómo será la reforma tributaria: los cambios impositivos que el Gobierno le anticipó al FMI",
-        "summary": "El equipo económico se comprometió a presentar una propuesta antes de fin de año. La iniciativa apunta a una reducción del gasto tributario asociado a las exenciones y los regímenes especiales.",
-        "link": "https://www.cronista.com/economia-politica/como-sera-la-reforma-tributaria-los-cambios-impositivos-que-el-gobierno-le-anticipo-al-fmi/",
-        "source": "El Cronista",
-        "time": "17/12 13:02",
-        "iso_date": "2026-12-17T16:02:54+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El precio del asado rompe una tendencia de casi 10 años: por qué no se esperan fuertes subas durante las fiestas",
-        "summary": "Un relevamiento de Ámbito sobre datos del INDEC muestra que el corte aumentó más que la inflación en todos los diciembres desde 2018. Sin embargo, este año se configura un escenario atípico.",
-        "link": "https://www.ambito.com/economia/el-precio-del-asado-rompe-una-tendencia-casi-10-anos-que-no-se-esperan-fuertes-subas-las-fiestas-n6356881",
-        "source": "Ámbito",
-        "time": "17/12 13:00",
-        "iso_date": "2026-12-17T16:00:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Milei recupera imagen y registra la mayor suba de la región: cómo les fue a Lula, Bukele y Kast",
-        "summary": "El Presidente volvió a superar los 40 puntos de imagen positiva en la última medición del año de CB Global Data, aunque todavía prevalece el rechazo. El contraste con sus pares del Mercosur y la situación de sus aliados ideológicos en América Latina.",
-        "link": "https://www.cronista.com/economia-politica/milei-recupera-imagen-y-registra-la-mayor-suba-de-la-region-como-les-fue-a-lula-bukele-y-kast/",
-        "source": "El Cronista",
-        "time": "17/12 12:48",
-        "iso_date": "2026-12-17T15:48:11+00:00",
         "tickers": [],
         "is_general": true
       }
@@ -396,8 +398,8 @@
         "time": "17/12 05:00",
         "iso_date": "2026-12-17T08:00:00+00:00",
         "tickers": [
-          "GGAL",
-          "BMA"
+          "BMA",
+          "GGAL"
         ],
         "is_general": true
       }
@@ -450,8 +452,8 @@
         "time": "17/12 05:00",
         "iso_date": "2026-12-17T08:00:00+00:00",
         "tickers": [
-          "GGAL",
-          "BMA"
+          "BMA",
+          "GGAL"
         ],
         "is_general": true
       }
@@ -487,6 +489,18 @@
       }
     ],
     "AL30": [
+      {
+        "title": "El riesgo país cae por debajo de los 840 puntos y los ADRs trepan hasta 7% en Nueva York",
+        "summary": "Los títulos soberanos extienden su rebote posterior al respaldo de Scott Bessent. El mercado espera precisiones sobre las negociaciones para una eventual recompra de deuda.",
+        "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
+        "source": "Ámbito",
+        "time": "17/12 16:30",
+        "iso_date": "2026-12-17T19:30:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
       {
         "title": "Los bonos argentinos suben por tercer día seguido y el riesgo país cae a su nivel más bajo en un mes",
         "summary": "Los títulos públicos en dólares ganan 2,5% en promedio y el indicador de JP Morgan cae a 832 puntos básicos, un piso desde el 12 de noviembre",
