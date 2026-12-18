@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T20:44:29.811654",
-  "updated_str": "18/12/2026 20:44",
+  "updated_at": "2026-12-18T20:59:37.901574",
+  "updated_str": "18/12/2026 20:59",
   "cutoff_hours": 48,
   "total_news": 251,
   "news": {
@@ -14,6 +14,18 @@
         "iso_date": "2026-12-18T20:34:00+00:00",
         "tickers": [],
         "is_general": true
+      },
+      {
+        "title": "Investigan tres paquetes sospechosos en Correo Argentino, tras el explosivo hallado en YPF",
+        "summary": "El hallazgo de envíos dudosos activó un dispositivo especial en plena investigación tras el incidente con un artefacto en una petrolera",
+        "link": "https://www.iprofesional.com/actualidad/472688-correo-argentino-paquetes-sospechosos-generaron-preocupacion-explosivo-ypf",
+        "source": "iProfesional",
+        "time": "18/12 17:30",
+        "iso_date": "2026-12-18T20:30:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
       },
       {
         "title": "El Banco Central superó su meta máxima de compra de dólares tras sumar más de USD 17.000 millones en 2026",
@@ -155,16 +167,6 @@
         "source": "iProfesional",
         "time": "18/12 14:30",
         "iso_date": "2026-12-18T17:30:00+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Qué se sabe de la entrevista de Milei con Pedro Rosemblat: lugar, posible fecha y hora",
-        "summary": "El Presidente invitó al conductor de Gelatina a un mano a mano en vivo en Casa Rosada. Sería la semana que viene y ya hay un día elegido",
-        "link": "https://www.iprofesional.com/actualidad/472586-que-se-sabe-de-la-entrevista-de-milei-con-rosemblat-posible-fecha-hora-y-lugar",
-        "source": "iProfesional",
-        "time": "18/12 14:26",
-        "iso_date": "2026-12-18T17:26:00+00:00",
         "tickers": [],
         "is_general": true
       },
@@ -332,6 +334,18 @@
       }
     ],
     "YPFD": [
+      {
+        "title": "Investigan tres paquetes sospechosos en Correo Argentino, tras el explosivo hallado en YPF",
+        "summary": "El hallazgo de envíos dudosos activó un dispositivo especial en plena investigación tras el incidente con un artefacto en una petrolera",
+        "link": "https://www.iprofesional.com/actualidad/472688-correo-argentino-paquetes-sospechosos-generaron-preocupacion-explosivo-ypf",
+        "source": "iProfesional",
+        "time": "18/12 17:30",
+        "iso_date": "2026-12-18T20:30:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
       {
         "title": "Comenzó a funcionar la primera central de baterías para evitar cortes de luz en el AMBA",
         "summary": "La planta de 90 MW en Dock Sud, de YPF Luz, refuerza la red eléctrica del AMBA antes del verano y marca el debut del almacenamiento a gran escala",
