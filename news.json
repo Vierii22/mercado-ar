@@ -1,10 +1,33 @@
 {
-  "updated_at": "2026-12-18T20:59:37.901574",
-  "updated_str": "18/12/2026 20:59",
+  "updated_at": "2026-12-18T21:15:24.488105",
+  "updated_str": "18/12/2026 21:15",
   "cutoff_hours": 48,
-  "total_news": 251,
+  "total_news": 247,
   "news": {
     "GENERAL": [
+      {
+        "title": "Wall Street supera la decepción de Micron y prolonga ganancias en un ‘triple witching’ récord",
+        "summary": "El optimismo por la inteligencia artificial impulsó a las acciones estadounidenses en una jornada marcada por el mayor vencimiento de opciones de la historia y las expectativas de un rally de Santa Claus.",
+        "link": "https://www.bloomberglinea.com/mercados/sp-500-cae-tras-previsiones-de-micron-mientras-wall-street-enfrenta-un-triple-witching-record/",
+        "source": "Bloomberg Línea AR",
+        "time": "18/12 18:01",
+        "iso_date": "2026-12-18T21:01:11+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y IFC dieron detalles del crédito inédito a Pampa Energía",
+        "summary": "Se trata de un financiamiento por unos USD 1.585 millones en dos tramos del que también participan bancos privados. RIGI, exportación de fertilizantes y un desembolso total de USD 2.700 millones",
+        "link": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
+        "source": "Infobae Economía",
+        "time": "18/12 18:00",
+        "iso_date": "2026-12-18T21:00:58+00:00",
+        "tickers": [
+          "PAMP",
+          "YPFD"
+        ],
+        "is_general": false
+      },
       {
         "title": "Milei anunció una cadena nacional y confirmó cuándo será la entrevista con Pedro Rosemblat",
         "summary": "El Presidente cerró una buena semana desde lo político y difundió su agenda para los próximos días, aunque no anunció el motivo de la cadena",
@@ -136,19 +159,6 @@
           "AL30"
         ],
         "is_general": true
-      },
-      {
-        "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y CFI dieron detalles del crédito inédito a Pampa Energía",
-        "summary": "Se trata de un financiamiento por unos USD 1.585 millones en dos tramos del que también participan bancos privados. RIGI, exportación de fertilizantes y un desembolso total de USD 2.700 millones",
-        "link": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
-        "source": "Infobae Economía",
-        "time": "18/12 15:10",
-        "iso_date": "2026-12-18T18:10:19+00:00",
-        "tickers": [
-          "PAMP",
-          "YPFD"
-        ],
-        "is_general": false
       },
       {
         "title": "Daniel Hadad habló de las elecciones de 2027: el “tren fantasma” que favorece a Milei y el candidato que le gustaría ver",
@@ -283,16 +293,6 @@
         "is_general": true
       },
       {
-        "title": "S&P 500 cae tras previsiones de Micron, mientras Wall Street enfrenta un ‘triple witching’ récord",
-        "summary": "Las previsiones de Micron reavivan las dudas sobre la rentabilidad de las inversiones en inteligencia artificial, mientras Wall Street enfrenta un vencimiento récord de opciones por US$7,6 billones.",
-        "link": "https://www.bloomberglinea.com/mercados/sp-500-cae-tras-previsiones-de-micron-mientras-wall-street-enfrenta-un-triple-witching-record/",
-        "source": "Bloomberg Línea AR",
-        "time": "18/12 11:42",
-        "iso_date": "2026-12-18T14:42:19+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
         "title": "¿A cuánto podría llegar el dólar en Uruguay en 2027? Las proyecciones de los analistas",
         "summary": "Los analistas consultados por el Banco Central del Uruguay elevaron sus previsiones para el tipo de cambio en 2026, 2027 y 2028.",
         "link": "https://www.bloomberglinea.com/latinoamerica/uruguay/a-cuanto-podria-llegar-el-dolar-en-uruguay-en-2027-las-proyecciones-de-los-analistas/",
@@ -335,6 +335,19 @@
     ],
     "YPFD": [
       {
+        "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y IFC dieron detalles del crédito inédito a Pampa Energía",
+        "summary": "Se trata de un financiamiento por unos USD 1.585 millones en dos tramos del que también participan bancos privados. RIGI, exportación de fertilizantes y un desembolso total de USD 2.700 millones",
+        "link": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
+        "source": "Infobae Economía",
+        "time": "18/12 18:00",
+        "iso_date": "2026-12-18T21:00:58+00:00",
+        "tickers": [
+          "PAMP",
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
         "title": "Investigan tres paquetes sospechosos en Correo Argentino, tras el explosivo hallado en YPF",
         "summary": "El hallazgo de envíos dudosos activó un dispositivo especial en plena investigación tras el incidente con un artefacto en una petrolera",
         "link": "https://www.iprofesional.com/actualidad/472688-correo-argentino-paquetes-sospechosos-generaron-preocupacion-explosivo-ypf",
@@ -354,19 +367,6 @@
         "time": "18/12 16:00",
         "iso_date": "2026-12-18T19:00:00+00:00",
         "tickers": [
-          "YPFD"
-        ],
-        "is_general": false
-      },
-      {
-        "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y CFI dieron detalles del crédito inédito a Pampa Energía",
-        "summary": "Se trata de un financiamiento por unos USD 1.585 millones en dos tramos del que también participan bancos privados. RIGI, exportación de fertilizantes y un desembolso total de USD 2.700 millones",
-        "link": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
-        "source": "Infobae Economía",
-        "time": "18/12 15:10",
-        "iso_date": "2026-12-18T18:10:19+00:00",
-        "tickers": [
-          "PAMP",
           "YPFD"
         ],
         "is_general": false
@@ -535,12 +535,12 @@
     ],
     "PAMP": [
       {
-        "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y CFI dieron detalles del crédito inédito a Pampa Energía",
+        "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y IFC dieron detalles del crédito inédito a Pampa Energía",
         "summary": "Se trata de un financiamiento por unos USD 1.585 millones en dos tramos del que también participan bancos privados. RIGI, exportación de fertilizantes y un desembolso total de USD 2.700 millones",
         "link": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
         "source": "Infobae Economía",
-        "time": "18/12 15:10",
-        "iso_date": "2026-12-18T18:10:19+00:00",
+        "time": "18/12 18:00",
+        "iso_date": "2026-12-18T21:00:58+00:00",
         "tickers": [
           "PAMP",
           "YPFD"
