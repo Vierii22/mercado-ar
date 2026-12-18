@@ -1,10 +1,34 @@
 {
-  "updated_at": "2026-12-18T18:40:20.665110",
-  "updated_str": "18/12/2026 18:40",
+  "updated_at": "2026-12-18T19:06:57.444134",
+  "updated_str": "18/12/2026 19:06",
   "cutoff_hours": 48,
   "total_news": 253,
   "news": {
     "GENERAL": [
+      {
+        "title": "Comenzó a funcionar la primera central de baterías para evitar cortes de luz en el AMBA",
+        "summary": "La planta de 90 MW en Dock Sud, de YPF Luz, refuerza la red eléctrica del AMBA antes del verano y marca el debut del almacenamiento a gran escala",
+        "link": "https://www.iprofesional.com/energia/472677-como-es-la-central-de-baterias-para-evitar-cortes-de-luz-en-el-amba",
+        "source": "iProfesional",
+        "time": "18/12 16:00",
+        "iso_date": "2026-12-18T19:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
+      {
+        "title": "El riesgo país, en baja: cómo se calcula y cuál es el impacto en la economía argentina",
+        "summary": "El riesgo país es un indicador que mide la probabilidad de que una nación cumpla o no sus compromisos financieros. Es el termómetro de la economía",
+        "link": "https://www.iprofesional.com/economia/472679-el-riesgo-pais-en-baja-como-se-calcula-y-cual-es-el-impacto-en-la-economia-argentina",
+        "source": "iProfesional",
+        "time": "18/12 15:43",
+        "iso_date": "2026-12-18T18:43:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
       {
         "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
         "summary": "En la última reunión de política monetaria del 2026, la Junta del Banco de la República decidió realizar un nuevo incremento en los tipos de intervención. Fue una decisión dividida, un sector de la Junta pidió mantenerlas estables.",
@@ -32,6 +56,18 @@
         "source": "iProfesional",
         "time": "18/12 15:15",
         "iso_date": "2026-12-18T18:15:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Javier Milei festejó en las redes sociales la nueva caída del riesgo país",
+        "summary": "El Presidente celebró el retroceso del indicador económico. Durante el G20, había advertido que \"el riesgo país se tiene que destruir en Argentina\"",
+        "link": "https://www.iprofesional.com/finanzas/472675-javier-milei-festejo-en-las-redes-sociales-la-nueva-caida-del-riesgo-pais",
+        "source": "iProfesional",
+        "time": "18/12 15:13",
+        "iso_date": "2026-12-18T18:13:00+00:00",
         "tickers": [
           "AL30"
         ],
@@ -280,8 +316,8 @@
         "time": "18/12 09:09",
         "iso_date": "2026-12-18T12:09:52+00:00",
         "tickers": [
-          "YPFD",
-          "TECO2"
+          "TECO2",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -294,39 +330,21 @@
         "iso_date": "2026-12-18T11:57:01+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "Kicillof logró el Presupuesto 2027 y la Ley Impositiva, pero la Legislatura no aprobó nueva deuda",
-        "summary": "Varios temas centrales para la administración de PBA pasarán a tratarse el martes 22.",
-        "link": "https://www.cronista.com/economia-politica/kicillof-logro-el-presupuesto-2027-y-la-ley-impositiva-pero-la-legislatura-no-aprobo-nueva-deuda/",
-        "source": "El Cronista",
-        "time": "18/12 08:52",
-        "iso_date": "2026-12-18T11:52:40+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Balance de tres años \"libertarios\"",
-        "summary": "El director de Libertad y Progreso atribuyó la desaceleración de los precios a la reducción del gasto nacional y a la eliminación de los déficits fiscal y cuasifiscal del Banco Central en tres años",
-        "link": "https://www.infobae.com/opinion/2026/12/18/balance-de-tres-anos-libertarios/",
-        "source": "Infobae Economía",
-        "time": "18/12 08:52",
-        "iso_date": "2026-12-18T11:52:17+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El Banco de Japón subió la tasa a su nivel más alto en 31 años y se fortalece el yen",
-        "summary": "La moneda japonesa rebotó frente al dólar tras la medida, aunque persiste la presión por el diferencial de tasas. El banco central reafirmó su estrategia restrictiva para combatir la inflación, alineándose con las políticas de otros bancos centrales.",
-        "link": "https://www.ambito.com/economia/el-banco-japon-subio-la-tasa-su-nivel-mas-alto-31-anos-y-se-fortalece-el-yen-n6357273",
-        "source": "Ámbito",
-        "time": "18/12 08:47",
-        "iso_date": "2026-12-18T11:47:00+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
+      {
+        "title": "Comenzó a funcionar la primera central de baterías para evitar cortes de luz en el AMBA",
+        "summary": "La planta de 90 MW en Dock Sud, de YPF Luz, refuerza la red eléctrica del AMBA antes del verano y marca el debut del almacenamiento a gran escala",
+        "link": "https://www.iprofesional.com/energia/472677-como-es-la-central-de-baterias-para-evitar-cortes-de-luz-en-el-amba",
+        "source": "iProfesional",
+        "time": "18/12 16:00",
+        "iso_date": "2026-12-18T19:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
+      },
       {
         "title": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y CFI dieron detalles del crédito inédito a Pampa Energía",
         "summary": "Se trata de un financiamiento por unos USD 1.585 millones en dos tramos del que también participan bancos privados. RIGI, exportación de fertilizantes y un desembolso total de USD 2.700 millones",
@@ -396,8 +414,8 @@
         "time": "18/12 09:09",
         "iso_date": "2026-12-18T12:09:52+00:00",
         "tickers": [
-          "YPFD",
-          "TECO2"
+          "TECO2",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -409,8 +427,8 @@
         "time": "18/12 08:26",
         "iso_date": "2026-12-18T11:26:00+00:00",
         "tickers": [
-          "YPFD",
-          "TECO2"
+          "TECO2",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -509,8 +527,8 @@
         "time": "17/12 05:00",
         "iso_date": "2026-12-17T08:00:00+00:00",
         "tickers": [
-          "GGAL",
-          "BMA"
+          "BMA",
+          "GGAL"
         ],
         "is_general": true
       }
@@ -564,8 +582,8 @@
         "time": "17/12 05:00",
         "iso_date": "2026-12-17T08:00:00+00:00",
         "tickers": [
-          "GGAL",
-          "BMA"
+          "BMA",
+          "GGAL"
         ],
         "is_general": true
       }
@@ -581,8 +599,8 @@
         "time": "18/12 09:09",
         "iso_date": "2026-12-18T12:09:52+00:00",
         "tickers": [
-          "YPFD",
-          "TECO2"
+          "TECO2",
+          "YPFD"
         ],
         "is_general": false
       },
@@ -594,8 +612,8 @@
         "time": "18/12 08:26",
         "iso_date": "2026-12-18T11:26:00+00:00",
         "tickers": [
-          "YPFD",
-          "TECO2"
+          "TECO2",
+          "YPFD"
         ],
         "is_general": false
       }
@@ -616,12 +634,36 @@
     ],
     "AL30": [
       {
+        "title": "El riesgo país, en baja: cómo se calcula y cuál es el impacto en la economía argentina",
+        "summary": "El riesgo país es un indicador que mide la probabilidad de que una nación cumpla o no sus compromisos financieros. Es el termómetro de la economía",
+        "link": "https://www.iprofesional.com/economia/472679-el-riesgo-pais-en-baja-como-se-calcula-y-cual-es-el-impacto-en-la-economia-argentina",
+        "source": "iProfesional",
+        "time": "18/12 15:43",
+        "iso_date": "2026-12-18T18:43:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
         "title": "El riesgo país perfora los 800 puntos, tras racha de buenas noticias para el Gobierno",
         "summary": "El indicador que mide JP Morgan toca su valor más bajo desde comienzos de noviembre. Las acciones argentinas suben en Wall Street",
         "link": "https://www.iprofesional.com/finanzas/472652-como-cotizan-hoy-18-de-diciembre-el-merval-adrs-bonos-y-riesgo-pais",
         "source": "iProfesional",
         "time": "18/12 15:15",
         "iso_date": "2026-12-18T18:15:00+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Javier Milei festejó en las redes sociales la nueva caída del riesgo país",
+        "summary": "El Presidente celebró el retroceso del indicador económico. Durante el G20, había advertido que \"el riesgo país se tiene que destruir en Argentina\"",
+        "link": "https://www.iprofesional.com/finanzas/472675-javier-milei-festejo-en-las-redes-sociales-la-nueva-caida-del-riesgo-pais",
+        "source": "iProfesional",
+        "time": "18/12 15:13",
+        "iso_date": "2026-12-18T18:13:00+00:00",
         "tickers": [
           "AL30"
         ],
