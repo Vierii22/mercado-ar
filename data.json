@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-21T19:45:10.268416",
-  "updated_str": "21/12/2026 19:45",
+  "updated_at": "2026-12-21T20:29:19.491474",
+  "updated_str": "21/12/2026 20:29",
   "summary": {
-    "change": 1.36,
+    "change": 2.18,
     "leader": "YPFD",
-    "leader_change": 2.92,
-    "worst": "TXAR",
-    "worst_change": 0.36,
-    "hot_count": 6,
+    "leader_change": 3.71,
+    "worst": "ALUA",
+    "worst_change": 1.21,
+    "hot_count": 7,
     "cold_count": 0
   },
   "stocks": [
     {
       "ticker": "YPFD",
       "name": "YPF",
-      "price": 6515.0,
-      "change": 2.92,
-      "volume": 1794508,
-      "volume_ratio": 0.78,
+      "price": 6565.0,
+      "change": 3.71,
+      "volume": 2132431,
+      "volume_ratio": 0.93,
       "hot": true,
       "cold": false,
       "trend": [
@@ -30,23 +30,23 @@
         5910.0,
         6310.0,
         6330.0,
-        6515.0
+        6565.0
       ],
       "trend_dir": "neutral",
       "trend_streak": 0,
-      "ma5": 6213.0,
-      "ma20": 5938.75,
+      "ma5": 6223.0,
+      "ma20": 5941.25,
       "ma_cross": 1,
-      "score": 75,
+      "score": 81,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "GGAL",
       "name": "Galicia",
-      "price": 5630.0,
-      "change": 0.72,
-      "volume": 2981349,
-      "volume_ratio": 0.9,
+      "price": 5690.0,
+      "change": 1.79,
+      "volume": 3397476,
+      "volume_ratio": 1.03,
       "hot": true,
       "cold": false,
       "trend": [
@@ -59,23 +59,23 @@
         5185.0,
         5385.0,
         5590.0,
-        5630.0
+        5690.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 5409.0,
-      "ma20": 4956.38,
+      "ma5": 5421.0,
+      "ma20": 4959.38,
       "ma_cross": 1,
-      "score": 70,
+      "score": 78,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "PAMP",
       "name": "Pampa Energía",
-      "price": 5055.0,
-      "change": 2.9,
-      "volume": 906865,
-      "volume_ratio": 0.75,
+      "price": 5080.0,
+      "change": 3.41,
+      "volume": 1167005,
+      "volume_ratio": 0.97,
       "hot": true,
       "cold": false,
       "trend": [
@@ -88,23 +88,23 @@
         4610.0,
         4812.5,
         4912.5,
-        5055.0
+        5080.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 4816.5,
-      "ma20": 4529.0,
+      "ma5": 4821.5,
+      "ma20": 4530.25,
       "ma_cross": 1,
-      "score": 85,
+      "score": 89,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "BMA",
       "name": "Banco Macro",
-      "price": 10690.0,
-      "change": 0.38,
-      "volume": 233378,
-      "volume_ratio": 0.34,
+      "price": 10790.0,
+      "change": 1.31,
+      "volume": 242215,
+      "volume_ratio": 0.35,
       "hot": true,
       "cold": false,
       "trend": [
@@ -117,24 +117,24 @@
         10130.0,
         10240.0,
         10650.0,
-        10690.0
+        10790.0
       ],
       "trend_dir": "up",
       "trend_streak": 5,
-      "ma5": 10340.0,
-      "ma20": 9498.0,
+      "ma5": 10360.0,
+      "ma20": 9503.0,
       "ma_cross": 1,
-      "score": 68,
-      "signal": "suba"
+      "score": 74,
+      "signal": "fuerte_suba"
     },
     {
       "ticker": "TXAR",
       "name": "Ternium AR",
-      "price": 693.5,
-      "change": 0.36,
-      "volume": 1609694,
-      "volume_ratio": 0.95,
-      "hot": false,
+      "price": 703.0,
+      "change": 1.74,
+      "volume": 1922430,
+      "volume_ratio": 1.14,
+      "hot": true,
       "cold": false,
       "trend": [
         696.0,
@@ -146,23 +146,23 @@
         676.0,
         687.5,
         691.0,
-        693.5
+        703.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 693.7,
-      "ma20": 699.08,
+      "ma5": 695.6,
+      "ma20": 699.55,
       "ma_cross": -1,
-      "score": 58,
+      "score": 67,
       "signal": "suba"
     },
     {
       "ticker": "ALUA",
       "name": "Aluar",
-      "price": 915.0,
-      "change": 0.77,
-      "volume": 360501,
-      "volume_ratio": 0.51,
+      "price": 919.0,
+      "change": 1.21,
+      "volume": 392729,
+      "volume_ratio": 0.56,
       "hot": false,
       "cold": false,
       "trend": [
@@ -175,14 +175,14 @@
         960.5,
         934.5,
         908.0,
-        915.0
+        919.0
       ],
       "trend_dir": "neutral",
       "trend_streak": 0,
-      "ma5": 929.3,
-      "ma20": 869.58,
+      "ma5": 930.1,
+      "ma20": 869.77,
       "ma_cross": 1,
-      "score": 60,
+      "score": 63,
       "signal": "suba"
     },
     {
@@ -190,8 +190,8 @@
       "name": "Telecom AR",
       "price": 4000.0,
       "change": 1.59,
-      "volume": 221262,
-      "volume_ratio": 1.67,
+      "volume": 352272,
+      "volume_ratio": 2.65,
       "hot": true,
       "cold": false,
       "trend": [
@@ -211,16 +211,16 @@
       "ma5": 3904.24,
       "ma20": 3709.83,
       "ma_cross": 1,
-      "score": 80,
+      "score": 86,
       "signal": "fuerte_suba"
     },
     {
       "ticker": "CEPU",
       "name": "Central Puerto",
-      "price": 2073.0,
-      "change": 1.27,
-      "volume": 449077,
-      "volume_ratio": 0.49,
+      "price": 2102.0,
+      "change": 2.69,
+      "volume": 522361,
+      "volume_ratio": 0.57,
       "hot": true,
       "cold": false,
       "trend": [
@@ -233,14 +233,14 @@
         1991.0,
         2020.0,
         2047.0,
-        2073.0
+        2102.0
       ],
       "trend_dir": "up",
       "trend_streak": 4,
-      "ma5": 2034.0,
-      "ma20": 1906.35,
+      "ma5": 2039.8,
+      "ma20": 1907.8,
       "ma_cross": 1,
-      "score": 74,
+      "score": 84,
       "signal": "fuerte_suba"
     }
   ]
