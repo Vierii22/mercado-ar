@@ -1,10 +1,42 @@
 {
-  "updated_at": "2026-12-22T21:08:01.033279",
-  "updated_str": "22/12/2026 21:08",
+  "updated_at": "2026-12-22T21:38:24.753323",
+  "updated_str": "22/12/2026 21:38",
   "cutoff_hours": 48,
-  "total_news": 243,
+  "total_news": 242,
   "news": {
     "GENERAL": [
+      {
+        "title": "Nvidia se desplomó otro 5% y el sector tecnológico volvió a arrastrar a la baja a Wall Street",
+        "summary": "El endurecimiento de los controles de exportación de Estados Unidos hacia China impactó en la cotización de la compañía, que perdió casi la mitad de su valor en menos de dos meses",
+        "link": "https://www.infobae.com/economia/2026/12/22/nvidia-se-desploma-otro-5-y-el-sector-tecnologico-vuelve-a-arrastrar-a-la-baja-a-wall-street/",
+        "source": "Infobae Economía",
+        "time": "22/12 18:24",
+        "iso_date": "2026-12-22T21:24:15+00:00",
+        "tickers": [],
+        "is_general": true
+      },
+      {
+        "title": "La Bolsa argentina subió por cuarta rueda seguida pese a la tendencia negativa del exterior",
+        "summary": "El MSCI Merval ganó 0,6% y alcanzó un máximo en dos meses. Los bonos negociaron dispares y el riesgo país subió a 793 puntos básicos",
+        "link": "https://www.infobae.com/economia/2026/12/22/la-bolsa-argentina-sube-por-cuarta-rueda-seguida-pese-a-la-tendencia-negativa-del-exterior/",
+        "source": "Infobae Economía",
+        "time": "22/12 18:16",
+        "iso_date": "2026-12-22T21:16:52+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "S&P 500 cae tras rebaja crediticia de Nvidia y controles a los envíos de chips de IA a China",
+        "summary": "Las pérdidas de los fabricantes de semiconductores y el repunte del petróleo enfriaron las expectativas de un rally de Navidad en Wall Street, a la espera de los datos de inflación de EE.UU.",
+        "link": "https://www.bloomberglinea.com/mercados/sp-500-cae-arrastrado-por-nvidia-ante-nuevos-controles-a-las-exportaciones-de-chips-a-china/",
+        "source": "Bloomberg Línea AR",
+        "time": "22/12 18:04",
+        "iso_date": "2026-12-22T21:04:24+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Milei ya grabó la cadena nacional: brindis con ministros y visita con Karina al Congreso",
         "summary": "El Presidente reúne esta tarde a sus ministros en Casa Rosada para el mensaje de las 20.30, con un repaso del año y las metas para 2027. Anoche agasajó a sus legisladores en Olivos y les marcó la reelección como único objetivo. Luego, irá al Palacio Legislativo.",
@@ -117,18 +149,6 @@
         "time": "22/12 15:52",
         "iso_date": "2026-12-22T18:52:31+00:00",
         "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "La Bolsa argentina sube por cuarta rueda seguida pese a la tendencia negativa del exterior",
-        "summary": "El MSCI Merval gana 1% y alcanza un máximo en dos meses. Los bonos negocian dispares y el riesgo país sube a 788 puntos básicos",
-        "link": "https://www.infobae.com/economia/2026/12/22/la-bolsa-argentina-sube-por-cuarta-rueda-seguida-pese-a-la-tendencia-negativa-del-exterior/",
-        "source": "Infobae Economía",
-        "time": "22/12 15:46",
-        "iso_date": "2026-12-22T18:46:25+00:00",
-        "tickers": [
-          "AL30"
-        ],
         "is_general": true
       },
       {
@@ -294,26 +314,6 @@
         "iso_date": "2026-12-22T15:58:56+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley que endurece la venta de tecnología de IA a China",
-        "summary": "Las acciones de fabricantes de semiconductores y de equipos para producirlos retrocedieron de forma generalizada, en un mercado que ya dudaba de la rentabilidad de la inteligencia artificial",
-        "link": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/",
-        "source": "Infobae Economía",
-        "time": "22/12 12:34",
-        "iso_date": "2026-12-22T15:34:55+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "La confianza del consumidor repuntó, pero un dato enciende las alarmas para Milei en el año electoral",
-        "summary": "Así lo reveló este martes el último Índice de Confianza del Consumidor (ICC) de la Universidad Torcuato Di Tella (UTDT).",
-        "link": "https://www.cronista.com/economia-politica/la-confianza-del-consumidor-repunto-pero-un-dato-enciende-las-alarmas-para-milei-en-el-ano-electoral/",
-        "source": "El Cronista",
-        "time": "22/12 12:14",
-        "iso_date": "2026-12-22T15:14:14+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -449,12 +449,12 @@
     "CEPU": [],
     "AL30": [
       {
-        "title": "La Bolsa argentina sube por cuarta rueda seguida pese a la tendencia negativa del exterior",
-        "summary": "El MSCI Merval gana 1% y alcanza un máximo en dos meses. Los bonos negocian dispares y el riesgo país sube a 788 puntos básicos",
+        "title": "La Bolsa argentina subió por cuarta rueda seguida pese a la tendencia negativa del exterior",
+        "summary": "El MSCI Merval ganó 0,6% y alcanzó un máximo en dos meses. Los bonos negociaron dispares y el riesgo país subió a 793 puntos básicos",
         "link": "https://www.infobae.com/economia/2026/12/22/la-bolsa-argentina-sube-por-cuarta-rueda-seguida-pese-a-la-tendencia-negativa-del-exterior/",
         "source": "Infobae Economía",
-        "time": "22/12 15:46",
-        "iso_date": "2026-12-22T18:46:25+00:00",
+        "time": "22/12 18:16",
+        "iso_date": "2026-12-22T21:16:52+00:00",
         "tickers": [
           "AL30"
         ],
