@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-24T20:22:47.263750",
-  "updated_str": "24/12/2026 20:22",
+  "updated_at": "2026-12-24T20:45:23.241105",
+  "updated_str": "24/12/2026 20:45",
   "cutoff_hours": 48,
   "total_news": 197,
   "news": {
     "GENERAL": [
+      {
+        "title": "La Bolsa porteña subió en una rueda reducida y las reservas rozaron los USD 53.000 millones por primera vez desde 2019",
+        "summary": "El MSCI Merval ganó 0,4%, detrás de las ganancias de hasta 0,9% en los indicadores de Wall Street. El riesgo país quedó en los 791 puntos. Los activos del BCRA crecieron más de USD 300 millones con nuevos desembolsos de organismos",
+        "link": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/",
+        "source": "Infobae Economía",
+        "time": "24/12 17:35",
+        "iso_date": "2026-12-24T20:35:03+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
+      {
+        "title": "Los depósitos privados en dólares superaron los USD 45.000 millones y marcaron un nuevo récord desde la convertibilidad",
+        "summary": "Solo en el último mes, estas colocaciones en efectivo crecieron en USD 2.236 millones, reflejo de la búsqueda de cobertura a pesar de la estabilización del tipo de cambio",
+        "link": "https://www.infobae.com/economia/2026/12/24/los-depositos-privados-en-dolares-superaron-los-usd-45000-millones-y-marcaron-un-nuevo-record-desde-la-convertibilidad/",
+        "source": "Infobae Economía",
+        "time": "24/12 17:34",
+        "iso_date": "2026-12-24T20:34:14+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Crecieron los depósitos privados en dólares y superaron los u$s45.000 millones",
         "summary": "Los aguinaldos, mayor cobertura cambiaria y un efecto típico de fin de año impulsaron los depósitos en dólares en los últimos días",
@@ -292,28 +314,6 @@
           "AL30"
         ],
         "is_general": true
-      },
-      {
-        "title": "Recompra de bonos soberanos argentinos apuntaría a títulos largos, dice Milei a Rosemblat",
-        "summary": "En una entrevista con Pedro Rosemblat, el presidente dio detalles sobre qué papeles buscaría recomprar el Gobierno.",
-        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/recompra-de-bonos-soberanos-argentinos-apuntaria-a-titulos-largos-dice-milei-a-rosemblat/",
-        "source": "Bloomberg Línea AR",
-        "time": "23/12 18:49",
-        "iso_date": "2026-12-23T21:49:52+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "El riesgo país volvió a acercarse a los 800 puntos y las acciones argentinas cortaron la racha alcista",
-        "summary": "El índice MSCI Merval cedió 0,9% e interrumpió una serie de cuatro alzas seguidas. Los bonos cerraron mixtos y el riesgo país subió a 792 puntos. El dólar siguió a $1.655 en el Banco Nación y el BCRA compró USD 21 millones en el mercado",
-        "link": "https://www.infobae.com/economia/2026/12/23/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-cortaron-la-racha-alcista/",
-        "source": "Infobae Economía",
-        "time": "23/12 18:49",
-        "iso_date": "2026-12-23T21:49:47+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -400,8 +400,8 @@
         "time": "23/12 14:02",
         "iso_date": "2026-12-23T17:02:00+00:00",
         "tickers": [
-          "PAMP",
-          "TECO2"
+          "TECO2",
+          "PAMP"
         ],
         "is_general": false
       }
@@ -430,8 +430,8 @@
         "time": "23/12 14:02",
         "iso_date": "2026-12-23T17:02:00+00:00",
         "tickers": [
-          "PAMP",
-          "TECO2"
+          "TECO2",
+          "PAMP"
         ],
         "is_general": false
       },
@@ -450,6 +450,18 @@
     ],
     "CEPU": [],
     "AL30": [
+      {
+        "title": "La Bolsa porteña subió en una rueda reducida y las reservas rozaron los USD 53.000 millones por primera vez desde 2019",
+        "summary": "El MSCI Merval ganó 0,4%, detrás de las ganancias de hasta 0,9% en los indicadores de Wall Street. El riesgo país quedó en los 791 puntos. Los activos del BCRA crecieron más de USD 300 millones con nuevos desembolsos de organismos",
+        "link": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/",
+        "source": "Infobae Economía",
+        "time": "24/12 17:35",
+        "iso_date": "2026-12-24T20:35:03+00:00",
+        "tickers": [
+          "AL30"
+        ],
+        "is_general": true
+      },
       {
         "title": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street",
         "summary": "Con horario reducido hasta las 15, el índice MSCI Merval avanzó 0,4%, mientras que los principales indicadores de Nueva York subieron hasta 0,9%. El riesgo país se mantuvo en los 791 puntos básicos",
