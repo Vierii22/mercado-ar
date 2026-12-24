@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-24T20:04:21.242166",
-  "updated_str": "24/12/2026 20:04",
+  "updated_at": "2026-12-24T20:22:47.263750",
+  "updated_str": "24/12/2026 20:22",
   "cutoff_hours": 48,
-  "total_news": 196,
+  "total_news": 197,
   "news": {
     "GENERAL": [
+      {
+        "title": "Crecieron los depósitos privados en dólares y superaron los u$s45.000 millones",
+        "summary": "Los aguinaldos, mayor cobertura cambiaria y un efecto típico de fin de año impulsaron los depósitos en dólares en los últimos días",
+        "link": "https://www.iprofesional.com/finanzas/473317-crecieron-los-depositos-privados-en-dolares-y-superaron-los-45000-millones-dolares",
+        "source": "iProfesional",
+        "time": "24/12 17:02",
+        "iso_date": "2026-12-24T20:02:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes",
         "summary": "Las tasas de interés presentan diferencias importantes entre las entidades financieras. Comparar las ofertas puede ayudar a conseguir una mayor ganancia con los ahorros.",
@@ -14,6 +24,18 @@
         "iso_date": "2026-12-24T20:00:00+00:00",
         "tickers": [],
         "is_general": true
+      },
+      {
+        "title": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
+        "summary": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro salto para el sector energético.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+        "source": "Bloomberg Línea AR",
+        "time": "24/12 17:00",
+        "iso_date": "2026-12-24T20:00:00+00:00",
+        "tickers": [
+          "YPFD"
+        ],
+        "is_general": false
       },
       {
         "title": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street",
@@ -292,38 +314,16 @@
           "AL30"
         ],
         "is_general": true
-      },
-      {
-        "title": "El consumo cayó 0,3% en noviembre y se contrajo casi 2% en doce meses, según la entidad que agrupa a los comerciantes",
-        "summary": "La desaceleración de la inflación dio aire a los ingresos, pero el retroceso de las líneas de crédito más usadas por las familias todavía limita la recuperación. Qué se espera para 2027",
-        "link": "https://www.infobae.com/economia/2026/12/23/el-consumo-cayo-03-en-noviembre-y-se-contrajo-casi-2-en-doce-meses-segun-la-entidad-que-agrupa-a-los-comerciantes/",
-        "source": "Infobae Economía",
-        "time": "23/12 18:40",
-        "iso_date": "2026-12-23T21:40:12+00:00",
-        "tickers": [],
-        "is_general": true
-      },
-      {
-        "title": "Cayeron las acciones argentinas, en el tramo final de un diciembre ganador",
-        "summary": "El MSCI Merval cedió 0,9% e interrumpió una serie de cuatro alzas seguidas. En lo que va del mes anota una suba de 11%. Los bonos ofrecieron precios mixtos, con un riesgo país en los 792 puntos básicos",
-        "link": "https://www.infobae.com/economia/2026/12/23/las-acciones-y-los-bonos-argentinos-operan-estables-en-el-tramo-final-de-un-diciembre-ganador/",
-        "source": "Infobae Economía",
-        "time": "23/12 18:18",
-        "iso_date": "2026-12-23T21:18:36+00:00",
-        "tickers": [
-          "AL30"
-        ],
-        "is_general": true
       }
     ],
     "YPFD": [
       {
-        "title": "Identificaron al sospechoso de dejar paquetes con explosivos en YPF y pidieron su captura",
-        "summary": "Tras descubrir la identidad del sospechoso, la Justicia lanzó una alerta global y hallaron una base clandestina donde arrestaron a un colaborador",
-        "link": "https://www.iprofesional.com/politica/473211-identificaron-al-sospechoso-de-dejar-paquetes-con-explosivos-en-ypf-y-pidieron-su-captura",
-        "source": "iProfesional",
-        "time": "23/12 15:40",
-        "iso_date": "2026-12-23T18:40:00+00:00",
+        "title": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
+        "summary": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro salto para el sector energético.",
+        "link": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+        "source": "Bloomberg Línea AR",
+        "time": "24/12 17:00",
+        "iso_date": "2026-12-24T20:00:00+00:00",
         "tickers": [
           "YPFD"
         ],
@@ -400,8 +400,8 @@
         "time": "23/12 14:02",
         "iso_date": "2026-12-23T17:02:00+00:00",
         "tickers": [
-          "TECO2",
-          "PAMP"
+          "PAMP",
+          "TECO2"
         ],
         "is_general": false
       }
@@ -430,8 +430,8 @@
         "time": "23/12 14:02",
         "iso_date": "2026-12-23T17:02:00+00:00",
         "tickers": [
-          "TECO2",
-          "PAMP"
+          "PAMP",
+          "TECO2"
         ],
         "is_general": false
       },
