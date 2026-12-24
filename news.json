@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-24T19:49:13.792999",
-  "updated_str": "24/12/2026 19:49",
+  "updated_at": "2026-12-24T20:04:21.242166",
+  "updated_str": "24/12/2026 20:04",
   "cutoff_hours": 48,
-  "total_news": 199,
+  "total_news": 196,
   "news": {
     "GENERAL": [
+      {
+        "title": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes",
+        "summary": "Las tasas de interés presentan diferencias importantes entre las entidades financieras. Comparar las ofertas puede ayudar a conseguir una mayor ganancia con los ahorros.",
+        "link": "https://www.ambito.com/economia/plazo-fijo-diciembre-que-banco-paga-2415-tna-y-como-quedan-los-grandes-n6359171",
+        "source": "Ámbito",
+        "time": "24/12 17:00",
+        "iso_date": "2026-12-24T20:00:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street",
         "summary": "Con horario reducido hasta las 15, el índice MSCI Merval avanzó 0,4%, mientras que los principales indicadores de Nueva York subieron hasta 0,9%. El riesgo país se mantuvo en los 791 puntos básicos",
@@ -304,16 +314,6 @@
           "AL30"
         ],
         "is_general": true
-      },
-      {
-        "title": "Wall Street sube y recupera terreno antes de Navidad con el impulso de las tecnológicas",
-        "summary": "La recuperación de las acciones tecnológicas y el repunte del consumo estadounidense impulsaron a Wall Street, pese a las expectativas de nuevas alzas de tasas de la Fed en 2027.",
-        "link": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
-        "source": "Bloomberg Línea AR",
-        "time": "23/12 18:02",
-        "iso_date": "2026-12-23T21:02:50+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -400,8 +400,8 @@
         "time": "23/12 14:02",
         "iso_date": "2026-12-23T17:02:00+00:00",
         "tickers": [
-          "PAMP",
-          "TECO2"
+          "TECO2",
+          "PAMP"
         ],
         "is_general": false
       }
@@ -430,8 +430,8 @@
         "time": "23/12 14:02",
         "iso_date": "2026-12-23T17:02:00+00:00",
         "tickers": [
-          "PAMP",
-          "TECO2"
+          "TECO2",
+          "PAMP"
         ],
         "is_general": false
       },
