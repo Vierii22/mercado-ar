@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-31T00:50:04.341841",
-  "updated_str": "31/12/2026 00:50",
+  "updated_at": "2026-12-31T02:04:17.216425",
+  "updated_str": "31/12/2026 02:04",
   "cutoff_hours": 48,
   "total_news": 230,
   "news": {
     "GENERAL": [
+      {
+        "title": "La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación",
+        "summary": "Las últimas minutas de la Reserva Federal revelaron una creciente preocupación por los ciberataques y su potencial impacto sobre el crecimiento, el empleo y el funcionamiento del sistema financiero.",
+        "link": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
+        "source": "Ámbito",
+        "time": "30/12 22:13",
+        "iso_date": "2026-12-31T01:13:00+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Cuba y la fallida apertura económica inspirada en el \"modelo vietnamita\": qué papel jugaron las sanciones de EEUU",
         "summary": "Cuba impulsó a mediados de año un paquete de 176 reformas en un gesto de acercamiento a los mercados. La apuesta buscó dinamizar la actividad económica sin ceder el control político, en un contexto de crisis energética, caída del PBI y creciente presión de Estados Unidos.",
@@ -53,8 +63,8 @@
         "time": "30/12 19:02",
         "iso_date": "2026-12-30T22:02:59+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       },
@@ -305,16 +315,6 @@
         "iso_date": "2026-12-30T17:56:14+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "El “Wrapped” de Caputo: RIGI, superávit, dólares y los datos que omitió en el balance 2026",
-        "summary": "El Ministerio de Economía eligió sus hitos para despedir el año pero dejó afuera a uno de los caballitos de batalla. Inversión, récord exportador y el contraste con los números de la actividad económica y el empleo",
-        "link": "https://www.cronista.com/economia-politica/el-wrapped-de-caputo-rigi-superavit-dolares-y-los-datos-que-omitio-en-el-balance-2026/",
-        "source": "El Cronista",
-        "time": "30/12 14:47",
-        "iso_date": "2026-12-30T17:47:49+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -326,8 +326,8 @@
         "time": "30/12 19:02",
         "iso_date": "2026-12-30T22:02:59+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       },
@@ -402,8 +402,8 @@
         "time": "30/12 19:02",
         "iso_date": "2026-12-30T22:02:59+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       },
