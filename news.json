@@ -1,10 +1,20 @@
 {
-  "updated_at": "2027-01-01T19:08:26.946853",
-  "updated_str": "01/01/2027 19:08",
+  "updated_at": "2027-01-01T21:10:42.602432",
+  "updated_str": "01/01/2027 21:10",
   "cutoff_hours": 48,
-  "total_news": 158,
+  "total_news": 142,
   "news": {
     "GENERAL": [
+      {
+        "title": "Es uno de los instrumentos en pesos más rendidores contra la inflación y su uso se multiplicó en 2026: cómo funciona",
+        "summary": "Los depósitos ajustados por CER o UVA actualizan el capital según el avance de los precios, exigen una permanencia mínima de 90 días y cerraron el año con un stock de $2,23 billones",
+        "link": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
+        "source": "Infobae Economía",
+        "time": "01/01 16:52",
+        "iso_date": "2027-01-01T19:52:30+00:00",
+        "tickers": [],
+        "is_general": true
+      },
       {
         "title": "Las importaciones de bienes de consumo y autos desde China se duplicaron respecto de 2023",
         "summary": "Frente a enero-noviembre de 2023, antes de la asunción de Javier Milei, las compras de bienes de consumo al país asiático aumentaron 63%, mientras que las de autos se multiplicaron por 17",
@@ -300,16 +310,6 @@
         "iso_date": "2026-12-31T18:27:00+00:00",
         "tickers": [],
         "is_general": true
-      },
-      {
-        "title": "Inflación 2026: qué pasó con los precios en diciembre, cómo cerró el año y el factor que puede complicar la baja",
-        "summary": "Los privados proyectan que el IPC se ubicará entre 1,5% y 1,6% en el último mes. El dato anual quedaría en torno a un 30%, similar al de 2025. Alertan que los aumentos de los servicios pueden generar un piso que atente contra la desaceleración",
-        "link": "https://www.infobae.com/economia/2026/12/31/inflacion-2026-que-paso-con-los-precios-en-diciembre-como-cerro-el-ano-y-el-factor-que-puede-complicar-la-baja/",
-        "source": "Infobae Economía",
-        "time": "31/12 14:37",
-        "iso_date": "2026-12-31T17:37:08+00:00",
-        "tickers": [],
-        "is_general": true
       }
     ],
     "YPFD": [
@@ -321,8 +321,8 @@
         "time": "30/12 19:02",
         "iso_date": "2026-12-30T22:02:59+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       }
@@ -337,8 +337,8 @@
         "time": "30/12 19:02",
         "iso_date": "2026-12-30T22:02:59+00:00",
         "tickers": [
-          "PAMP",
-          "YPFD"
+          "YPFD",
+          "PAMP"
         ],
         "is_general": false
       }
